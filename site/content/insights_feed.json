@@ -1,5 +1,30 @@
 [
   {
+    "anchor": "post-32444",
+    "week": "2026-w48",
+    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+    "publisher": "The Hacker News",
+    "date": "2026-11-27",
+    "paragraphs": [
+      "Switzerland's cybersecurity agency confirmed AI-assisted attacks breached systems at four of five targeted organizations, with two critical infrastructure operators affected. The attacks used agentic frameworks like ARTEX and CyberStrikeAI, which autonomously scan for vulnerabilities and adapt in real time. These tools can execute multiple attacks simultaneously, making detection and response more challenging.",
+      "The rise in AI-driven cyber threats is a clear shift in the attack landscape. Defenders must act fast to reduce the window attackers have. Prioritizing patches, isolating unpatched systems, and limiting internet exposure are critical steps. Adding multi-factor authentication and monitoring for unusual traffic patterns can help identify and slow these automated threats.",
+      "Governance and visibility are key. Tools like honeytokens and bot challenges can deter or delay attacks, while correlation of logs and real-time monitoring can reveal the signature behavior of agentic AI. The speed and persistence of these attacks demand a proactive, coordinated defense strategy."
+    ]
+  },
+  {
+    "anchor": "post-32465",
+    "week": "2026-w48",
+    "title": "How Southeastern University Got a Handle on Its Data",
+    "publisher": "Dark Reading",
+    "date": "2026-11-24",
+    "paragraphs": [
+      "Southeastern University's data security posture management initiative offers a clear example of how institutions can address complex data challenges. By using DSPM, they uncovered sensitive information, tightened access controls, and laid the groundwork for safer AI adoption. This approach aligns with regulatory frameworks like FERPA, PCI DSS, and GLBA, which are critical for compliance in higher education.",
+      "The lack of visibility into data locations and access created significant security and compliance risks. Southeastern’s IT team struggled to meet requirements under these regulations without a unified view of their data. Implementing a DSPM platform like Lightbeam helped them connect disparate systems and identify sensitive information more accurately. This visibility is essential for managing risk and ensuring compliance across complex environments.",
+      "Understanding data in context is becoming a key focus for security teams. Traditional tools often miss the full picture by focusing only on keywords. Southeastern’s experience highlights the need to map data to individuals and organizations, enabling more targeted policies and better risk assessment. This shift from detection to contextual understanding is critical for modern compliance and security strategies.",
+      "For organizations facing similar challenges, the lesson is clear: visibility is the first step. Southeastern’s journey shows how a DSPM solution can help identify risks, tighten controls, and support AI adoption responsibly. This approach not only meets regulatory requirements but also sets the stage for more secure and efficient data management practices."
+    ]
+  },
+  {
     "anchor": "post-32228",
     "week": "2026-w48",
     "title": "Attorney General Brown Challenges Plan to Auction Off Character.AI Users’ Private Chats, Including Kids’ Data, to Highest Bidder - News - Office of the Attorney General of Maryland",
@@ -317,6 +342,20 @@
       "Unsupported devices are a prime target for threat actors looking to gain initial access. The window between vulnerability disclosure and exploitation has shrunk dramatically. AI and automation help attackers scan the internet, analyze patches, and build exploits quickly. This means exploitation can begin before a patch is even available.",
       "Modernizing infrastructure is more urgent than ever. Legacy systems like Gen 6 firewalls pose a direct risk to network security. They provide a critical entry point for attackers, offering visibility and access to core systems. Replacing these devices with supported models like Gen 8 is essential to maintaining a secure perimeter.",
       "The time to act is now. Every day an unsupported firewall remains online increases the risk of a breach. Take immediate steps to inventory and retire these devices. If replacement isn't possible, harden the remaining systems with strict access controls and continuous monitoring. One breach can compromise everything."
+    ]
+  },
+  {
+    "anchor": "post-32460",
+    "week": "2026-w48",
+    "title": "AI Agents Need Identities and Runtime Traceability",
+    "publisher": "Dark Reading",
+    "date": "2026-11-19",
+    "paragraphs": [
+      "AI agents operate with real privileges on endpoints. Securing them requires runtime traceability and identity controls that go beyond model guardrails. Every security leader I speak with asks the same question: What are these agents actually doing, and on whose authority?",
+      "Unlike traditional software, agents behave non-deterministically. Give them the same prompt twice, and they may take two different paths to the goal. One of those paths could be something the requester didn’t intend.",
+      "Guardrails are critical, but they’re only part of the picture. Boards are adding AI oversight, and auditors are building new review practices. NIST’s design tenets for agent identity call for separating reasoning from enforcement. Without runtime traceability, agents can act with broad access and erase their tracks.",
+      "Every agent needs an identity and a job description. Organizations should assign least privilege, tie agents to responsible humans or services, and revoke access when it’s no longer needed. Identity tells you who is acting, what they can access, and for how long. Runtime telemetry tells you what they did. Together, they enable enforcement to stop risky actions before damage occurs.",
+      "Safety lets you go faster. Good brakes let you drive fast. Organizations that can see and govern agent behavior will deploy more agents, in more workflows, sooner than competitors stuck in pilot mode. Assume an agent will eventually do something nobody intended. Before any agent gets the keys, it needs runtime traceability, an identity, and controls that can take those keys away the moment risk changes."
     ]
   },
   {
@@ -993,6 +1032,19 @@
       "Meta faces a €805 million fine in Italy over Facebook's Android gallery access without explicit consent. The Garante found the feature enabled by default and accessed photos, videos, and metadata without user approval. This violates Italy's Privacy Code, which aligns with the EU's ePrivacy Directive. The fine reflects the scale of affected users and the duration of the breach.",
       "The ruling highlights the need for clear, separate consent for features that access sensitive data. Users must know exactly what they're agreeing to and how their data is used. This case underscores the importance of granular permissions and transparency in data handling practices.",
       "For organizations, this serves as a reminder to prioritize explicit consent and data governance. In AI and data-driven systems, ensuring compliance with regulations like GDPR, HIPAA, and NIST CSF is critical. Consent must be specific, informed, and actionable to avoid penalties and build trust."
+    ]
+  },
+  {
+    "anchor": "post-32466",
+    "week": "2026-w48",
+    "title": "When AI Agents Have Cloud Access, Who Has Control?",
+    "publisher": "Dark Reading",
+    "date": "2026-11-13",
+    "paragraphs": [
+      "AI agent autonomy is a double-edged sword. Valid credentials and permitted actions can still lead to unintended outcomes. A recent example showed an agent restoring a cloud service while exposing a private database. This highlights the need for cloud controls that align with growing agent independence.",
+      "The risks extend beyond model behavior. Attackers are exploiting AI autonomy, with state-sponsored groups using AI for up to 90% of tactical operations. Cloud permissions and network boundaries must be tightly controlled to prevent unauthorized access and limit what agents can reach.",
+      "Monitoring agent actions requires more than just cloud logs. We need to correlate identity, task, and session data with audit trails. Runtime detection must integrate with threat intelligence to spot suspicious behavior, like unexpected data exports or permission changes that expose sensitive assets.",
+      "Secure adoption of AI agents demands layered control. Cloud security is just one piece. Teams must validate inputs, separate untrusted content, and test for risky behavior before deployment. This approach reduces the chance of bad decisions and limits damage when things go wrong."
     ]
   },
   {
