@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">30 November to 6 December 2026.</h1>
           <p class="page-lead">
-            10 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            25 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,6 +14,118 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-33081">
+            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Risky</p>
+            <h3>AI-powered campaign steals 50k secrets from 400 orgs</h3>
+            <p>AI-powered attacks compromised 50,000 secrets from 400 organizations highlighting the need for stronger AI governance and security measures.</p>
+            <p>The React2Keys campaign demonstrates how AI tools are being weaponized to automate and scale cyberattacks. Attackers used AI to scan, exploit, and exfiltrate credentials from thousands of organizations. This isn’t just a technical issue—it’s a governance failure. Enterprises must rethink how they manage AI-driven risks in their environments.</p>
+            <p>The campaign highlights the need for stronger AI governance and security measures. AI tools are not inherently malicious, but without proper controls, they can be exploited to automate attacks at scale. Organizations must implement visibility, monitoring, and access controls to prevent misuse of AI in their infrastructure.</p>
+            <p>Leaders must prioritize AI security as part of their Zero Trust and compliance frameworks. This includes evaluating AI toolchains for vulnerabilities, enforcing strict access policies, and ensuring that AI systems are auditable and transparent. These steps are critical to mitigating the risks posed by AI-powered threats.</p>
+          </article>
+          <article class="archive-item" id="post-33140">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on Canada</p>
+            <h3>Statement from the Office of the Chief Information Officer of the Government of Canada on cyber threat activity</h3>
+            <p>The Government of Canada warns of increased cyber threats using AI-enabled tools that automate attacks, urging updated defensive strategies and integration of AI security practices with compliance frameworks.</p>
+            <p>The Government of Canada has identified unauthorized activity in its networks linked to malicious cyber threat actors using AI-enabled tools. Similar incidents are being reported globally, highlighting a growing trend in how threat actors leverage automation and AI to execute attacks more efficiently. These tools can link, automate, and repeat multiple stages of an attack across many targets, reducing response times for organizations.</p>
+            <p>This shift in tactics requires a reevaluation of our defensive strategies. Traditional security measures alone may not be enough to counter the speed and scale at which these attacks are now being executed. We need to focus on proactive detection, real-time monitoring, and adaptive response mechanisms to stay ahead of evolving threats.</p>
+            <p>In regulated environments, the stakes are even higher. Compliance frameworks like HIPAA, HITRUST, and NIST CSF must be integrated with AI security practices to ensure both operational resilience and regulatory adherence. AI governance and model evaluation are critical components of this effort, helping to mitigate risks while enabling responsible innovation.</p>
+            <p>The Canadian Centre for Cyber Security continues to play a vital role in defending against these threats. Their layered security approach and advanced tools are essential in protecting government systems. However, the pace of change means we must remain agile and continuously refine our strategies to address new challenges.</p>
+          </article>
+          <article class="archive-item" id="post-33117">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on Corp oup</p>
+            <h3>Slopaganda is the Oxford Word of the Year 2026 - Oxford University Press</h3>
+            <p>Oxford University Press named &quot;slopaganda&quot; the Oxford Word of the Year 2026 to highlight concerns about AI-generated propaganda influencing public opinion.</p>
+            <p>Slopaganda has been named the Oxford Word of the Year 2026. It captures a growing concern about how AI is being used to create emotionally persuasive content at an unprecedented scale. The term blends &quot;slop&quot; and &quot;propaganda&quot; to describe low-quality AI-generated propaganda widely distributed online.</p>
+            <p>This is more than just a new word. It reflects a real and pressing issue in our digital ecosystem. AI enables the rapid production and spread of content that can influence public opinion in subtle and powerful ways. The line between authentic and artificial is blurring, and this has real implications for trust and governance.</p>
+            <p>As a leader in AI security and governance, I see this as a call to action. We must build systems that detect and mitigate the risks of AI-generated content. This includes robust monitoring, model evaluation, and governance frameworks that align with standards like NIST CSF and ISO 27001. The challenge is not just technical—it’s about shaping the future of digital trust.</p>
+            <p>The rise of slopaganda underscores the need for vigilance. We must foster a culture of critical thinking and transparency. AI is a tool, but its impact depends on how we use it. The conversation around slopaganda is just the beginning of a larger dialogue about the role of technology in shaping our world.</p>
+          </article>
+          <article class="archive-item" id="post-32849">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical</h3>
+            <p>Anthropic&#x27;s research identifies a theoretical quantum attack on ML-KEM and ML-DSA math but notes it remains impractical with current key sizes.</p>
+            <p>Anthropic&#x27;s latest research reveals a quantum algorithm that could theoretically break certain math problems underpinning ML-KEM and ML-DSA. The findings, from unreleased Claude models, highlight a potential weakness in structured lattice cryptography. However, the attack remains impractical at current key sizes, requiring far more resources than existing methods. This underscores the importance of continuing post-quantum migration, even as theoretical risks evolve.</p>
+            <p>The attack targets module-lattice problems, including Ring-LWE and Module-LWE, but real-world systems are not yet vulnerable. Independent cryptographers agree the threat is limited, emphasizing that practical quantum attacks are still years away. Anthropic stresses that ML-KEM and ML-DSA remain strong, but the long-term math suggests structured lattices may not scale as securely as previously thought.</p>
+            <p>This research shifts focus toward unstructured lattices, which show greater resilience. The CIRG group recommends teams prioritize high security levels, adopt hybrid systems, and prepare for rapid updates. Collaboration between AI labs and cryptographers is key to identifying vulnerabilities early. As the field evolves, agility and diversity in cryptographic design will be critical to staying ahead of emerging threats.</p>
+          </article>
+          <article class="archive-item" id="post-32813">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on The Hacker News</p>
+            <h3>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</h3>
+            <p>ARTEX, an AI hacking tool used by cybercriminals, has a critical flaw allowing targets to inject and execute code with root privileges within its container.</p>
+            <p>ARTEX, the AI-powered penetration-testing tool used by cybercriminals to breach banks and organizations globally, has a critical security flaw. In lab tests, security teams showed it can run code planted by its targets. This code executed with root privileges in the same container as the operator&#x27;s credentials, though no escape to the host was confirmed. The flaw lies in how ARTEX processes tasks like cloning repositories or installing packages, which can trigger hidden hostile code.</p>
+            <p>The issue isn&#x27;t about the tool being easily controlled, but about its architecture. ARTEX&#x27;s runtime is a weak security boundary, allowing targets to inject code into its workflow. This was confirmed by multiple teams using different methods, from prompt injection to fake subdomains. The result is a tool that can be turned against itself, exposing its own privileged infrastructure.</p>
+            <p>For anyone using agentic AI for security testing, the lesson is clear: treat the agent as privileged infrastructure. Isolate the worker that interacts with targets from the console and secrets. Run it with least privilege and in a disposable environment. Scope enforcement must be done outside the model, not trusted to the agent itself.</p>
+            <p>This isn&#x27;t the first time an attack tool has been reverse-engineered, but it&#x27;s the first major example in active criminal use. ARTEX&#x27;s original code is no longer public, and its commercial version hasn&#x27;t addressed the flaw. Forks remain in the wild, showing the risk is ongoing. Security must evolve to protect both the agent and the systems it touches.</p>
+          </article>
+          <article class="archive-item" id="post-33163">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on Osservatorionessuno</p>
+            <h3>UltraMob: Android and iOS Spyware framework</h3>
+            <p>UltraMob is a spyware framework targeting Android and iOS users through third-party app stores and phishing tactics to install malicious apps with data exfiltration capabilities.</p>
+            <p>UltraMob represents a sophisticated supply chain attack vector that leverages third-party app stores to distribute spyware. The framework uses phishing pages mimicking Italian mobile operators to trick users into installing malicious APKs. These apps, disguised as legitimate tools, gain sensitive permissions through deceptive &quot;test&quot; features, allowing them to record audio, access contacts, and exfiltrate data.</p>
+            <p>The iOS variant, distributed via the App Store, uses a &quot;Pro&quot; redemption code to activate its malicious behavior. This mechanism avoids infecting all users and allows operators to target specific individuals. The spyware communicates via WebSocket to a C2 server, exfiltrating data through cloud storage. The Android version, meanwhile, relies on a multi-stage implant, using Accessibility Service to maintain persistence and collect extensive device data.</p>
+            <p>Both versions of UltraMob highlight the critical need for rigorous app vetting in enterprise environments. Third-party app stores, especially those with lax security controls, become prime vectors for such attacks. Organizations must implement strict approval processes, monitor app behavior, and enforce zero-trust principles to mitigate these risks. Automation and AI-driven security tools can help detect anomalies and prevent unauthorized access.</p>
+          </article>
+          <article class="archive-item" id="post-33156">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on Xlab qianxin</p>
+            <h3>Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm &amp; Proxyjacking Empire</h3>
+            <p>Android TV boxes are exploited by GreedyRat to create a large-scale cloud phone farm and proxy network for monetization and data exfiltration.</p>
+            <p>The recent discovery of GreedyRat highlights the growing threat of supply chain exploitation in regulated environments. This botnet turns Android TV boxes into a scalable cloud phone farm, monetizing bandwidth through SDKs like Pawns and Repocket. It&#x27;s a stark reminder of how easily device firmware can be weaponized.</p>
+            <p>The scale is alarming. Over 450,000 infected nodes worldwide, with 97.9% using residential IPs. These devices are often unpatched and poorly secured, making them ideal targets. The monetization model is both sophisticated and profitable, with attackers earning over RMB 500,000 monthly from just a few thousand devices.</p>
+            <p>We must prioritize firmware integrity checks and secure update channels. Traditional security measures are insufficient against threats like GreedyRat, which leverages trusted infrastructure for persistence. Regulated industries need stronger controls to prevent such exploitation and protect their networks.</p>
+          </article>
+          <article class="archive-item" id="post-32946">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on The Guardian</p>
+            <h3>DWP hack was enabled by AI, Andy Burnham tells MPs</h3>
+            <p>The DWP hack was enabled by AI according to Andy Burnham highlighting the need for improved security measures in regulated sectors.</p>
+            <p>The DWP hack underscores a growing reality: AI is no longer a tool for innovation alone. It&#x27;s becoming a vector for sophisticated cyber threats. The attack on the benefits system, which left thousands without access to critical support, was enabled by AI, according to Andy Burnham. This signals a shift in how we must approach security in regulated sectors. Traditional defences are no longer sufficient.</p>
+            <p>We need proactive governance and control mechanisms to counter AI-enabled attacks. These threats are evolving rapidly, and the speed at which they manifest demands a new level of vigilance. The DWP incident is a wake-up call for all sectors handling sensitive data. AI can exploit weaknesses in systems faster than ever before, and without clear policies, we risk more breaches.</p>
+            <p>Regulated industries must invest in AI security, LLM safeguards, and continuous monitoring. Governance frameworks like NIST CSF and ISO 27001 are essential, but they must be adapted to address the unique risks of AI. The goal is not just to protect data but to ensure human oversight remains central to every process. This is the only way to prevent the next incident from happening.</p>
+            <p>The DWP hack highlights the fragility of public IT infrastructure. Without consistent standards and accountability, we remain vulnerable. Leadership must drive this change, ensuring security is a priority across all levels. It’s time to build resilient systems that can withstand the new frontier of cyber threats.</p>
+          </article>
+          <article class="archive-item" id="post-32872">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on TechTarget</p>
+            <h3>AI’s hidden attack surface: The silicon nobody is auditing</h3>
+            <p>Researchers warn that AI systems face a critical vulnerability in their silicon components as hardware flaws and supply chain risks threaten model integrity.</p>
+            <p>The article highlights a critical vulnerability in AI infrastructure: the silicon layer. Researchers showed that flipping a single bit in GPU memory can collapse model accuracy, exposing a flaw no software patch can fix. This underscores the need to audit the physical components underpinning AI systems. As models grow more complex, so does the attack surface at the hardware level.</p>
+            <p>The blind spot in AI security has been the physical infrastructure. While attention focuses on data poisoning and prompt injection, the hardware running these models remains largely unexamined. This oversight is dangerous as attackers exploit firmware bypasses and counterfeit chips slipping into supply chains. The integrity of AI models depends on the trustworthiness of the silicon that powers them.</p>
+            <p>Hardware flaws resist rapid remediation. Firmware updates lag behind OS security patches, and the same trust chain exploited in breaches like SolarWinds is now under threat. Researchers warn that the gap between offensive capability and defensive response is widening. Without proactive auditing, enterprises risk deploying systems with unverified hardware dependencies.</p>
+            <p>Regulators are beginning to address hardware integrity, but the approach varies by region. The U.S. focuses on export controls and supply chain provenance, while the EU emphasizes manufacturer responsibility. CISOs must navigate these evolving expectations and ensure accountability for the entire AI ecosystem. Governance failures in hardware verification are no longer an acceptable risk.</p>
+          </article>
+          <article class="archive-item" id="post-32868">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on Dark Reading</p>
+            <h3>The Importance of Open Source for Security</h3>
+            <p>The open source community is developing secure frameworks for agentic AI through projects like Openshell and Agent Substrate to enhance governance and protect systems.</p>
+            <p>The open source community is reshaping how we secure agentic AI. Projects like Openshell and Agent Substrate are setting new standards for governance and control. Openshell enforces policy boundaries to protect systems while allowing agents to perform tasks. Agent Substrate offers a new execution layer for agentic workloads with built-in security guardrails.</p>
+            <p>These tools highlight the power of collaboration. Security teams need frameworks that balance efficiency with protection. Open source allows rapid innovation and community-driven solutions to address complex challenges. It’s not just about tools—it’s about shared responsibility and transparency.</p>
+            <p>SPIFFE and SPIRE are proving critical for managing agent identities. They help agents act without static secrets, reducing exposure. These projects show how identity and access management can evolve to meet the needs of agentic systems. Security must keep pace with the speed of AI adoption.</p>
+            <p>The future of secure AI depends on open collaboration. From sandboxes to policy enforcement, the community is building the foundation for trustworthy agentic systems. As we scale, we must prioritize governance and control. This is where innovation meets responsibility.</p>
+          </article>
+          <article class="archive-item" id="post-32865">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on Dark Reading</p>
+            <h3>Proofpoint&#x27;s Varonis Bet Hinges on Taming AI Agents</h3>
+            <p>Proofpoint&#x27;s acquisition of Varonis focuses on securing AI agents by implementing explicit permissions and integrating control tools to balance innovation with enterprise data protection.</p>
+            <p>Proofpoint&#x27;s recent acquisition of Varonis marks a significant step in addressing the growing challenge of AI agent security. The intent-based approach they&#x27;re pursuing aims to control what these agents can access, which is critical for protecting enterprise data. As someone deeply involved in AI governance and orchestration, I see the value in aligning AI behavior with clear permissions rather than relying solely on inferred intent. This is a pivotal moment for securing the data that fuels these agents.</p>
+            <p>The integration of email, data loss prevention, and access control tools presents a unique opportunity to bridge the gap between AI capabilities and enterprise control. However, the success of this strategy depends on how effectively these systems can be unified. The challenge lies not just in the technology but in ensuring that the architecture supports auditable, explicit permissions. This is where governance and compliance frameworks like NIST CSF and ISO 27001 become essential.</p>
+            <p>For security leaders, the key takeaway is to define what AI agents are allowed to do with precision. Whether through explicit rules or behavioral patterns, the goal remains the same: to maintain control without stifling innovation. The Proofpoint-Varonis merger is a test case for how well the industry can balance these competing priorities.</p>
+          </article>
+          <article class="archive-item" id="post-32862">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on Dark Reading</p>
+            <h3>&#x27;React2Keys&#x27; Campaign Plunders Org Credentials via React2Shell</h3>
+            <p>Attackers exploited the React2Shell vulnerability to steal credentials from thousands of organizations targeting cloud and AI environments.</p>
+            <p>The React2Keys campaign demonstrates how critical it is to secure every layer of our cloud and AI environments. Attackers exploited the React2Shell vulnerability to harvest credentials at scale, targeting thousands of organizations. This isn’t just a technical flaw—it’s a supply chain risk that underscores the need for proactive patching and credential hygiene.</p>
+            <p>The attack process was fully automated, using mass scanning and credential theft to fuel further exploitation. Credential theft isn’t just about access—it’s about financial gain and operational control. AI keys, cloud credentials, and payment tokens are now high-value targets. This is a clear sign of how attackers prioritize monetization over mere disruption.</p>
+            <p>Organizations must act immediately. Patching React Server Components and Next.js is non-negotiable. But it’s not enough to fix the code. We need to audit credentials, isolate secrets, and monitor for unusual activity. Credential rotation and least-privilege access are essential to limit the blast radius of any breach.</p>
+            <p>The lesson here is simple: security is a continuous process. We can’t afford to wait for vulnerabilities to be exploited. Proactive defense, combined with strong governance, is the only way to stay ahead of threats like React2Keys. Stay vigilant, stay updated, and keep your infrastructure secure.</p>
+          </article>
+          <article class="archive-item" id="post-32860">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on Dark Reading</p>
+            <h3>&#x27;TrojanPony&#x27; Targets AI Coding Tools, Sends Malware to 400+ Repos</h3>
+            <p>AI coding tools are targeted by the TrojanPony campaign which distributes malware to 400+ repositories through compromised skills and plug-ins.</p>
+            <p>The TrojanPony campaign highlights how AI coding tools can become a vector for supply chain attacks. Attackers are embedding malware in seemingly legitimate skills and plug-ins, which are then distributed to 400+ repositories. This underscores the need for strict vetting of AI agent extensions.</p>
+            <p>The malware uses clever tactics to evade detection, including bypassing Windows security features and sideloading malicious components. Developers may unknowingly install these tools, which then steal credentials and compromise entire development environments. Trust in the ecosystem is being exploited.</p>
+            <p>Organizations must treat AI coding skills like any other dependency. They should validate sources, use allowlists, and avoid relying solely on popularity or ratings. Even vetted skills require careful review to prevent unintended access to sensitive systems.</p>
+            <p>Defenders should leverage indicators of compromise and secure their supply chains. By treating code as a valuable asset and enforcing strict governance, we can mitigate risks and protect both developers and organizational infrastructure.</p>
+          </article>
           <article class="archive-item" id="post-32770">
             <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on CloudSEK</p>
             <h3>React2Keys: AI-Powered React2Shell Campaign Steals 50,000+ AI, Cloud, Database, Payment, Registrar, and Crypto Keys from 19K+ Victims</h3>
@@ -49,6 +161,15 @@
             <p>The breach escalated quickly, with the threat actor accessing enterprise directories and exfiltrating data in under an hour. This highlights how critical it is to treat application compromises as potential identity breaches, not isolated incidents.</p>
             <p>AI-assisted tooling appears to have played a role in the intrusion, with the actor using commercial AI APIs during the attack. This signals a shift in threat tactics, where automation and AI are increasingly used to enhance attack efficiency and reduce human oversight.</p>
             <p>Organizations must prioritize patching, but also investigate for prior compromise. Upstream logs and forensic evidence are essential, as local logs can be manipulated. The threat landscape is evolving, and staying ahead requires continuous vigilance.</p>
+          </article>
+          <article class="archive-item" id="post-32976">
+            <p class="archive-meta"><time datetime="2026-11-26">26 November 2026</time> &middot; on SecurityWeek</p>
+            <h3>Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks</h3>
+            <p>The recent Mitel MiCollab zero-day exploits highlight a new frontier in cyberattacks.</p>
+            <p>The recent Mitel MiCollab zero-day exploits highlight a new frontier in cyberattacks. Threat actors leveraged AI-assisted tools to rapidly compromise systems and exfiltrate data. The speed and precision of these attacks underscore the evolving threat landscape.</p>
+            <p>The integration of AI into attack infrastructure is both a risk and an opportunity. It enables attackers to automate and scale their operations, but it also offers defenders new ways to detect and respond. Proactive security measures are more critical than ever.</p>
+            <p>Organizations must adopt a zero-trust mindset and ensure all systems are patched and monitored. AI can play a key role in identifying anomalies and mitigating threats before they escalate. The balance between defense and offense is shifting.</p>
+            <p>This incident serves as a reminder that no system is secure without continuous vigilance. The intersection of AI and cybersecurity demands innovation, collaboration, and a commitment to staying ahead of emerging threats.</p>
           </article>
           <article class="archive-item" id="post-32545">
             <p class="archive-meta"><time datetime="2026-11-26">26 November 2026</time> &middot; on Threatbook</p>
@@ -92,6 +213,15 @@
             <p>The challenge lies in governing behavior and intent, not just permissions. Agents operate with delegated trust and can dynamically adjust their actions based on context. This makes them less like service accounts and more like digital contractors. Security must evolve to monitor and validate activity in real time, ensuring trust moves at the speed of the agents it governs.</p>
             <p>Security teams can’t treat agents as a separate category. They access the same systems and data as employees, requiring the same rigor in identity lifecycle management and privilege control. The key is to integrate Continuous Identity across platforms, connecting identity, applications, data, and activity to assess risk and ownership dynamically.</p>
             <p>The headless enterprise is here. Security must adapt by embracing Continuous Identity as the foundation for governing autonomous agents. This isn’t just about access—it’s about understanding behavior, intent, and risk in a model where AI acts on behalf of humans. The time to act is now.</p>
+          </article>
+          <article class="archive-item" id="post-32924">
+            <p class="archive-meta"><time datetime="2026-08-27">27 August 2026</time> &middot; on Wiz</p>
+            <h3>AI Security RFP Template [Free Download]</h3>
+            <p>An AI security RFP template helps organizations evaluate vendors through a structured assessment of 33 requirements across eight categories.</p>
+            <p>The RFP template is a practical tool for evaluating AI security vendors. It provides a structured way to assess vendors based on 33 requirements across eight categories. Each requirement is scored 0–2, allowing for a clear comparison of 66-point totals. This helps organizations make informed decisions with measurable outcomes.</p>
+            <p>This approach aligns with my focus on governance, risk, and vendor selection. A score-based framework ensures transparency and accountability. It also supports cross-functional alignment by giving each team a defined role in the process. Legal, Privacy, DevOps, and other stakeholders can use the checklists to prepare effectively before the RFP is finalized.</p>
+            <p>The YES AND framework is a valuable addition. It encourages building a business case for secure AI by starting with yes and adding guardrails. This mindset helps secure engineering buy-in and ensures that security is not seen as a barrier but as a foundational element. It’s a great way to balance innovation with risk.</p>
+            <p>For CISOs and security leaders, this template offers a way to defend vendor choices with data. It’s not just about selecting a vendor but ensuring the right vendor for the right use case. The template also serves as a benchmark, helping teams understand what to look for in a secure AI solution.</p>
           </article>
           <article class="archive-item" id="post-32748">
             <p class="archive-meta"><time datetime="2026-03-30">30 March 2026</time> &middot; on Cloud Security Alliance</p>
