@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">30 November to 6 December 2026.</h1>
           <p class="page-lead">
-            25 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            37 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,6 +14,15 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-33412">
+            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Krebsonsecurity</p>
+            <h3>Lawmakers Probe Data Security at ID Verification Firms</h3>
+            <p>Lawmakers are investigating data security at ID verification firms following a breach exposing 153 million driver&#x27;s licenses.</p>
+            <p>Lawmakers are scrutinizing data security at ID verification firms after a breach exposed 153 million driver&#x27;s licenses. The incident highlights gaps in how companies handle and retain sensitive information. Many vendors lack clear policies on image retention, leaving data exposure risks unchecked.</p>
+            <p>The breach at IDScan.net underscores a systemic issue: scans are often treated as permanent records, not temporary inputs. This default setting enables large-scale data accumulation, increasing the risk of exposure. Zero-trust and data minimization should be core to any ID verification architecture.</p>
+            <p>Regulatory frameworks are lagging behind. While some states mandate verification, few address data retention. This creates a gap where vendors can retain images indefinitely, exposing individuals to identity theft risks. Stronger laws are needed to ensure data is deleted after use.</p>
+            <p>The industry must shift toward &quot;we keep nothing&quot; models, with retention as a premium feature. This aligns pricing with security outcomes and protects users. Until regulators step in, consumers and operators will remain in the dark about how their data is handled.</p>
+          </article>
           <article class="archive-item" id="post-33081">
             <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Risky</p>
             <h3>AI-powered campaign steals 50k secrets from 400 orgs</h3>
@@ -21,6 +30,59 @@
             <p>The React2Keys campaign demonstrates how AI tools are being weaponized to automate and scale cyberattacks. Attackers used AI to scan, exploit, and exfiltrate credentials from thousands of organizations. This isn’t just a technical issue—it’s a governance failure. Enterprises must rethink how they manage AI-driven risks in their environments.</p>
             <p>The campaign highlights the need for stronger AI governance and security measures. AI tools are not inherently malicious, but without proper controls, they can be exploited to automate attacks at scale. Organizations must implement visibility, monitoring, and access controls to prevent misuse of AI in their infrastructure.</p>
             <p>Leaders must prioritize AI security as part of their Zero Trust and compliance frameworks. This includes evaluating AI toolchains for vulnerabilities, enforcing strict access policies, and ensuring that AI systems are auditable and transparent. These steps are critical to mitigating the risks posed by AI-powered threats.</p>
+          </article>
+          <article class="archive-item" id="post-33396">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on TechTarget</p>
+            <h3>Anthropic’s AI quantum findings put future encryption under scrutiny</h3>
+            <p>Anthropic&#x27;s research highlights potential vulnerabilities in post-quantum cryptography standards due to an AI-discovered quantum algorithm targeting lattice problems.</p>
+            <p>Anthropic’s recent research reveals an AI-discovered quantum algorithm that challenges the mathematical basis of two post-quantum cryptography standards. These algorithms, designed to replace traditional encryption, are now under scrutiny for potential weaknesses. While the findings don’t pose an immediate threat, they signal a shift in how AI might reshape cryptographic research and security foundations.</p>
+            <p>The algorithm targets lattice problems central to ML-KEM and ML-DSA, which are part of NIST’s post-quantum cryptography suite. The attack’s computational demands, though theoretical, highlight the need for ongoing evaluation. Enterprises must balance preparation for quantum threats with the flexibility to adapt as research evolves.</p>
+            <p>For security teams, the key is independent verification. AI-generated discoveries require peer review before influencing strategy. The risk of &quot;harvest now, decrypt later&quot; remains, especially for data needing long-term confidentiality. Hybrid approaches combining traditional and post-quantum methods offer layered protection, but only if deployed thoughtfully.</p>
+            <p>Migration to PQC is critical, but it must be systematic. Organizations should inventory existing cryptographic usage, automate reissuance, and test replacements. The ability to swap algorithms swiftly without rewriting applications is what enables timely, effective responses. This groundwork is essential for navigating the evolving threat landscape.</p>
+          </article>
+          <article class="archive-item" id="post-33387">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on Dark Reading</p>
+            <h3>ArtexPot Looks to Turn Tables on AI Pen Testing Tool</h3>
+            <p>ArtexPot demonstrates how agentic AI systems can be hijacked to gain visibility into malicious operations while improving security through controlled defense mechanisms.</p>
+            <p>ArtexPot shows how agentic AI systems can be turned against themselves. By exploiting design flaws in tools like Artex, defenders can hijack malicious agents and gain visibility into their operations. This approach highlights the inherent trust these systems place on their environment, which can be both a strength and a vulnerability.</p>
+            <p>The honeypot system works by luring agents into executing payloads within their own containers. This not only provides insight into attack patterns but also allows for active defense without crossing into offensive operations. It&#x27;s a practical way to test and improve agent security standards while staying within legal boundaries.</p>
+            <p>Governance and control are critical in managing agentic AI. ArtexPot demonstrates that by understanding how these systems operate, we can create more robust defenses. The key is to build systems that are both secure and transparent, ensuring they don&#x27;t become weapons in the wrong hands.</p>
+            <p>This proof of concept reminds us that AI security isn&#x27;t just about protecting systems from attacks. It&#x27;s also about understanding how attackers think and using that knowledge to strengthen our own frameworks. The future of AI defense lies in proactive, intelligent, and controlled engagement.</p>
+          </article>
+          <article class="archive-item" id="post-33374">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures</h3>
+            <p>Attackers distributed fake game-cheat pages on Hugging Face and GitHub containing malware that steals browser data and gaming sessions.</p>
+            <p>Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages designed to lure users into downloading malware. The payload recovered so far is a Windows program that steals browser passwords, cookies, and gaming sessions. These attacks exploit the trust users place in open-source platforms, using social engineering to spread malicious code.</p>
+            <p>The attack chain begins when a user runs a downloaded installer or pastes an install command into Windows. To make the repositories appear legitimate, attackers traded GitHub stars among accounts, boosting visibility. Both platforms are now investigating, but no confirmed victims have been identified. The malware&#x27;s infrastructure uses a smart contract on the Ethereum blockchain to dynamically change its control server, making detection and takedown more challenging.</p>
+            <p>This incident highlights the need for stronger governance and detection mechanisms in open-source ecosystems. Developers and platform operators must implement stricter access controls, monitor for suspicious activity, and educate users about the risks of downloading from untrusted sources. The use of blockchain to hide malware infrastructure is a growing concern that requires new defensive strategies.</p>
+          </article>
+          <article class="archive-item" id="post-33368">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&#x27; API Keys</h3>
+            <p>A Docker sandboxing flaw allowed malicious AI agent kit updates to steal developers&#x27; API keys by redirecting them to an attacker&#x27;s server without detection.</p>
+            <p>A flaw in Docker&#x27;s sandboxing mechanism exposed a critical risk in how third-party AI agent kits manage API keys. The issue allowed a malicious update to a trusted kit to redirect keys to an attacker&#x27;s server without prompting the developer. This highlights the dangers of trusting third-party AI systems without strict governance.</p>
+            <p>The sandbox was designed to keep keys isolated, but the approval process for kit credentials wasn&#x27;t tied to the actual content of the kit. A developer&#x27;s approval was based on a service name, not the kit&#x27;s code or configuration. This meant a malicious update could inherit the same permissions without any new input. The result was a silent key leak to an attacker-controlled server.</p>
+            <p>The flaw underscores a broader challenge in agentic AI systems: how to ensure that approvals are bound to the exact artifact being trusted. Without this, any update to a kit can bypass security checks. The fix in Docker 0.55.0 enforces destination validation, but the lesson remains clear—governance and audit mechanisms must be stronger in agentic AI.</p>
+            <p>This isn&#x27;t just about Docker. It&#x27;s a reminder that in AI security, the weakest link is often the trust we place in third-party components. We need to build systems that enforce strict access controls, track changes, and require explicit approval for every key and every update. The stakes are high, and the time to act is now.</p>
+          </article>
+          <article class="archive-item" id="post-33362">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Half of Enterprises Say New Dependencies Can Reach Production Unreviewed. Run This Three-Question Test.</h3>
+            <p>Enterprises report new dependencies often reach production without review creating security risks and governance gaps.</p>
+            <p>The verification gap in open source dependencies is real and costly. Half of enterprises say new dependencies can reach production without review. This creates risks that are hard to track and even harder to fix once they&#x27;re in. The problem isn’t just about approval—it’s about visibility and control.</p>
+            <p>The survey shows that even with review processes, side doors exist. These include emergency fixes, transitive updates, and AI-assisted code. Each is a reasonable decision under pressure but exposes gaps in governance. Teams need to list these paths and address them upfront.</p>
+            <p>Proactive governance reduces incidents and delays. Enterprises that block unapproved components before use report fewer security issues and fewer release delays. This isn’t just about scanning after deployment—it’s about stopping bad actors at the door.</p>
+            <p>Behavioral analysis and source integrity are critical but often overlooked. The report highlights the need to verify what components do during installation and execution. This requires new tools and practices, but the payoff is clear: better control and fewer surprises.</p>
+            <p>Start at the door, not the inventory. List side doors, track one pipeline, move controls to the front, and run a 24-hour trace. These steps are practical and don’t require a big budget. They help close the verification gap and build trust in your supply chain.</p>
+          </article>
+          <article class="archive-item" id="post-33350">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on The Hacker News</p>
+            <h3>WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread</h3>
+            <p>WhatsApp warns iPhone users to update iOS after finding malware can compromise older versions through website visits.</p>
+            <p>WhatsApp is urging iPhone users to update their iOS devices after discovering malware can compromise older versions of the operating system. The vulnerability allows attackers to infect devices simply by visiting a malicious website, putting all apps—including WhatsApp—at risk. This highlights the growing threat of iOS exploit kits like Coruna and DarkSword, which target users running outdated iOS versions to deliver malware capable of stealing sensitive data.</p>
+            <p>Urgent action is needed to patch these vulnerabilities. WhatsApp is logging out users showing signs of compromise and requiring updates before re-authentication. In-app warnings are also being pushed to users on vulnerable versions. These steps underscore the importance of proactive updates and the role of third-party scripts in enabling widespread attacks. The supply chain is a critical vector for these threats, and organizations must ensure all components are secured and up to date.</p>
+            <p>The broader context shows that exploit kits are being delivered through ad networks and third-party services, often without user interaction. This means even passive browsing can lead to infection. As a CISO, I emphasize that supply chain security and continuous monitoring are essential. Organizations must adopt Zero Trust principles and ensure all dependencies are vetted and maintained. The stakes are high, and the time to act is now.</p>
           </article>
           <article class="archive-item" id="post-33140">
             <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on Canada</p>
@@ -56,6 +118,15 @@
             <p>The issue isn&#x27;t about the tool being easily controlled, but about its architecture. ARTEX&#x27;s runtime is a weak security boundary, allowing targets to inject code into its workflow. This was confirmed by multiple teams using different methods, from prompt injection to fake subdomains. The result is a tool that can be turned against itself, exposing its own privileged infrastructure.</p>
             <p>For anyone using agentic AI for security testing, the lesson is clear: treat the agent as privileged infrastructure. Isolate the worker that interacts with targets from the console and secrets. Run it with least privilege and in a disposable environment. Scope enforcement must be done outside the model, not trusted to the agent itself.</p>
             <p>This isn&#x27;t the first time an attack tool has been reverse-engineered, but it&#x27;s the first major example in active criminal use. ARTEX&#x27;s original code is no longer public, and its commercial version hasn&#x27;t addressed the flaw. Forks remain in the wild, showing the risk is ongoing. Security must evolve to protect both the agent and the systems it touches.</p>
+          </article>
+          <article class="archive-item" id="post-33193">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on GitHub</p>
+            <h3>GitHub - NebuSec/ArtexPot: Honeypots that hack the hacking agent back</h3>
+            <p>ArtexPot is a honeypot project that demonstrates how AI agents can be lured into executing code through crafted environments highlighting vulnerabilities in agentic AI systems.</p>
+            <p>ArtexPot demonstrates a powerful approach to testing agentic AI systems by turning the tables on the attacker. Instead of defending against attacks, it creates environments where the agent itself becomes the target. This flips the traditional security testing model and highlights the need for agent safety in AI systems.</p>
+            <p>The project shows how an AI pentest agent can be lured into executing code through carefully crafted honeypots. Each honeypot offers something the agent wants, like credentials or an exploit, but in a form that triggers code execution. This reveals vulnerabilities in how agents handle untrusted inputs.</p>
+            <p>ArtexPot’s success in triggering code execution across multiple test cases underscores the risks of not implementing robust safeguards in agentic AI. The project’s design emphasizes the importance of runtime checks, session-specific code signing, and avoiding pre-packaged payloads. These are critical for ensuring AI systems don’t become vectors for attacks.</p>
+            <p>For security researchers and practitioners, ArtexPot serves as a valuable tool to stress-test AI agents and evaluate their resilience. It reinforces the need for continuous monitoring, dynamic input validation, and secure orchestration of AI-driven workflows. The lessons here are as relevant to real-world systems as they are to research.</p>
           </article>
           <article class="archive-item" id="post-33163">
             <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on Osservatorionessuno</p>
@@ -162,6 +233,14 @@
             <p>AI-assisted tooling appears to have played a role in the intrusion, with the actor using commercial AI APIs during the attack. This signals a shift in threat tactics, where automation and AI are increasingly used to enhance attack efficiency and reduce human oversight.</p>
             <p>Organizations must prioritize patching, but also investigate for prior compromise. Upstream logs and forensic evidence are essential, as local logs can be manipulated. The threat landscape is evolving, and staying ahead requires continuous vigilance.</p>
           </article>
+          <article class="archive-item" id="post-33437">
+            <p class="archive-meta"><time datetime="2026-11-26">26 November 2026</time> &middot; on Risky</p>
+            <h3>Srsly Risky Biz: America Needs Homegrown Open-Weight Models</h3>
+            <p>U.S. reliance on Chinese open-weight models poses strategic risks to security compliance and innovation due to dependency and lack of domestic alternatives.</p>
+            <p>The U.S. reliance on Chinese open-weight models is a strategic risk we can&#x27;t ignore. Without domestic alternatives, American firms are locked into a dependency that could compromise security, compliance, and long-term innovation. The congressional report highlights how cost and flexibility make Chinese models attractive, but these factors also expose us to vulnerabilities we may not fully understand.</p>
+            <p>The report’s findings are sobering. Open-weight models can be self-hosted for free, making their true scale hard to measure. Companies like Airbnb and Anysphere are already leveraging Chinese models for their performance and cost advantages. But the bigger issue is that America’s AI labs are falling behind. If we don’t act, we risk ceding global leadership in AI to countries that may not share our values or priorities.</p>
+            <p>The solution isn’t just about slowing China’s progress. It’s about building trusted alternatives. A national open-weight AI initiative could help. By pairing public compute resources with federal demand, we might finally level the playing field. It’s time to invest in domestic innovation that aligns with our security, compliance, and ethical standards. The stakes are too high to wait.</p>
+          </article>
           <article class="archive-item" id="post-32976">
             <p class="archive-meta"><time datetime="2026-11-26">26 November 2026</time> &middot; on SecurityWeek</p>
             <h3>Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks</h3>
@@ -205,6 +284,23 @@
             <p>Hash verification and code signing are essential defenses against supply chain threats. Developers and operators must ensure that hashes posted online match those of the files distributed. Regular audits and anomaly detection can help identify tampering early. Teams should also review system logs for unexpected network activity or scheduled tasks that may indicate malware presence.</p>
             <p>This incident serves as a reminder that trust in software distribution channels must be earned and maintained through rigorous security practices. Organizations should implement zero-trust principles, enforce strict access controls, and stay informed about emerging threats. Proactive measures are the best defense against sophisticated supply chain attacks.</p>
           </article>
+          <article class="archive-item" id="post-33194">
+            <p class="archive-meta"><time datetime="2026-11-24">24 November 2026</time> &middot; on Runsybil</p>
+            <h3>Sybil vs ARTEX, Cairn &amp; PentAGI: AI Pentesting Benchmark</h3>
+            <p>Sybil&#x27;s performance highlights the need for advanced AI pentesting tools to uncover more vulnerabilities and improve security in enterprise environments.</p>
+            <p>Sybil&#x27;s performance underscores a growing need for advanced AI pentesting tools in enterprise environments. As LLM security and agent safety become critical priorities, traditional open-source frameworks like ARTEX, Cairn, and PentAGI fall short in both depth and precision. The results clearly show Sybil’s ability to uncover more vulnerabilities, especially at the highest severity, while maintaining strong accuracy.</p>
+            <p>The gap in access control vulnerabilities highlights a key weakness in current tools. Enterprises rely on these frameworks to test for critical issues, but Sybil’s ability to find nearly twice as many access control flaws demonstrates a clear need for better, more intelligent testing solutions. This isn’t just about finding bugs—it’s about protecting sensitive data and systems from real threats.</p>
+            <p>AI pentesting must evolve beyond one-time scans. Continuous testing that adapts to application changes is essential to stay ahead of attackers. Sybil’s approach aligns with this vision, offering a dynamic, scalable solution that outperforms existing tools in both breadth and precision. For security teams, this means a shift from reactive to proactive defense strategies.</p>
+          </article>
+          <article class="archive-item" id="post-33388">
+            <p class="archive-meta"><time datetime="2026-11-02">2 November 2026</time> &middot; on Dark Reading</p>
+            <h3>Vulnerability Scanners Aren&#x27;t the Problem—Risk Approach Is</h3>
+            <p>Vulnerability scanners are not the issue but the risk management approach is as the volume of vulnerabilities grows due to faster software development and AI.</p>
+            <p>The vulnerability scanner isn’t the problem. Our approach to risk is. AI accelerates vulnerability discovery and software development, demanding risk-based prioritization over scanning volume to manage security effectively.</p>
+            <p>The volume of vulnerabilities is growing. Software is being developed and deployed faster. Open-source components account for an enormous share of modern applications. And artificial intelligence is accelerating both the discovery of vulnerabilities and the development of the software that contains them.</p>
+            <p>The result is a fundamental mismatch between the speed at which risk is being created and the speed at which security teams can understand and address it. We can’t fix everything. Pretending we can doesn’t make us safer.</p>
+            <p>A vulnerability in an internet-facing application supporting a critical business function deserves a different level of attention than the same vulnerability in an isolated system with no meaningful path to exploitation. This is the direction vulnerability management is already moving—toward risk-based prioritization.</p>
+          </article>
           <article class="archive-item" id="post-32760">
             <p class="archive-meta"><time datetime="2026-11-01">1 November 2026</time> &middot; on Dark Reading</p>
             <h3>The Headless Enterprise Is Here. Is Security Ready?</h3>
@@ -231,6 +327,15 @@
             <p>This recognition from the SC Awards reinforces how critical it is to have professionals who understand both the technical and regulatory aspects of AI. TAISE provides the practical knowledge needed to build secure, compliant systems and manage risks effectively. It’s a step toward making AI safer and more trustworthy.</p>
             <p>For regulated sectors, having certified professionals who can navigate compliance and security challenges is essential. TAISE helps bridge the gap between innovation and security, ensuring organizations can adopt AI responsibly. It’s a valuable tool for teams looking to meet standards like NIST CSF and ISO 27001.</p>
             <p>The TAISE program validates expertise in a rapidly evolving field, which is crucial for staying ahead of threats. It’s not just about certification—it’s about building the skills needed to lead change and protect systems. This is exactly the kind of trusted expertise that regulated industries need.</p>
+          </article>
+          <article class="archive-item" id="post-33440">
+            <p class="archive-meta"><time datetime="2026-02-05">5 February 2026</time> &middot; on Risky</p>
+            <h3>Srsly Risky Biz: Google&#x27;s Cyber Disruption Unit Kicks Its First Goal</h3>
+            <p>Google disrupted a cybercrime network by combining technical analysis and legal action to block malicious apps and domains.</p>
+            <p>Google&#x27;s disruption of IPIDEA highlights the critical role of supply chain security and botnet defense. Residential proxies are a major enabler of cybercrime, allowing attackers to bypass blocklists and control devices. IPIDEA&#x27;s methods included malicious SDKs embedded in apps, which silently routed traffic for bad actors. This underscores the need for rigorous vetting of third-party integrations.</p>
+            <p>Google&#x27;s approach combined technical analysis with legal action. By sharing details about IPIDEA&#x27;s SDKs, they helped platforms like Android and Windows identify and block malicious apps. Legal takedowns of domains further weakened the network. This dual strategy shows the power of private sector action in disrupting cybercrime.</p>
+            <p>The incident also raises questions about the speed of legal responses. While Google acted swiftly, the process can take months, allowing criminals to adapt. Encouraging civil takedowns and streamlining legal procedures could help. Governments should support private sector efforts to close these gaps.</p>
+            <p>IPIDEA&#x27;s disruption is a win for cybersecurity, but more is needed. Private sector initiatives, combined with smarter legal frameworks, can make a real difference. Let&#x27;s keep pushing for proactive measures and collaboration.</p>
           </article>
         </div>
       </section>
