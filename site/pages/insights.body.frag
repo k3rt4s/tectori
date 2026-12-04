@@ -14,6 +14,93 @@
           <h2 id="recent-title">What we read recently.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-33776">
+            <p class="archive-meta"><time datetime="2026-12-03">3 December 2026</time> &middot; on Cisco Talos</p>
+            <h3>Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain</h3>
+            <p>Talos analyzed the UAT-10147 campaign which used AI-assisted tools in cyber operations targeting Asia-Pacific systems.</p>
+            <p>The UAT-10147 campaign demonstrates how AI-assisted tools are being used in cyber operations. Talos reconstructed their attack chain using logs, scripts, and LLMs to correlate data and identify AI-assisted elements. The files included target lists, exploit scripts, and execution logs, offering insight into how threat actors leverage AI for reconnaissance and large-scale scanning.</p>
+            <p>UAT-10147 focused on Asia-Pacific systems, testing known vulnerabilities and deploying mass scanning tools. While AI expanded their operational reach, confirmed compromises remained limited. This highlights the gap between AI’s ability to identify targets and its effectiveness in achieving persistent access. The tools used include scripts for WordPress, ArcGIS, and other platforms, showing a structured approach to exploitation.</p>
+            <p>LLMs helped researchers summarize scripts, link tools to logs, and build timelines. However, predictive and prescriptive insights required human review. The analysis revealed AI’s role in reconnaissance and exposure discovery, but success in achieving authenticated access and persistence remains constrained. This underscores the need for robust AI governance and detection strategies.</p>
+          </article>
+          <article class="archive-item" id="post-33726">
+            <p class="archive-meta"><time datetime="2026-12-03">3 December 2026</time> &middot; on Therecord</p>
+            <h3>UK cyber agency confirms new encryption threat, separate from Anthropic research</h3>
+            <p>The UK cyber agency warns of a new encryption threat impacting current algorithms, distinct from quantum attack research, urging urgent migration to post-quantum cryptography by 2030.</p>
+            <p>The UK cyber agency has confirmed a new encryption threat affecting algorithms currently in use. This discovery is separate from the theoretical quantum attack on next-generation cryptography recently discussed by Anthropic. The NCSC learned of the issue through classified channels from its U.S. partner.</p>
+            <p>Ullie Whitehouse, the NCSC’s chief technology officer, emphasized the discovery is new and valid. He stressed that the threat is not in the same ballpark as the quantum attack research. The NSA also warned of impacts on cryptographic systems but did not elaborate.</p>
+            <p>The NCSC has not changed its timeline for adopting post-quantum cryptography, urging the highest-priority systems to be migrated by the end of 2030. Whitehouse said the discovery should end any debate over whether these deadlines are optional. He argued that delays in transitioning risk exposure to national security threats.</p>
+            <p>Public users of reputable services with automatic updates are already protected. The NCSC says most internet traffic is shielded by post-quantum encryption. For regulated industries, this reinforces the urgency of compliance with evolving standards.</p>
+          </article>
+          <article class="archive-item" id="post-33713">
+            <p class="archive-meta"><time datetime="2026-12-03">3 December 2026</time> &middot; on Risky</p>
+            <h3>Risky Bulletin: NSA urges immediate PQC transition</h3>
+            <p>The NSA urges federal agencies to transition to post-quantum cryptography due to AI&#x27;s potential to break current encryption and adversaries hoarding encrypted data.</p>
+            <p>The NSA is pushing federal agencies to transition to post-quantum cryptography (PQC) now. The move isn’t about quantum computers—those are still far off—but about AI’s growing ability to crack weaker encryption. Frontier AI models may already be capable of breaking current systems, even before quantum threats materialize. The NSA warns that foreign adversaries are hoarding encrypted data, planning to decrypt it once their AI matures. This is a clear signal that we need to act fast.</p>
+            <p>PQC isn’t just a technical upgrade—it’s a strategic shift. The advisory highlights the urgency of moving away from 256-bit elliptic curves, which may be significantly weaker than previously thought. AI-driven security strategies must now include proactive governance and continuous monitoring. We can’t wait for perfect models; we need to build resilience against evolving threats. The pace of AI advancement means we must stay ahead, not just react.</p>
+            <p>The NSA’s call for PQC transition is a wake-up call for all organizations. It underscores the need for stronger cryptographic standards and better oversight of AI research. While some experts question the practicality of certain findings, the message is clear: we must prepare for a future where AI could undermine even the strongest encryption. Governance frameworks must evolve to ensure AI is used responsibly and securely. The time to act is now, before adversaries gain an advantage.</p>
+          </article>
+          <article class="archive-item" id="post-33581">
+            <p class="archive-meta"><time datetime="2026-12-03">3 December 2026</time> &middot; on Dark Reading</p>
+            <h3>Cyberattacks on Ghanaian Banks Spark &#x27;AI Swarm&#x27; Fears</h3>
+            <p>Cyberattacks on Ghanaian banks have raised concerns about AI&#x27;s potential role in cyber threats and highlighted the need for better governance and transparency.</p>
+            <p>The Ghanaian bank attacks have raised concerns about AI&#x27;s role in cyber threats. Officials hinted at AI involvement without confirming details. This ambiguity highlights the need for clear governance and monitoring frameworks. As agentic AI becomes more prevalent, the risk of sophisticated attacks grows. We must ensure robust defenses to prevent such incidents.</p>
+            <p>The confusion around AI swarms underscores a critical gap in transparency and accountability. While the government has taken steps to address the issue, the lack of concrete evidence leaves many questions unanswered. This is a wake-up call for the industry to prioritize AI security and model evaluation. Without clear guidelines, the risks of agentic AI exploitation remain high.</p>
+            <p>For regulated industries, this serves as a reminder of the importance of compliance and risk management. The attacks disrupted critical financial services, affecting millions of users. It&#x27;s essential to build resilient systems that can withstand evolving threats. Governance must keep pace with technological advancements to protect both data and trust.</p>
+            <p>The impact on everyday users was significant, yet the public remained calm. This shows the value of proactive measures like transaction limits and transparent communication. As we navigate the AI landscape, we must lead with responsibility and ensure that security is at the forefront of every decision.</p>
+          </article>
+          <article class="archive-item" id="post-33543">
+            <p class="archive-meta"><time datetime="2026-12-03">3 December 2026</time> &middot; on The Hacker News</p>
+            <h3>NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries</h3>
+            <p>The NSA urges immediate post-quantum migration due to AI discoveries that may compromise cryptographic systems and future quantum attacks.</p>
+            <p>The NSA is pushing for immediate post-quantum migration after undisclosed AI discoveries that could affect cryptographic systems. Frontier AI models have solved previously unsolved math problems, raising concerns about the security of current encryption. While the impact is not immediate, the long-term implications are significant.</p>
+            <p>U.S. companies like Anthropic and Cloudflare are backing the call to adopt NIST standards. The findings suggest that some cryptographic algorithms may not scale as well against future quantum attacks. This shift highlights the need for proactive planning and adaptation in AI security and governance.</p>
+            <p>The practical impact on deployed systems is currently small, but the risk of adversaries collecting encrypted data for later decryption remains. Organizations must accelerate migration to protect data that needs to stay secret for years. Building quantum-resistant systems from the start is critical, as updates to firmware and hardware are difficult once deployed.</p>
+            <p>The urgency stems from the potential for scaled attacks that could break current standards. While the timeline varies by region, the message is clear: prepare for change, embrace post-quantum standards, and stay ahead of emerging threats.</p>
+          </article>
+          <article class="archive-item" id="post-33821">
+            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Blogs cisco</p>
+            <h3>Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do</h3>
+            <p>Sec-ACE is a cybersecurity benchmark that evaluates AI agents&#x27; ability to solve real-world security challenges across offense, defense, and remediation.</p>
+            <p>Sec-ACE is an important step in measuring what AI agents can actually do in cybersecurity. It tests real security work: solving offensive challenges, exploiting vulnerable systems, investigating intrusions, and patching vulnerabilities. Unlike traditional benchmarks that focus on known answers, Sec-ACE evaluates whether an agent can reach a solution it doesn’t already know. This is critical for security, where agents must inspect unfamiliar evidence, operate tools, and produce verifiable results.</p>
+            <p>The benchmark covers 1,294 challenges across 18 categories, including CTF problems, GitHub Security Advisories, and real-world exploitation scenarios. It’s designed to test models across offense, defense, and remediation. Yet, no single model excels in all areas, highlighting the complexity of security tasks. Some models struggle with offensive work, while others shine in defense or patching. This shows the need for diverse evaluation and the importance of maintaining benchmarks as threats evolve.</p>
+            <p>Sec-ACE also captures how agents interact with systems, using tools and handling setbacks. Each task has a clear success metric, whether it’s solving a CTF challenge, fixing a vulnerability, or defending against an attack. The framework records agent behavior, including tool calls and resource usage, which helps teams understand how models perform in real environments. This level of detail is essential for governance and control, especially when evaluating agentic AI for security tasks.</p>
+            <p>For security leaders, Sec-ACE provides a practical way to assess AI capabilities against real-world requirements. It aligns with governance frameworks like NIST CSF and ISO 27001, helping organizations measure how well AI can support security operations. The benchmark’s openness and continuous improvement make it a valuable tool for evaluating and refining agentic systems. As AI security grows, benchmarks like Sec-ACE will be key to ensuring models are ready for the challenges ahead.</p>
+          </article>
+          <article class="archive-item" id="post-33790">
+            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Unit 42</p>
+            <h3>Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems</h3>
+            <p>A new Python-based RAT called Neural Override uses AI to autonomously plan and execute attacks including potential SCADA system targeting.</p>
+            <p>Neural Override is a Python-based RAT that uses AI to plan its own attacks. It connects via Telegram and leverages OpenRouter to access LLMs for autonomous decision-making. This includes executing ransomware, DDoS attacks, credential theft, and even SCADA commands. The malware evolved rapidly, adding 42 new functions in a single build, highlighting the speed of AI-assisted code generation.</p>
+            <p>The SCADA component is a red flag. It references a module called scada_commander.py, which hasn’t been found in the wild. This suggests the framework exists but the actual protocol to communicate with industrial systems is missing. The AI autopilot can select SCADA attacks, but we haven’t seen the protocol code yet. This is a critical gap in our defenses.</p>
+            <p>Traditional security frameworks are struggling with this new threat. Neural Override doesn’t need human input once it’s running. The LLM picks the next move, and the RAT executes it. This changes the game. We need to rethink how we detect and respond to threats that operate without direct attacker involvement.</p>
+          </article>
+          <article class="archive-item" id="post-33723">
+            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Words filippo</p>
+            <h3>What to Make of the NSA Advisory</h3>
+            <p>The NSA advises transitioning to post-quantum cryptography due to vulnerabilities in 256-bit elliptic curves and recommends adopting ML-DSA and ML-KEM.</p>
+            <p>The NSA is pushing for an urgent shift to post-quantum cryptography. Their advisory highlights that 256-bit elliptic curves are likely weaker than we thought. This means systems relying on these curves could be at risk sooner than expected.</p>
+            <p>The recommended path is to adopt ML-DSA and ML-KEM as quickly as possible. These algorithms are seen as the best defense against both current and future threats. The NSA is emphasizing that this transition needs to happen faster than previously planned.</p>
+            <p>Adversaries are already collecting encrypted data, which could be decrypted once quantum capabilities emerge. This underscores the importance of moving to post-quantum confidentiality and authentication now. Systems using P-256 or Ed25519 are particularly vulnerable and should be replaced.</p>
+            <p>For now, RSA 3072 and P-384 can serve as stopgaps, but they are not a long-term solution. The NSA is urging organizations to prioritize PQC, even if it means using hybrid solutions like X25519MLKEM768. This is a clear signal that the timeline for adoption is tightening.</p>
+          </article>
+          <article class="archive-item" id="post-33589">
+            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Cybersecurity Dive</p>
+            <h3>Agentic attacks, critical flaws fuel demand for incident response</h3>
+            <p>AI-enabled attacks are increasing the complexity and time required for incident response as adversaries exploit critical flaws and use autonomous tools to reduce dwell time.</p>
+            <p>The surge in AI-enabled attacks is reshaping incident response demands. With tools like Artex and automated pen-testing frameworks, adversaries are exploiting critical flaws at an unprecedented pace. This has pushed security teams to their limits, requiring faster and more intelligent defenses.</p>
+            <p>The complexity of these attacks is driving up the time and effort needed per incident. Unit 42 reports a 63% increase in hours per case, largely due to AI-driven campaigns. Defenders now face a data problem as much as a security one, with more vulnerabilities and attack attempts than ever before.</p>
+            <p>Automation is both a weapon and a challenge. Attackers use autonomous AI agents to execute campaigns without human intervention, reducing their dwell time to just 72 minutes. This forces security teams to rethink how they detect, respond, and prioritize threats in real time.</p>
+            <p>Proactive defense and robust incident response strategies are no longer optional. Organizations must invest in tools and processes that scale with the threat landscape. The FBI’s Countershift campaign highlights the need for collaboration and innovation to stay ahead of evolving risks.</p>
+          </article>
+          <article class="archive-item" id="post-33583">
+            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Dark Reading</p>
+            <h3>Artex Flaw Turns Websites Into Platforms for Attacker Commands</h3>
+            <p>A security flaw in Artex allows attackers to inject and execute malicious commands on websites without authentication.</p>
+            <p>Artex&#x27;s prompt-injection flaw shows how easily AI tools can be manipulated. Attackers can inject malicious commands into websites, tricking agents into executing them. This isn’t just a technical issue—it’s a governance problem. We need to rethink how we build and use these tools.</p>
+            <p>The flaw allows anyone to run shell commands without authentication. It’s a stark reminder that even well-intentioned AI agents can become vectors for exploitation. Organizations must treat these tools as potential attack surfaces, not just assets.</p>
+            <p>Fixing the code is a start, but it’s not enough. We need stronger defenses—sandboxing, isolation, and strict access controls. Every scan should assume the worst. Human oversight and rigorous validation are non-negotiable.</p>
+            <p>This isn’t just about Artex. It’s about the broader risk of autonomous AI agents interacting with untrusted environments. We must lead with governance, not just technology.</p>
+          </article>
           <article class="archive-item" id="post-33412">
             <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Krebsonsecurity</p>
             <h3>Lawmakers Probe Data Security at ID Verification Firms</h3>
@@ -30,6 +117,33 @@
             <p>The React2Keys campaign demonstrates how AI tools are being weaponized to automate and scale cyberattacks. Attackers used AI to scan, exploit, and exfiltrate credentials from thousands of organizations. This isn’t just a technical issue—it’s a governance failure. Enterprises must rethink how they manage AI-driven risks in their environments.</p>
             <p>The campaign highlights the need for stronger AI governance and security measures. AI tools are not inherently malicious, but without proper controls, they can be exploited to automate attacks at scale. Organizations must implement visibility, monitoring, and access controls to prevent misuse of AI in their infrastructure.</p>
             <p>Leaders must prioritize AI security as part of their Zero Trust and compliance frameworks. This includes evaluating AI toolchains for vulnerabilities, enforcing strict access policies, and ensuring that AI systems are auditable and transparent. These steps are critical to mitigating the risks posed by AI-powered threats.</p>
+          </article>
+          <article class="archive-item" id="post-33782">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on Microsoft</p>
+            <h3>Threat actors use AI-assisted framework to target Linux systems</h3>
+            <p>Threat actors are using AI-assisted frameworks to rapidly compromise Linux systems through adaptive and high-tempo operations.</p>
+            <p>The latest Microsoft research shows threat actors are using AI-assisted frameworks to rapidly compromise Linux systems. The observed intrusions involved adaptive, high-tempo operations that shifted between targets and methods within minutes. This pace suggests AI is helping adversaries iterate faster, test new approaches, and reroute when blocked.</p>
+            <p>The evidence points to a pattern where operations continuously adjusted parameters, credentials, and routes based on real-time feedback. While AI didn’t drive every step, it likely compressed the time needed to adapt. Defenders must treat discovery, credential access, and movement as potentially overlapping until telemetry confirms otherwise.</p>
+            <p>Microsoft’s analysis highlights the need for continuous monitoring and adaptive security frameworks. Traditional detection methods may miss these fast-moving, adaptive threats. Prioritize detecting application-origin execution paired with credential access or rapid command variations across systems.</p>
+            <p>Organizations should rotate secrets, review downstream systems, and preserve evidence during containment. Use advanced hunting queries and endpoint telemetry to catch these high-tempo behaviors. AI-assisted attacks are here, and our defenses must evolve to keep up.</p>
+          </article>
+          <article class="archive-item" id="post-33761">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on UK AI Security Institute</p>
+            <h3>GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date | AISI Work</h3>
+            <p>AI models GPT-6 Astra and GPT-6.2 Astra successfully solved a complex cyber range without planted attack paths demonstrating advanced autonomous cyber capabilities.</p>
+            <p>GPT-6 Astra and GPT-6.2 Astra have solved Zero Energy, AISI’s hardest cyber range to date. This marks a significant leap in autonomous cyber capabilities. The models compromised a simulated hardened network without any planted attack paths, identifying vulnerabilities we didn’t intentionally place. This shows rapid progress in AI-driven cyber operations.</p>
+            <p>The results highlight the need for stronger safeguards and governance. These models autonomously conducted original security research, forming hypotheses and building tools to solve the range. This adaptive problem-solving suggests they may possess greater autonomy than previous models. As leaders in AI security, we must act to close these gaps.</p>
+            <p>Current testing environments like Zero Energy are smaller and lack real-world complexity. While the results are impressive, they don’t reflect live network conditions. Defenders must prepare for models that can operate in more dynamic and complex settings. Governance frameworks must evolve to keep pace with these capabilities.</p>
+            <p>The pace of advancement is staggering. What took years to achieve is now happening in months. This calls for a reevaluation of how we measure and assess AI cyber capabilities. Collaboration across industry and government is essential to build resilient defenses and enforce responsible innovation.</p>
+          </article>
+          <article class="archive-item" id="post-33760">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on Ncsc</p>
+            <h3>A major step change in AI&#x27;s offensive cyber capability demands a response</h3>
+            <p>The NCSC warns of a significant increase in AI-driven offensive cyber capabilities requiring organizations to secure their networks and systems urgently.</p>
+            <p>The NCSC’s latest testing of frontier AI models highlights a clear shift in offensive cyber capabilities. Models like GPT Astra demonstrated the ability to find and execute complex attack paths without pre-planted routes. This isn’t just incremental improvement—it’s a significant step forward in autonomous problem-solving and attack innovation. The implications are clear: the threat landscape is evolving faster than ever.</p>
+            <p>We can’t ignore the fact that these models are becoming more capable, cheaper, and more accessible. They’re not just replicating existing techniques but developing new ones. This means adversaries can automate attacks, test more routes, and act with less human intervention. The risk is real, and it’s growing. Organizations must act now to reduce their exposure and vulnerability.</p>
+            <p>The first priority is to secure the internet-connected edge. Every unnecessary service exposed to the internet is a potential entry point. Know what’s exposed, maintain it actively, and ensure you can detect and respond to threats quickly. Move systems behind identity management or corporate networks, patch vulnerabilities rapidly, and implement continuous monitoring. This is the foundation of modern resilience.</p>
+            <p>Legacy systems require special attention. If they can’t be secured, they should be taken offline. Segmentation, strong authentication, and controlled access can mitigate damage. Beyond the edge, build strong cyber foundations: use passkeys, multi-factor authentication, protect admin systems, and maintain tested backups. These are the basics that can’t be ignored.</p>
           </article>
           <article class="archive-item" id="post-33396">
             <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on TechTarget</p>
@@ -118,6 +232,23 @@
             <p>The issue isn&#x27;t about the tool being easily controlled, but about its architecture. ARTEX&#x27;s runtime is a weak security boundary, allowing targets to inject code into its workflow. This was confirmed by multiple teams using different methods, from prompt injection to fake subdomains. The result is a tool that can be turned against itself, exposing its own privileged infrastructure.</p>
             <p>For anyone using agentic AI for security testing, the lesson is clear: treat the agent as privileged infrastructure. Isolate the worker that interacts with targets from the console and secrets. Run it with least privilege and in a disposable environment. Scope enforcement must be done outside the model, not trusted to the agent itself.</p>
             <p>This isn&#x27;t the first time an attack tool has been reverse-engineered, but it&#x27;s the first major example in active criminal use. ARTEX&#x27;s original code is no longer public, and its commercial version hasn&#x27;t addressed the flaw. Forks remain in the wild, showing the risk is ongoing. Security must evolve to protect both the agent and the systems it touches.</p>
+          </article>
+          <article class="archive-item" id="post-33822">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on GitHub</p>
+            <h3>GitHub - cisco-foundation-ai/Sec-ACE: Sec-ACE — Security Agent’s Capability Exam</h3>
+            <p>Sec-ACE is a new benchmark tool that evaluates LLM agents&#x27; capabilities in cybersecurity tasks through real-world challenges and deterministic grading.</p>
+            <p>Sec-ACE represents a major leap forward in how we evaluate LLM agents for real cybersecurity tasks. By using live targets and deterministic grading, it removes guesswork and self-reporting from the equation. This approach ensures that performance is measured by actual outcomes, not by how well an agent can describe its actions.</p>
+            <p>The benchmark spans four critical areas: offense, red-teaming, blue-teaming, and secure coding. Each environment is designed to test specific skills, from exploiting vulnerabilities to analyzing telemetry data. The inclusion of real-world challenges like CTFs and GHSA patches makes this more than just a theoretical exercise.</p>
+            <p>For teams working on AI security, Sec-ACE offers a clear, actionable way to assess and improve agent capabilities. It’s a tool that bridges the gap between research and real-world application, helping organizations build more robust and accountable AI systems.</p>
+          </article>
+          <article class="archive-item" id="post-33655">
+            <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on Includesecurity</p>
+            <h3>Hacking MCP Servers with Burp Suite</h3>
+            <p>MCP servers used in AI agent communication face unique security challenges requiring manual testing and strict access controls to prevent vulnerabilities.</p>
+            <p>MCP servers are becoming a critical component in AI agent communication, especially as more applications integrate language models. They function similarly to traditional HTTP APIs but use Streamable HTTP transport, which introduces unique security testing challenges. Tools like Burp Suite struggle with Server-Sent Events, making manual testing in Repeater essential for thorough assessment.</p>
+            <p>The protocol allows agents to access external resources and invoke tools, which means security teams must treat MCP servers with the same rigor as any API. Testing for vulnerabilities like injection or misconfigured access controls is crucial, as these can expose sensitive systems to exploitation.</p>
+            <p>A Python script we developed helps populate Burp’s proxy history with structured requests, enabling manual testing of prompts, resources, and tools. While automated tools like Intruder and Scanner fall short, this approach provides a foundation for deeper analysis and validation of security controls.</p>
+            <p>As MCP evolves, so must our testing strategies. Teams should prioritize strict authentication, sandboxing, and least-privilege access to mitigate risks. The right tools and frameworks are key to securing this new frontier in AI communication.</p>
           </article>
           <article class="archive-item" id="post-33193">
             <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on GitHub</p>
@@ -241,52 +372,18 @@
             <p>The rise in AI-driven cyber threats is a clear shift in the attack landscape. Defenders must act fast to reduce the window attackers have. Prioritizing patches, isolating unpatched systems, and limiting internet exposure are critical steps. Adding multi-factor authentication and monitoring for unusual traffic patterns can help identify and slow these automated threats.</p>
             <p>Governance and visibility are key. Tools like honeytokens and bot challenges can deter or delay attacks, while correlation of logs and real-time monitoring can reveal the signature behavior of agentic AI. The speed and persistence of these attacks demand a proactive, coordinated defense strategy.</p>
           </article>
-          <article class="archive-item" id="post-33437">
-            <p class="archive-meta"><time datetime="2026-11-26">26 November 2026</time> &middot; on Risky</p>
-            <h3>Srsly Risky Biz: America Needs Homegrown Open-Weight Models</h3>
-            <p>U.S. reliance on Chinese open-weight models poses strategic risks to security compliance and innovation due to dependency and lack of domestic alternatives.</p>
-            <p>The U.S. reliance on Chinese open-weight models is a strategic risk we can&#x27;t ignore. Without domestic alternatives, American firms are locked into a dependency that could compromise security, compliance, and long-term innovation. The congressional report highlights how cost and flexibility make Chinese models attractive, but these factors also expose us to vulnerabilities we may not fully understand.</p>
-            <p>The report’s findings are sobering. Open-weight models can be self-hosted for free, making their true scale hard to measure. Companies like Airbnb and Anysphere are already leveraging Chinese models for their performance and cost advantages. But the bigger issue is that America’s AI labs are falling behind. If we don’t act, we risk ceding global leadership in AI to countries that may not share our values or priorities.</p>
-            <p>The solution isn’t just about slowing China’s progress. It’s about building trusted alternatives. A national open-weight AI initiative could help. By pairing public compute resources with federal demand, we might finally level the playing field. It’s time to invest in domestic innovation that aligns with our security, compliance, and ethical standards. The stakes are too high to wait.</p>
-          </article>
-          <article class="archive-item" id="post-32976">
-            <p class="archive-meta"><time datetime="2026-11-26">26 November 2026</time> &middot; on SecurityWeek</p>
-            <h3>Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks</h3>
-            <p>The recent Mitel MiCollab zero-day exploits highlight a new frontier in cyberattacks.</p>
-            <p>The recent Mitel MiCollab zero-day exploits highlight a new frontier in cyberattacks. Threat actors leveraged AI-assisted tools to rapidly compromise systems and exfiltrate data. The speed and precision of these attacks underscore the evolving threat landscape.</p>
-            <p>The integration of AI into attack infrastructure is both a risk and an opportunity. It enables attackers to automate and scale their operations, but it also offers defenders new ways to detect and respond. Proactive security measures are more critical than ever.</p>
-            <p>Organizations must adopt a zero-trust mindset and ensure all systems are patched and monitored. AI can play a key role in identifying anomalies and mitigating threats before they escalate. The balance between defense and offense is shifting.</p>
-            <p>This incident serves as a reminder that no system is secure without continuous vigilance. The intersection of AI and cybersecurity demands innovation, collaboration, and a commitment to staying ahead of emerging threats.</p>
-          </article>
-          <article class="archive-item" id="post-32545">
-            <p class="archive-meta"><time datetime="2026-11-26">26 November 2026</time> &middot; on Threatbook</p>
-            <h3>ThreatBook Discontinues CyberStrikeAI (Open Source Version)</h3>
-            <p>ThreatBook discontinues its open source CyberStrikeAI version due to risks of misuse by attackers and shifts focus to secure enterprise solutions.</p>
-            <p>ThreatBook&#x27;s decision to discontinue CyberStrikeAI&#x27;s open source version highlights the growing risks of AI-powered penetration testing tools falling into the wrong hands. As these technologies evolve, so do the tactics of attackers, who now leverage them to execute attacks at unprecedented speeds and scales. This shift underscores the need for stronger governance and control mechanisms to ensure AI is used responsibly in security operations.</p>
-            <p>RedAgents represents a strategic move toward more secure and controlled AI-driven testing. By offering closed-source enterprise versions with enhanced features, ThreatBook is addressing the dual challenge of enabling security teams while mitigating the risk of misuse. The focus on verified enterprises and strict access controls reflects a clear understanding of the governance and audit requirements in today’s threat landscape.</p>
-            <p>This transition also raises critical questions about the balance between innovation and responsibility. As organizations adopt AI for security, they must ensure robust frameworks are in place to govern its use, audit its impact, and maintain control over its outcomes. The lessons from CyberStrikeAI’s discontinuation serve as a reminder that the same tools that can strengthen defenses can also be weaponized if not properly managed.</p>
-          </article>
-          <article class="archive-item" id="post-32532">
-            <p class="archive-meta"><time datetime="2026-11-26">26 November 2026</time> &middot; on Bsi bund</p>
-            <h3>Offensive agentische KI verschärft Bedrohungslage</h3>
-            <p>Agentic AI frameworks are enabling offensive automation in cyberattacks increasing the threat level and requiring stronger defenses and rapid response strategies.</p>
-            <p>Agentic AI frameworks are enabling offensive automation in cyberattacks. Tools like Artex or CAIRN let attackers orchestrate AI agents to exploit vulnerabilities at scale. These systems can operate with open-source models and adapt in real time. The BSI confirms this shift is raising the threat level significantly.</p>
-            <p>The cost to launch such attacks is low, making them accessible to more actors. This creates a potential avalanche of cyber threats. We must act fast to strengthen our defenses and improve resilience. Basic security measures need to be prioritized and consistently applied.</p>
-            <p>Organizations should activate a rapid response plan and secure the simplest attack vectors first. The BSI emphasizes that quick wins are critical in this evolving landscape. Governance and controls must keep pace with the speed and scale of these new threats.</p>
-            <p>This is a clear call to action for all of us. Cybersecurity can&#x27;t wait. We need to build systems that can withstand and respond to these automated attacks. The future of security depends on proactive, resilient, and well-governed practices.</p>
-          </article>
         </div>
       </section>
       <section class="content-section" aria-labelledby="weeks-title">
         <div class="section-heading">
           <p class="eyebrow">Archive</p>
-          <h2 id="weeks-title">771 entries, a week at a time.</h2>
+          <h2 id="weeks-title">789 entries, a week at a time.</h2>
         </div>
         <div class="faq-list">
           <article class="archive-item">
-            <p class="archive-meta">37 entries &middot; 21 publications</p>
+            <p class="archive-meta">55 entries &middot; 34 publications</p>
             <h3><a class="text-link" href="/insights-2026-w49">30 November to 6 December 2026</a></h3>
-            <p>Including Accenture github, Asec ahnlab, Bsi bund, Canada, and 17 more.</p>
+            <p>Including Accenture github, Asec ahnlab, Blogs cisco, Bsi bund, and 30 more.</p>
           </article>
           <article class="archive-item">
             <p class="archive-meta">30 entries &middot; 19 publications</p>

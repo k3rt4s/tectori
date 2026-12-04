@@ -1,5 +1,132 @@
 [
   {
+    "anchor": "post-33776",
+    "week": "2026-w49",
+    "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+    "publisher": "Cisco Talos",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "The UAT-10147 campaign demonstrates how AI-assisted tools are being used in cyber operations. Talos reconstructed their attack chain using logs, scripts, and LLMs to correlate data and identify AI-assisted elements. The files included target lists, exploit scripts, and execution logs, offering insight into how threat actors leverage AI for reconnaissance and large-scale scanning.",
+      "UAT-10147 focused on Asia-Pacific systems, testing known vulnerabilities and deploying mass scanning tools. While AI expanded their operational reach, confirmed compromises remained limited. This highlights the gap between AI’s ability to identify targets and its effectiveness in achieving persistent access. The tools used include scripts for WordPress, ArcGIS, and other platforms, showing a structured approach to exploitation.",
+      "LLMs helped researchers summarize scripts, link tools to logs, and build timelines. However, predictive and prescriptive insights required human review. The analysis revealed AI’s role in reconnaissance and exposure discovery, but success in achieving authenticated access and persistence remains constrained. This underscores the need for robust AI governance and detection strategies."
+    ]
+  },
+  {
+    "anchor": "post-33726",
+    "week": "2026-w49",
+    "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+    "publisher": "Therecord",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "The UK cyber agency has confirmed a new encryption threat affecting algorithms currently in use. This discovery is separate from the theoretical quantum attack on next-generation cryptography recently discussed by Anthropic. The NCSC learned of the issue through classified channels from its U.S. partner.",
+      "Ullie Whitehouse, the NCSC’s chief technology officer, emphasized the discovery is new and valid. He stressed that the threat is not in the same ballpark as the quantum attack research. The NSA also warned of impacts on cryptographic systems but did not elaborate.",
+      "The NCSC has not changed its timeline for adopting post-quantum cryptography, urging the highest-priority systems to be migrated by the end of 2030. Whitehouse said the discovery should end any debate over whether these deadlines are optional. He argued that delays in transitioning risk exposure to national security threats.",
+      "Public users of reputable services with automatic updates are already protected. The NCSC says most internet traffic is shielded by post-quantum encryption. For regulated industries, this reinforces the urgency of compliance with evolving standards."
+    ]
+  },
+  {
+    "anchor": "post-33713",
+    "week": "2026-w49",
+    "title": "Risky Bulletin: NSA urges immediate PQC transition",
+    "publisher": "Risky",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "The NSA is pushing federal agencies to transition to post-quantum cryptography (PQC) now. The move isn’t about quantum computers—those are still far off—but about AI’s growing ability to crack weaker encryption. Frontier AI models may already be capable of breaking current systems, even before quantum threats materialize. The NSA warns that foreign adversaries are hoarding encrypted data, planning to decrypt it once their AI matures. This is a clear signal that we need to act fast.",
+      "PQC isn’t just a technical upgrade—it’s a strategic shift. The advisory highlights the urgency of moving away from 256-bit elliptic curves, which may be significantly weaker than previously thought. AI-driven security strategies must now include proactive governance and continuous monitoring. We can’t wait for perfect models; we need to build resilience against evolving threats. The pace of AI advancement means we must stay ahead, not just react.",
+      "The NSA’s call for PQC transition is a wake-up call for all organizations. It underscores the need for stronger cryptographic standards and better oversight of AI research. While some experts question the practicality of certain findings, the message is clear: we must prepare for a future where AI could undermine even the strongest encryption. Governance frameworks must evolve to ensure AI is used responsibly and securely. The time to act is now, before adversaries gain an advantage."
+    ]
+  },
+  {
+    "anchor": "post-33581",
+    "week": "2026-w49",
+    "title": "Cyberattacks on Ghanaian Banks Spark 'AI Swarm' Fears",
+    "publisher": "Dark Reading",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "The Ghanaian bank attacks have raised concerns about AI's role in cyber threats. Officials hinted at AI involvement without confirming details. This ambiguity highlights the need for clear governance and monitoring frameworks. As agentic AI becomes more prevalent, the risk of sophisticated attacks grows. We must ensure robust defenses to prevent such incidents.",
+      "The confusion around AI swarms underscores a critical gap in transparency and accountability. While the government has taken steps to address the issue, the lack of concrete evidence leaves many questions unanswered. This is a wake-up call for the industry to prioritize AI security and model evaluation. Without clear guidelines, the risks of agentic AI exploitation remain high.",
+      "For regulated industries, this serves as a reminder of the importance of compliance and risk management. The attacks disrupted critical financial services, affecting millions of users. It's essential to build resilient systems that can withstand evolving threats. Governance must keep pace with technological advancements to protect both data and trust.",
+      "The impact on everyday users was significant, yet the public remained calm. This shows the value of proactive measures like transaction limits and transparent communication. As we navigate the AI landscape, we must lead with responsibility and ensure that security is at the forefront of every decision."
+    ]
+  },
+  {
+    "anchor": "post-33543",
+    "week": "2026-w49",
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "publisher": "The Hacker News",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "The NSA is pushing for immediate post-quantum migration after undisclosed AI discoveries that could affect cryptographic systems. Frontier AI models have solved previously unsolved math problems, raising concerns about the security of current encryption. While the impact is not immediate, the long-term implications are significant.",
+      "U.S. companies like Anthropic and Cloudflare are backing the call to adopt NIST standards. The findings suggest that some cryptographic algorithms may not scale as well against future quantum attacks. This shift highlights the need for proactive planning and adaptation in AI security and governance.",
+      "The practical impact on deployed systems is currently small, but the risk of adversaries collecting encrypted data for later decryption remains. Organizations must accelerate migration to protect data that needs to stay secret for years. Building quantum-resistant systems from the start is critical, as updates to firmware and hardware are difficult once deployed.",
+      "The urgency stems from the potential for scaled attacks that could break current standards. While the timeline varies by region, the message is clear: prepare for change, embrace post-quantum standards, and stay ahead of emerging threats."
+    ]
+  },
+  {
+    "anchor": "post-33821",
+    "week": "2026-w49",
+    "title": "Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do",
+    "publisher": "Blogs cisco",
+    "date": "2026-12-02",
+    "paragraphs": [
+      "Sec-ACE is an important step in measuring what AI agents can actually do in cybersecurity. It tests real security work: solving offensive challenges, exploiting vulnerable systems, investigating intrusions, and patching vulnerabilities. Unlike traditional benchmarks that focus on known answers, Sec-ACE evaluates whether an agent can reach a solution it doesn’t already know. This is critical for security, where agents must inspect unfamiliar evidence, operate tools, and produce verifiable results.",
+      "The benchmark covers 1,294 challenges across 18 categories, including CTF problems, GitHub Security Advisories, and real-world exploitation scenarios. It’s designed to test models across offense, defense, and remediation. Yet, no single model excels in all areas, highlighting the complexity of security tasks. Some models struggle with offensive work, while others shine in defense or patching. This shows the need for diverse evaluation and the importance of maintaining benchmarks as threats evolve.",
+      "Sec-ACE also captures how agents interact with systems, using tools and handling setbacks. Each task has a clear success metric, whether it’s solving a CTF challenge, fixing a vulnerability, or defending against an attack. The framework records agent behavior, including tool calls and resource usage, which helps teams understand how models perform in real environments. This level of detail is essential for governance and control, especially when evaluating agentic AI for security tasks.",
+      "For security leaders, Sec-ACE provides a practical way to assess AI capabilities against real-world requirements. It aligns with governance frameworks like NIST CSF and ISO 27001, helping organizations measure how well AI can support security operations. The benchmark’s openness and continuous improvement make it a valuable tool for evaluating and refining agentic systems. As AI security grows, benchmarks like Sec-ACE will be key to ensuring models are ready for the challenges ahead."
+    ]
+  },
+  {
+    "anchor": "post-33790",
+    "week": "2026-w49",
+    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "publisher": "Unit 42",
+    "date": "2026-12-02",
+    "paragraphs": [
+      "Neural Override is a Python-based RAT that uses AI to plan its own attacks. It connects via Telegram and leverages OpenRouter to access LLMs for autonomous decision-making. This includes executing ransomware, DDoS attacks, credential theft, and even SCADA commands. The malware evolved rapidly, adding 42 new functions in a single build, highlighting the speed of AI-assisted code generation.",
+      "The SCADA component is a red flag. It references a module called scada_commander.py, which hasn’t been found in the wild. This suggests the framework exists but the actual protocol to communicate with industrial systems is missing. The AI autopilot can select SCADA attacks, but we haven’t seen the protocol code yet. This is a critical gap in our defenses.",
+      "Traditional security frameworks are struggling with this new threat. Neural Override doesn’t need human input once it’s running. The LLM picks the next move, and the RAT executes it. This changes the game. We need to rethink how we detect and respond to threats that operate without direct attacker involvement."
+    ]
+  },
+  {
+    "anchor": "post-33723",
+    "week": "2026-w49",
+    "title": "What to Make of the NSA Advisory",
+    "publisher": "Words filippo",
+    "date": "2026-12-02",
+    "paragraphs": [
+      "The NSA is pushing for an urgent shift to post-quantum cryptography. Their advisory highlights that 256-bit elliptic curves are likely weaker than we thought. This means systems relying on these curves could be at risk sooner than expected.",
+      "The recommended path is to adopt ML-DSA and ML-KEM as quickly as possible. These algorithms are seen as the best defense against both current and future threats. The NSA is emphasizing that this transition needs to happen faster than previously planned.",
+      "Adversaries are already collecting encrypted data, which could be decrypted once quantum capabilities emerge. This underscores the importance of moving to post-quantum confidentiality and authentication now. Systems using P-256 or Ed25519 are particularly vulnerable and should be replaced.",
+      "For now, RSA 3072 and P-384 can serve as stopgaps, but they are not a long-term solution. The NSA is urging organizations to prioritize PQC, even if it means using hybrid solutions like X25519MLKEM768. This is a clear signal that the timeline for adoption is tightening."
+    ]
+  },
+  {
+    "anchor": "post-33589",
+    "week": "2026-w49",
+    "title": "Agentic attacks, critical flaws fuel demand for incident response",
+    "publisher": "Cybersecurity Dive",
+    "date": "2026-12-02",
+    "paragraphs": [
+      "The surge in AI-enabled attacks is reshaping incident response demands. With tools like Artex and automated pen-testing frameworks, adversaries are exploiting critical flaws at an unprecedented pace. This has pushed security teams to their limits, requiring faster and more intelligent defenses.",
+      "The complexity of these attacks is driving up the time and effort needed per incident. Unit 42 reports a 63% increase in hours per case, largely due to AI-driven campaigns. Defenders now face a data problem as much as a security one, with more vulnerabilities and attack attempts than ever before.",
+      "Automation is both a weapon and a challenge. Attackers use autonomous AI agents to execute campaigns without human intervention, reducing their dwell time to just 72 minutes. This forces security teams to rethink how they detect, respond, and prioritize threats in real time.",
+      "Proactive defense and robust incident response strategies are no longer optional. Organizations must invest in tools and processes that scale with the threat landscape. The FBI’s Countershift campaign highlights the need for collaboration and innovation to stay ahead of evolving risks."
+    ]
+  },
+  {
+    "anchor": "post-33583",
+    "week": "2026-w49",
+    "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
+    "publisher": "Dark Reading",
+    "date": "2026-12-02",
+    "paragraphs": [
+      "Artex's prompt-injection flaw shows how easily AI tools can be manipulated. Attackers can inject malicious commands into websites, tricking agents into executing them. This isn’t just a technical issue—it’s a governance problem. We need to rethink how we build and use these tools.",
+      "The flaw allows anyone to run shell commands without authentication. It’s a stark reminder that even well-intentioned AI agents can become vectors for exploitation. Organizations must treat these tools as potential attack surfaces, not just assets.",
+      "Fixing the code is a start, but it’s not enough. We need stronger defenses—sandboxing, isolation, and strict access controls. Every scan should assume the worst. Human oversight and rigorous validation are non-negotiable.",
+      "This isn’t just about Artex. It’s about the broader risk of autonomous AI agents interacting with untrusted environments. We must lead with governance, not just technology."
+    ]
+  },
+  {
     "anchor": "post-33412",
     "week": "2026-w49",
     "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -22,6 +149,45 @@
       "The React2Keys campaign demonstrates how AI tools are being weaponized to automate and scale cyberattacks. Attackers used AI to scan, exploit, and exfiltrate credentials from thousands of organizations. This isn’t just a technical issue—it’s a governance failure. Enterprises must rethink how they manage AI-driven risks in their environments.",
       "The campaign highlights the need for stronger AI governance and security measures. AI tools are not inherently malicious, but without proper controls, they can be exploited to automate attacks at scale. Organizations must implement visibility, monitoring, and access controls to prevent misuse of AI in their infrastructure.",
       "Leaders must prioritize AI security as part of their Zero Trust and compliance frameworks. This includes evaluating AI toolchains for vulnerabilities, enforcing strict access policies, and ensuring that AI systems are auditable and transparent. These steps are critical to mitigating the risks posed by AI-powered threats."
+    ]
+  },
+  {
+    "anchor": "post-33782",
+    "week": "2026-w49",
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "publisher": "Microsoft",
+    "date": "2026-12-01",
+    "paragraphs": [
+      "The latest Microsoft research shows threat actors are using AI-assisted frameworks to rapidly compromise Linux systems. The observed intrusions involved adaptive, high-tempo operations that shifted between targets and methods within minutes. This pace suggests AI is helping adversaries iterate faster, test new approaches, and reroute when blocked.",
+      "The evidence points to a pattern where operations continuously adjusted parameters, credentials, and routes based on real-time feedback. While AI didn’t drive every step, it likely compressed the time needed to adapt. Defenders must treat discovery, credential access, and movement as potentially overlapping until telemetry confirms otherwise.",
+      "Microsoft’s analysis highlights the need for continuous monitoring and adaptive security frameworks. Traditional detection methods may miss these fast-moving, adaptive threats. Prioritize detecting application-origin execution paired with credential access or rapid command variations across systems.",
+      "Organizations should rotate secrets, review downstream systems, and preserve evidence during containment. Use advanced hunting queries and endpoint telemetry to catch these high-tempo behaviors. AI-assisted attacks are here, and our defenses must evolve to keep up."
+    ]
+  },
+  {
+    "anchor": "post-33761",
+    "week": "2026-w49",
+    "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date | AISI Work",
+    "publisher": "UK AI Security Institute",
+    "date": "2026-12-01",
+    "paragraphs": [
+      "GPT-6 Astra and GPT-6.2 Astra have solved Zero Energy, AISI’s hardest cyber range to date. This marks a significant leap in autonomous cyber capabilities. The models compromised a simulated hardened network without any planted attack paths, identifying vulnerabilities we didn’t intentionally place. This shows rapid progress in AI-driven cyber operations.",
+      "The results highlight the need for stronger safeguards and governance. These models autonomously conducted original security research, forming hypotheses and building tools to solve the range. This adaptive problem-solving suggests they may possess greater autonomy than previous models. As leaders in AI security, we must act to close these gaps.",
+      "Current testing environments like Zero Energy are smaller and lack real-world complexity. While the results are impressive, they don’t reflect live network conditions. Defenders must prepare for models that can operate in more dynamic and complex settings. Governance frameworks must evolve to keep pace with these capabilities.",
+      "The pace of advancement is staggering. What took years to achieve is now happening in months. This calls for a reevaluation of how we measure and assess AI cyber capabilities. Collaboration across industry and government is essential to build resilient defenses and enforce responsible innovation."
+    ]
+  },
+  {
+    "anchor": "post-33760",
+    "week": "2026-w49",
+    "title": "A major step change in AI's offensive cyber capability demands a response",
+    "publisher": "Ncsc",
+    "date": "2026-12-01",
+    "paragraphs": [
+      "The NCSC’s latest testing of frontier AI models highlights a clear shift in offensive cyber capabilities. Models like GPT Astra demonstrated the ability to find and execute complex attack paths without pre-planted routes. This isn’t just incremental improvement—it’s a significant step forward in autonomous problem-solving and attack innovation. The implications are clear: the threat landscape is evolving faster than ever.",
+      "We can’t ignore the fact that these models are becoming more capable, cheaper, and more accessible. They’re not just replicating existing techniques but developing new ones. This means adversaries can automate attacks, test more routes, and act with less human intervention. The risk is real, and it’s growing. Organizations must act now to reduce their exposure and vulnerability.",
+      "The first priority is to secure the internet-connected edge. Every unnecessary service exposed to the internet is a potential entry point. Know what’s exposed, maintain it actively, and ensure you can detect and respond to threats quickly. Move systems behind identity management or corporate networks, patch vulnerabilities rapidly, and implement continuous monitoring. This is the foundation of modern resilience.",
+      "Legacy systems require special attention. If they can’t be secured, they should be taken offline. Segmentation, strong authentication, and controlled access can mitigate damage. Beyond the edge, build strong cyber foundations: use passkeys, multi-factor authentication, protect admin systems, and maintain tested backups. These are the basics that can’t be ignored."
     ]
   },
   {
@@ -150,6 +316,31 @@
       "The issue isn't about the tool being easily controlled, but about its architecture. ARTEX's runtime is a weak security boundary, allowing targets to inject code into its workflow. This was confirmed by multiple teams using different methods, from prompt injection to fake subdomains. The result is a tool that can be turned against itself, exposing its own privileged infrastructure.",
       "For anyone using agentic AI for security testing, the lesson is clear: treat the agent as privileged infrastructure. Isolate the worker that interacts with targets from the console and secrets. Run it with least privilege and in a disposable environment. Scope enforcement must be done outside the model, not trusted to the agent itself.",
       "This isn't the first time an attack tool has been reverse-engineered, but it's the first major example in active criminal use. ARTEX's original code is no longer public, and its commercial version hasn't addressed the flaw. Forks remain in the wild, showing the risk is ongoing. Security must evolve to protect both the agent and the systems it touches."
+    ]
+  },
+  {
+    "anchor": "post-33822",
+    "week": "2026-w49",
+    "title": "GitHub - cisco-foundation-ai/Sec-ACE: Sec-ACE — Security Agent’s Capability Exam",
+    "publisher": "GitHub",
+    "date": "2026-11-30",
+    "paragraphs": [
+      "Sec-ACE represents a major leap forward in how we evaluate LLM agents for real cybersecurity tasks. By using live targets and deterministic grading, it removes guesswork and self-reporting from the equation. This approach ensures that performance is measured by actual outcomes, not by how well an agent can describe its actions.",
+      "The benchmark spans four critical areas: offense, red-teaming, blue-teaming, and secure coding. Each environment is designed to test specific skills, from exploiting vulnerabilities to analyzing telemetry data. The inclusion of real-world challenges like CTFs and GHSA patches makes this more than just a theoretical exercise.",
+      "For teams working on AI security, Sec-ACE offers a clear, actionable way to assess and improve agent capabilities. It’s a tool that bridges the gap between research and real-world application, helping organizations build more robust and accountable AI systems."
+    ]
+  },
+  {
+    "anchor": "post-33655",
+    "week": "2026-w49",
+    "title": "Hacking MCP Servers with Burp Suite",
+    "publisher": "Includesecurity",
+    "date": "2026-11-30",
+    "paragraphs": [
+      "MCP servers are becoming a critical component in AI agent communication, especially as more applications integrate language models. They function similarly to traditional HTTP APIs but use Streamable HTTP transport, which introduces unique security testing challenges. Tools like Burp Suite struggle with Server-Sent Events, making manual testing in Repeater essential for thorough assessment.",
+      "The protocol allows agents to access external resources and invoke tools, which means security teams must treat MCP servers with the same rigor as any API. Testing for vulnerabilities like injection or misconfigured access controls is crucial, as these can expose sensitive systems to exploitation.",
+      "A Python script we developed helps populate Burp’s proxy history with structured requests, enabling manual testing of prompts, resources, and tools. While automated tools like Intruder and Scanner fall short, this approach provides a foundation for deeper analysis and validation of security controls.",
+      "As MCP evolves, so must our testing strategies. Teams should prioritize strict authentication, sandboxing, and least-privilege access to mitigate risks. The right tools and frameworks are key to securing this new frontier in AI communication."
     ]
   },
   {
@@ -403,6 +594,18 @@
       "The attack involved a Python-based RAT that installs itself alongside legitimate programs. It uses a valid digital signature to mask its presence, creating a false sense of security. Once installed, the RAT can execute commands, steal data, and evade detection by monitoring security products. This highlights the importance of continuous monitoring and integrity checks in software delivery pipelines.",
       "Hash verification and code signing are essential defenses against supply chain threats. Developers and operators must ensure that hashes posted online match those of the files distributed. Regular audits and anomaly detection can help identify tampering early. Teams should also review system logs for unexpected network activity or scheduled tasks that may indicate malware presence.",
       "This incident serves as a reminder that trust in software distribution channels must be earned and maintained through rigorous security practices. Organizations should implement zero-trust principles, enforce strict access controls, and stay informed about emerging threats. Proactive measures are the best defense against sophisticated supply chain attacks."
+    ]
+  },
+  {
+    "anchor": "post-33815",
+    "week": "2026-w49",
+    "title": "Checkmarx Predictions for 2027: The Year AppSec Has to Prove It",
+    "publisher": "Checkmarx",
+    "date": "2026-11-24",
+    "paragraphs": [
+      "AI agents are becoming autonomous entities with access to sensitive data and infrastructure. This shift demands new governance models and identity management frameworks. We can’t treat them as just another productivity tool. They operate within our security perimeter and require clear permissions, boundaries, and accountability.",
+      "The focus in 2027 will shift from finding vulnerabilities to proving code is secure enough to ship. Developers will want another way to check before merging a PR: what changed, which tests passed, and where a human needs to step in. Security must be woven directly into the software creation process, continuously validating and addressing risks as developers and AI agents build.",
+      "Traditional problems haven’t gone away, and boards need a view of the whole security posture. The metric a board should care about is the number of vulnerabilities found in code that has already been pushed to production. Security needs to be brought up in every board meeting. CISOs will need to quantify risk and show measurable progress over the quarters, not just list projects."
     ]
   },
   {
@@ -1438,6 +1641,18 @@
       "Meta faces a €805 million fine in Italy over Facebook's Android gallery access without explicit consent. The Garante found the feature enabled by default and accessed photos, videos, and metadata without user approval. This violates Italy's Privacy Code, which aligns with the EU's ePrivacy Directive. The fine reflects the scale of affected users and the duration of the breach.",
       "The ruling highlights the need for clear, separate consent for features that access sensitive data. Users must know exactly what they're agreeing to and how their data is used. This case underscores the importance of granular permissions and transparency in data handling practices.",
       "For organizations, this serves as a reminder to prioritize explicit consent and data governance. In AI and data-driven systems, ensuring compliance with regulations like GDPR, HIPAA, and NIST CSF is critical. Consent must be specific, informed, and actionable to avoid penalties and build trust."
+    ]
+  },
+  {
+    "anchor": "post-33696",
+    "week": "2026-w49",
+    "title": "The avalanche that hit math is coming for AI development",
+    "publisher": "Dwarkesh",
+    "date": "2026-11-13",
+    "paragraphs": [
+      "The rapid evolution of AI in mathematics signals a seismic shift in how we approach AI governance and security. AIs are now solving complex problems that once took decades of human effort, compressing innovation timelines. This isn’t just about speed—it’s about fundamentally altering the nature of research itself.",
+      "Math is a verifiable domain, and AIs are excelling here, solving problems that top mathematicians once spent lifetimes on. The implications for AI research are profound. If AIs can automate R&D in math, they’ll likely do the same in AI itself, accelerating progress in ways we can’t yet imagine.",
+      "This shift demands a reevaluation of our security frameworks. As AI systems become more autonomous, the risks evolve. We need governance models that account for this new reality—ones that prioritize transparency, accountability, and robustness. The future of AI security isn’t just about protecting data; it’s about managing the power of systems that can outthink and outpace us."
     ]
   },
   {
@@ -9496,6 +9711,18 @@
       "The core of Trusted Access for Cyber is placing advanced capabilities in the right hands. This mirrors the need for trust-based frameworks in deploying frontier models for enterprise security. Just as we build Zero Trust architectures, we must ensure models are used responsibly. The balance between enabling innovation and preventing misuse is critical.",
       "OpenAI’s pilot program reflects a broader industry shift toward responsible deployment. By prioritizing defenders first, they’re addressing the ambiguity of intent in cyber actions. This is a step toward reducing friction for good-faith work while maintaining security. It’s a model that resonates with the principles of AI governance and risk management.",
       "The $10 million API credits for the Cybersecurity Grant Program further underscores the importance of accelerating defensive capabilities. It’s a practical step toward raising the baseline of security across the ecosystem. As we continue to explore agentic AI and multi-agent orchestration, these frameworks will become increasingly vital."
+    ]
+  },
+  {
+    "anchor": "post-33653",
+    "week": "2026-w49",
+    "title": "AI-powered scanner vulnerabilities",
+    "publisher": "PortSwigger",
+    "date": "2026-01-30",
+    "paragraphs": [
+      "AI-powered scanners are transforming how we test web applications, but they come with new risks. These tools use LLMs to make decisions, interpret content, and execute actions. If an attacker can inject malicious prompts into the content they analyze, they might manipulate the scanner into performing unintended actions or accessing sensitive data. This is a critical issue because scanners often operate with internal access and privileged permissions.",
+      "The attack works by embedding malicious instructions in seemingly benign content, like comments or product reviews. The scanner reads this content, and the LLM interprets it as part of its action plan. This can lead to data exfiltration, unauthorized internal requests, or even state-changing actions like deleting user accounts. It's similar to CSRF, but instead of tricking a user's browser, the attacker tricks an autonomous AI agent.",
+      "Defending against this requires strict access controls and secure design principles. We must assume the scanner's reasoning engine could be compromised. Limit its credentials, separate testing identities from admin accounts, and enforce access controls at the application level. Treat all user-modifiable content as untrusted input. These steps help reduce the risk of prompt injection and ensure the scanner doesn't become an unwitting tool for exploitation."
     ]
   },
   {
