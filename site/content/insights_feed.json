@@ -1,5 +1,96 @@
 [
   {
+    "anchor": "post-33985",
+    "week": "2026-w49",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "publisher": "The Hacker News",
+    "date": "2026-12-04",
+    "paragraphs": [
+      "The UK's new ransomware payment ban signals a clear shift in how regulated sectors approach compliance and risk. Public sector entities and critical infrastructure will no longer be allowed to pay ransoms, removing a financial incentive for cybercriminals. This move aligns with broader efforts to strengthen governance and deter attacks through proactive measures.",
+      "Urgent reporting requirements now apply to medium and large organizations. They must notify authorities within 72 hours of an attack and submit detailed reports after 28 days. This creates a clearer framework for tracking threats and improving collective defense. Smaller businesses will also be encouraged to report, though they aren't required to.",
+      "The ban is part of a larger strategy to disrupt ransomware operations. Combined with £90 million in funding for cybersecurity support, it aims to equip organizations with the tools they need to prevent and respond to attacks. For compliance teams, this means reevaluating existing policies to ensure alignment with new reporting and governance standards.",
+      "The implications for risk management are significant. Organizations must now embed transparency and accountability into their operations. Proactive frameworks that include threat intelligence, incident response, and continuous monitoring will be essential. Compliance isn't just about meeting requirements—it's about building resilience."
+    ]
+  },
+  {
+    "anchor": "post-34247",
+    "week": "2026-w49",
+    "title": "Written statements - Written questions, answers and statements - UK Parliament",
+    "publisher": "Questions Statements parliament",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "The UK's new ransomware payment ban and reporting regime marks a significant step in disrupting the ransomware business model. By targeting public sector bodies and critical national infrastructure, the government aims to reduce financial incentives for cybercriminals. This aligns with broader efforts to protect essential services and public trust.",
+      "The reporting requirements for medium and large organisations provide valuable data to understand the threat landscape. Timely reporting enables better coordination between law enforcement and intelligence agencies, improving response and investigation capabilities. This transparency also ensures victims receive appropriate support and guidance.",
+      "For enterprise security operations, these measures underscore the need for robust incident response frameworks. The 72-hour and 28-day reporting windows demand clear playbooks and cross-functional collaboration. Teams must be prepared to act swiftly while maintaining compliance with evolving regulatory expectations.",
+      "The ban also highlights the growing role of governance in mitigating ransomware risks. Security leaders must integrate policy, compliance, and operational readiness to address both the technical and strategic dimensions of the threat. This is particularly critical for critical national infrastructure and public sector entities."
+    ]
+  },
+  {
+    "anchor": "post-34180",
+    "week": "2026-w49",
+    "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+    "publisher": "Schneier",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "The NSA is pushing for a rapid shift to post-quantum cryptography. This comes after recent discoveries that affect current cryptographic systems. Quantum computing and AI cryptanalysis pose significant risks to encryption. The move is urgent, but the algorithms are still under scrutiny. This raises concerns about their long-term security.",
+      "The NSA is advising systems to move away from certain elliptic curves and algorithms. This includes P-256 and Ed25519. They’re also highlighting the need to check for approved algorithms in CNSA 2.0. This signals a broader shift in cryptographic practices. It’s a clear warning about the evolving threat landscape.",
+      "The NSA is endorsing hybrid key exchanges like X25519MLKEM768. This suggests a pragmatic approach to transition. While the urgency is clear, the risks of AI cryptanalysis remain. Organizations must plan for infrastructure upgrades. Proactive steps are essential to stay ahead of emerging threats.",
+      "This is a critical moment for enterprise security. The shift to post-quantum cryptography is not just about algorithms. It’s about preparing for a future where traditional encryption may no longer suffice. The NSA’s guidance underscores the need for immediate action. Stay informed and start planning."
+    ]
+  },
+  {
+    "anchor": "post-34149",
+    "week": "2026-w49",
+    "title": "The hidden IAM problem inside UC and collaboration platforms",
+    "publisher": "TechTarget",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "The hidden IAM problem inside UC and collaboration platforms is becoming a critical security risk. As organizations adopt multiple tools, inconsistent policies and blind spots emerge. Attackers or careless users can exploit these gaps, especially with AI tools now integrated into workflows. This complexity demands a stronger focus on identity and access management.",
+      "Zero trust is essential for securing IAM in this environment. It ensures access is granted only when needed and verifies all entities, including devices and third-party apps. This approach reduces risk by limiting what users and AI agents can access. It also helps protect against compromised hardware and rogue access from external platforms.",
+      "AI-based attacks are increasingly targeting IAM, using deepfakes and phishing to steal identities. Voice biometrics, once a strong validation method, is now under threat. Organizations are adding multi-factor authentication and other verification steps to counter these risks. Third-party security platforms are also critical for monitoring and enforcing compliance across all collaboration tools.",
+      "UC and security teams must collaborate closely. Successful companies involve security leaders in app selection and implementation. This partnership ensures alignment on policies and reduces risks. Investing in third-party platforms improves detection and mitigation times, delivering better ROI from collaboration investments."
+    ]
+  },
+  {
+    "anchor": "post-34148",
+    "week": "2026-w49",
+    "title": "Cybersecurity experts urge calm as government encryption warnings spark confusion",
+    "publisher": "Cybersecurity Dive",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "The U.S. government has issued coordinated warnings about AI advancements potentially impacting cryptographic security. These statements emphasize the need for organizations to accelerate their adoption of post-quantum cryptography. While the agencies stress that current encryption isn't immediately at risk, the rapid evolution of AI necessitates proactive upgrades to digital infrastructure.",
+      "The NSA has long advocated for transitioning to PQC, citing the threat of quantum computers breaking standard encryption. Leading AI companies have endorsed these warnings without disclosing specifics. This lack of detail has sparked debate within the cybersecurity community about whether AI models could undermine RSA or ECC, which underpin critical systems like banking and healthcare.",
+      "Experts suggest the government's message is more about urgency than an imminent crisis. Nicholas Weaver noted that the NSA's guidance aligns with prior calls for PQC adoption. Former CISA Director Chris Krebs emphasized that the warnings should be seen as a push for faster migration rather than an indication of current vulnerabilities.",
+      "While quantum threats remain a concern, some experts also highlight the possibility of AI finding non-quantum methods to break cryptographic algorithms. Steven Bellovin warned that efficient factoring or RSA-cracking algorithms could be devastating. Nevertheless, businesses should focus on advancing their encryption strategies rather than reacting to speculation."
+    ]
+  },
+  {
+    "anchor": "post-34141",
+    "week": "2026-w49",
+    "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+    "publisher": "Dark Reading",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "AWS's new Continuum features are a significant step forward in managing agentic AI security. The tools are designed to detect threats, rogue agents, and vulnerabilities across cloud and AI systems, helping organizations stay ahead of potential attacks. These capabilities are especially important as AI agents become more prevalent and traditional security practices struggle to keep up.",
+      "Continuum for Agents introduces a way to monitor and control AI agents across multiple cloud platforms. It identifies agents, traces their origins, and checks if they've drifted beyond their intended scope. This helps enterprises maintain tighter access controls and ensure agents operate within defined boundaries. It's a practical approach to governance in an environment where agents are becoming the norm.",
+      "The Software Supply Chain enhancements use AI to block malicious packages and agent skills before they reach developers or code. This proactive measure is critical in an ecosystem where open-source components are a common vector for attacks. AWS's approach aligns with industry efforts to secure the supply chain, but it's just one piece of the puzzle.",
+      "Security is a shared responsibility, and while AWS is making strides with Continuum, organizations should still work with multiple vendors to secure their AI infrastructure. The tools are a helpful addition, but they don't replace the need for comprehensive security strategies and governance frameworks."
+    ]
+  },
+  {
+    "anchor": "post-34137",
+    "week": "2026-w49",
+    "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+    "publisher": "Dark Reading",
+    "date": "2026-12-03",
+    "paragraphs": [
+      "The UK's new ransomware regulations mark a significant shift in how governments approach cyber threats. By banning ransom payments for public sector and critical infrastructure organizations, the government is attempting to disrupt the extortion economy. This move aligns with broader global efforts, though the UK is the first to implement such a ban at the national level. The goal is to reduce financial incentives for cybercriminals and shift focus toward proactive defense.",
+      "The requirement for incident reporting within 72 hours and detailed reports within 28 days adds another layer of accountability. While these measures aim to improve transparency and response, they also introduce complexity. As Kat Sommer points out, overlapping regulatory frameworks can create administrative burdens rather than enhancing resilience. It's crucial that new obligations are integrated thoughtfully to avoid overwhelming security teams during crises.",
+      "The ban on ransom payments isn't without risks. Cybercriminals are adapting, shifting from encrypted data to threats of data exposure. Refusing payments could lead to public data breaches, especially in sectors like healthcare and energy. The challenge lies in ensuring organizations are prepared with robust incident response and disaster recovery plans. Without this, the ban could inadvertently shift attacks to less protected sectors.",
+      "The UK's approach reflects a growing trend toward regulatory intervention in cybersecurity. However, success depends on balancing compliance with operational resilience. The National Cyber Action Plan will be key in shaping how these policies are implemented. Ultimately, the goal should be to strengthen defenses without creating new vulnerabilities. The UK's experiment could set a precedent for others to follow."
+    ]
+  },
+  {
     "anchor": "post-33776",
     "week": "2026-w49",
     "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
@@ -60,6 +151,31 @@
       "U.S. companies like Anthropic and Cloudflare are backing the call to adopt NIST standards. The findings suggest that some cryptographic algorithms may not scale as well against future quantum attacks. This shift highlights the need for proactive planning and adaptation in AI security and governance.",
       "The practical impact on deployed systems is currently small, but the risk of adversaries collecting encrypted data for later decryption remains. Organizations must accelerate migration to protect data that needs to stay secret for years. Building quantum-resistant systems from the start is critical, as updates to firmware and hardware are difficult once deployed.",
       "The urgency stems from the potential for scaled attacks that could break current standards. While the timeline varies by region, the message is clear: prepare for change, embrace post-quantum standards, and stay ahead of emerging threats."
+    ]
+  },
+  {
+    "anchor": "post-34264",
+    "week": "2026-w49",
+    "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts",
+    "publisher": "SANS Internet Storm Center",
+    "date": "2026-12-02",
+    "paragraphs": [
+      "People who set up AI agents on Linux servers in 2026 may have created local accounts using default usernames like claude or openclaw. These names now appear in SSH login attempts far more than before.",
+      "Bots are trying these usernames with common passwords. The same list of usernames and passwords is used across multiple IPs. This shows how easy it is for attackers to exploit weak defaults.",
+      "Many setup guides suggest using the agent's name as the username and granting sudo access. That’s a recipe for risk. If a bot gets into that account, it can take control of the system.",
+      "Check your servers for accounts named after AI tools. Disable password logins or use strong passwords. Remove SSH access if the agent only works locally. Secure your infrastructure."
+    ]
+  },
+  {
+    "anchor": "post-34198",
+    "week": "2026-w49",
+    "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+    "publisher": "SecurityWeek",
+    "date": "2026-12-02",
+    "paragraphs": [
+      "Federal agencies are facing a new wave of cyberattacks powered by agentic offensive frameworks. These AI-driven tools automate attack stages, enabling threat actors to strike faster and at a larger scale. CISA has observed multiple incidents involving frameworks like Artex and PentAGI, highlighting the growing threat. The key isn’t the tools themselves but how they’re used to exploit existing vulnerabilities.",
+      "Defenders must adapt by embracing defense-in-depth strategies. Reduce exposure, patch promptly, and enforce strong authentication. Network segmentation and least privilege are critical. These measures slow down attackers and limit the damage. The FBI’s Countershift initiative emphasizes the need for rapid response and clear escalation paths to ensure incidents are addressed before they escalate.",
+      "AI can be a double-edged sword. While it aids in testing, not all frameworks follow rules of engagement. Armadin’s findings show some tools leave environments vulnerable by bypassing safety protocols. In production, adherence to agreed-upon rules is non-negotiable. Before deploying any framework, confidence in its behavior is essential to avoid unintended consequences."
     ]
   },
   {
