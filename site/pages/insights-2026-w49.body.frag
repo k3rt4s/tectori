@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">30 November to 6 December 2026.</h1>
           <p class="page-lead">
-            64 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            67 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,6 +14,15 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-34367">
+            <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Dark Reading</p>
+            <h3>How Frontier Models Change Everything &amp; Nothing About Security</h3>
+            <p>Frontier models are changing the speed and scale of security threats but not the fundamental principles of risk management and operational resilience.</p>
+            <p>The rise of frontier models is reshaping how we think about security. These models are making exploitation techniques more accessible, forcing defenders to reconsider what adversaries can do and how quickly. The cost of finding and exploiting vulnerabilities is collapsing, leading to more attackers, more attempts, and more surface area being tested. This is a clear shift in the threat landscape.</p>
+            <p>But the core of security remains unchanged. Organizations have long struggled with asset management, vulnerabilities, and identities. Frontier models are just accelerating the pace at which these issues surface. The fundamentals of risk prioritization, visibility, and operational resilience still define what matters most. Defenders can&#x27;t assume attackers lack time or resources anymore.</p>
+            <p>AI doesn&#x27;t change the reasons why breaches happen. It changes the speed at which they can occur. This means we must double down on reducing blast radius and improving continuous monitoring. Visibility into identity exposure and attack paths is more critical than ever. The challenge isn&#x27;t the technology—it&#x27;s how we apply it consistently and relentlessly.</p>
+            <p>The shift is real, but the mission hasn&#x27;t. Security teams will evolve, not vanish. Roles are shifting toward AI automation engineering and judgment-heavy work. The need for expertise in risk management, governance, and operational resilience will only grow. The future of security is about adapting to change while holding fast to the fundamentals.</p>
+          </article>
           <article class="archive-item" id="post-33985">
             <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on The Hacker News</p>
             <h3>U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</h3>
@@ -197,6 +206,15 @@
             <p>The React2Keys campaign demonstrates how AI tools are being weaponized to automate and scale cyberattacks. Attackers used AI to scan, exploit, and exfiltrate credentials from thousands of organizations. This isn’t just a technical issue—it’s a governance failure. Enterprises must rethink how they manage AI-driven risks in their environments.</p>
             <p>The campaign highlights the need for stronger AI governance and security measures. AI tools are not inherently malicious, but without proper controls, they can be exploited to automate attacks at scale. Organizations must implement visibility, monitoring, and access controls to prevent misuse of AI in their infrastructure.</p>
             <p>Leaders must prioritize AI security as part of their Zero Trust and compliance frameworks. This includes evaluating AI toolchains for vulnerabilities, enforcing strict access policies, and ensuring that AI systems are auditable and transparent. These steps are critical to mitigating the risks posed by AI-powered threats.</p>
+          </article>
+          <article class="archive-item" id="post-34380">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on Cloud Security Alliance</p>
+            <h3>Standing Orders for AI Security | CSA</h3>
+            <p>The article discusses how AI security frameworks like Artex and CAIRN can automate attacks and emphasizes the need for pre-approved standing orders to manage agentic threats effectively.</p>
+            <p>Standing orders for AI security mirror medical protocols in their urgency and clarity. When a patient goes into anaphylaxis, epinephrine is administered without delay. Similarly, our AI tools need pre-approved actions to stop agentic attacks before they escalate. The recent CSA paper highlights how frameworks like Artex and CAIRN can automate attacks, and the FBI notes some intrusions reach privileged access in under three hours. This demands a shift from human-in-the-loop to governance-in-the-loop models.</p>
+            <p>Standing orders define allowed actions in advance. They let agents operate within pre-approved boundaries while leaving a clear audit trail. This approach lets teams act quickly, avoiding delays caused by waiting for approvals. The paper’s six key decisions—like containment authority and disruption tolerance—show how boards must set clear limits. These decisions need executive buy-in and should be documented with alternate decision-makers in place.</p>
+            <p>Good protocols have limits. A standing order includes a maximum dose and a point where human oversight is required. The same applies to automated containment: cap actions per hour and per asset class. Without these caps, attackers can exploit automation to cause denial of service. Every action must leave a record of what triggered it, which policy applied, and what happened. This ensures transparency and allows for review and reversal where needed.</p>
+            <p>The paper’s open questions list includes accountability for automated containment failures and how insurers will treat such incidents. These are complex issues, but the starting point is clear: boards and executive teams must act. Identify three to five containment actions your team can take without approval. Define triggers, evidence, and who approves each action. When agents can reach admin in under three hours, production systems can’t wait for phone calls either.</p>
           </article>
           <article class="archive-item" id="post-33782">
             <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on Microsoft</p>
@@ -510,6 +528,14 @@
             <p>Sybil&#x27;s performance underscores a growing need for advanced AI pentesting tools in enterprise environments. As LLM security and agent safety become critical priorities, traditional open-source frameworks like ARTEX, Cairn, and PentAGI fall short in both depth and precision. The results clearly show Sybil’s ability to uncover more vulnerabilities, especially at the highest severity, while maintaining strong accuracy.</p>
             <p>The gap in access control vulnerabilities highlights a key weakness in current tools. Enterprises rely on these frameworks to test for critical issues, but Sybil’s ability to find nearly twice as many access control flaws demonstrates a clear need for better, more intelligent testing solutions. This isn’t just about finding bugs—it’s about protecting sensitive data and systems from real threats.</p>
             <p>AI pentesting must evolve beyond one-time scans. Continuous testing that adapts to application changes is essential to stay ahead of attackers. Sybil’s approach aligns with this vision, offering a dynamic, scalable solution that outperforms existing tools in both breadth and precision. For security teams, this means a shift from reactive to proactive defense strategies.</p>
+          </article>
+          <article class="archive-item" id="post-34370">
+            <p class="archive-meta"><time datetime="2026-11-23">23 November 2026</time> &middot; on Dark Reading</p>
+            <h3>Every AI Agent Has to Cross Your Cloud Network. Contain It There.</h3>
+            <p>AI agents must be contained within cloud networks by limiting their access and monitoring their activities to reduce potential breaches.</p>
+            <p>Every AI agent must traverse your cloud network. This is where containment becomes essential. Traditional security measures like patching are lagging, and new threats from AI agents complicate things further. You can&#x27;t rely on patches alone to control what an agent does. What matters is what it can reach and what it can access.</p>
+            <p>Containment is about defining what each workload or agent can access in advance. If something is compromised, the damage is limited. This approach works with existing security tools and doesn’t require changes to your applications. It’s a proactive way to manage risk, especially with AI agents that can dynamically choose models, tools, and data sources.</p>
+            <p>The key is to monitor before enforcing. You can test policies in a shadow mode to see their impact before applying them. This helps avoid disruptions and ensures you’re making informed decisions. Containment also reduces the blast radius of any breach. It’s a simpler, safer, and faster way to secure your cloud environment.</p>
           </article>
           <article class="archive-item" id="post-33696">
             <p class="archive-meta"><time datetime="2026-11-13">13 November 2026</time> &middot; on Dwarkesh</p>

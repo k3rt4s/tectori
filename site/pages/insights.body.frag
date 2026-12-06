@@ -14,6 +14,15 @@
           <h2 id="recent-title">What we read recently.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-34367">
+            <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Dark Reading</p>
+            <h3>How Frontier Models Change Everything &amp; Nothing About Security</h3>
+            <p>Frontier models are changing the speed and scale of security threats but not the fundamental principles of risk management and operational resilience.</p>
+            <p>The rise of frontier models is reshaping how we think about security. These models are making exploitation techniques more accessible, forcing defenders to reconsider what adversaries can do and how quickly. The cost of finding and exploiting vulnerabilities is collapsing, leading to more attackers, more attempts, and more surface area being tested. This is a clear shift in the threat landscape.</p>
+            <p>But the core of security remains unchanged. Organizations have long struggled with asset management, vulnerabilities, and identities. Frontier models are just accelerating the pace at which these issues surface. The fundamentals of risk prioritization, visibility, and operational resilience still define what matters most. Defenders can&#x27;t assume attackers lack time or resources anymore.</p>
+            <p>AI doesn&#x27;t change the reasons why breaches happen. It changes the speed at which they can occur. This means we must double down on reducing blast radius and improving continuous monitoring. Visibility into identity exposure and attack paths is more critical than ever. The challenge isn&#x27;t the technology—it&#x27;s how we apply it consistently and relentlessly.</p>
+            <p>The shift is real, but the mission hasn&#x27;t. Security teams will evolve, not vanish. Roles are shifting toward AI automation engineering and judgment-heavy work. The need for expertise in risk management, governance, and operational resilience will only grow. The future of security is about adapting to change while holding fast to the fundamentals.</p>
+          </article>
           <article class="archive-item" id="post-33985">
             <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on The Hacker News</p>
             <h3>U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</h3>
@@ -197,6 +206,15 @@
             <p>The React2Keys campaign demonstrates how AI tools are being weaponized to automate and scale cyberattacks. Attackers used AI to scan, exploit, and exfiltrate credentials from thousands of organizations. This isn’t just a technical issue—it’s a governance failure. Enterprises must rethink how they manage AI-driven risks in their environments.</p>
             <p>The campaign highlights the need for stronger AI governance and security measures. AI tools are not inherently malicious, but without proper controls, they can be exploited to automate attacks at scale. Organizations must implement visibility, monitoring, and access controls to prevent misuse of AI in their infrastructure.</p>
             <p>Leaders must prioritize AI security as part of their Zero Trust and compliance frameworks. This includes evaluating AI toolchains for vulnerabilities, enforcing strict access policies, and ensuring that AI systems are auditable and transparent. These steps are critical to mitigating the risks posed by AI-powered threats.</p>
+          </article>
+          <article class="archive-item" id="post-34380">
+            <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on Cloud Security Alliance</p>
+            <h3>Standing Orders for AI Security | CSA</h3>
+            <p>The article discusses how AI security frameworks like Artex and CAIRN can automate attacks and emphasizes the need for pre-approved standing orders to manage agentic threats effectively.</p>
+            <p>Standing orders for AI security mirror medical protocols in their urgency and clarity. When a patient goes into anaphylaxis, epinephrine is administered without delay. Similarly, our AI tools need pre-approved actions to stop agentic attacks before they escalate. The recent CSA paper highlights how frameworks like Artex and CAIRN can automate attacks, and the FBI notes some intrusions reach privileged access in under three hours. This demands a shift from human-in-the-loop to governance-in-the-loop models.</p>
+            <p>Standing orders define allowed actions in advance. They let agents operate within pre-approved boundaries while leaving a clear audit trail. This approach lets teams act quickly, avoiding delays caused by waiting for approvals. The paper’s six key decisions—like containment authority and disruption tolerance—show how boards must set clear limits. These decisions need executive buy-in and should be documented with alternate decision-makers in place.</p>
+            <p>Good protocols have limits. A standing order includes a maximum dose and a point where human oversight is required. The same applies to automated containment: cap actions per hour and per asset class. Without these caps, attackers can exploit automation to cause denial of service. Every action must leave a record of what triggered it, which policy applied, and what happened. This ensures transparency and allows for review and reversal where needed.</p>
+            <p>The paper’s open questions list includes accountability for automated containment failures and how insurers will treat such incidents. These are complex issues, but the starting point is clear: boards and executive teams must act. Identify three to five containment actions your team can take without approval. Define triggers, evidence, and who approves each action. When agents can reach admin in under three hours, production systems can’t wait for phone calls either.</p>
           </article>
           <article class="archive-item" id="post-33782">
             <p class="archive-meta"><time datetime="2026-12-01">1 December 2026</time> &middot; on Microsoft</p>
@@ -449,11 +467,11 @@
       <section class="content-section" aria-labelledby="weeks-title">
         <div class="section-heading">
           <p class="eyebrow">Archive</p>
-          <h2 id="weeks-title">798 entries, a week at a time.</h2>
+          <h2 id="weeks-title">801 entries, a week at a time.</h2>
         </div>
         <div class="faq-list">
           <article class="archive-item">
-            <p class="archive-meta">64 entries &middot; 37 publications</p>
+            <p class="archive-meta">67 entries &middot; 37 publications</p>
             <h3><a class="text-link" href="/insights-2026-w49">30 November to 6 December 2026</a></h3>
             <p>Including Accenture github, Asec ahnlab, Blogs cisco, Bsi bund, and 33 more.</p>
           </article>

@@ -1,5 +1,18 @@
 [
   {
+    "anchor": "post-34367",
+    "week": "2026-w49",
+    "title": "How Frontier Models Change Everything & Nothing About Security",
+    "publisher": "Dark Reading",
+    "date": "2026-12-04",
+    "paragraphs": [
+      "The rise of frontier models is reshaping how we think about security. These models are making exploitation techniques more accessible, forcing defenders to reconsider what adversaries can do and how quickly. The cost of finding and exploiting vulnerabilities is collapsing, leading to more attackers, more attempts, and more surface area being tested. This is a clear shift in the threat landscape.",
+      "But the core of security remains unchanged. Organizations have long struggled with asset management, vulnerabilities, and identities. Frontier models are just accelerating the pace at which these issues surface. The fundamentals of risk prioritization, visibility, and operational resilience still define what matters most. Defenders can't assume attackers lack time or resources anymore.",
+      "AI doesn't change the reasons why breaches happen. It changes the speed at which they can occur. This means we must double down on reducing blast radius and improving continuous monitoring. Visibility into identity exposure and attack paths is more critical than ever. The challenge isn't the technology—it's how we apply it consistently and relentlessly.",
+      "The shift is real, but the mission hasn't. Security teams will evolve, not vanish. Roles are shifting toward AI automation engineering and judgment-heavy work. The need for expertise in risk management, governance, and operational resilience will only grow. The future of security is about adapting to change while holding fast to the fundamentals."
+    ]
+  },
+  {
     "anchor": "post-33985",
     "week": "2026-w49",
     "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
@@ -265,6 +278,19 @@
       "The React2Keys campaign demonstrates how AI tools are being weaponized to automate and scale cyberattacks. Attackers used AI to scan, exploit, and exfiltrate credentials from thousands of organizations. This isn’t just a technical issue—it’s a governance failure. Enterprises must rethink how they manage AI-driven risks in their environments.",
       "The campaign highlights the need for stronger AI governance and security measures. AI tools are not inherently malicious, but without proper controls, they can be exploited to automate attacks at scale. Organizations must implement visibility, monitoring, and access controls to prevent misuse of AI in their infrastructure.",
       "Leaders must prioritize AI security as part of their Zero Trust and compliance frameworks. This includes evaluating AI toolchains for vulnerabilities, enforcing strict access policies, and ensuring that AI systems are auditable and transparent. These steps are critical to mitigating the risks posed by AI-powered threats."
+    ]
+  },
+  {
+    "anchor": "post-34380",
+    "week": "2026-w49",
+    "title": "Standing Orders for AI Security | CSA",
+    "publisher": "Cloud Security Alliance",
+    "date": "2026-12-01",
+    "paragraphs": [
+      "Standing orders for AI security mirror medical protocols in their urgency and clarity. When a patient goes into anaphylaxis, epinephrine is administered without delay. Similarly, our AI tools need pre-approved actions to stop agentic attacks before they escalate. The recent CSA paper highlights how frameworks like Artex and CAIRN can automate attacks, and the FBI notes some intrusions reach privileged access in under three hours. This demands a shift from human-in-the-loop to governance-in-the-loop models.",
+      "Standing orders define allowed actions in advance. They let agents operate within pre-approved boundaries while leaving a clear audit trail. This approach lets teams act quickly, avoiding delays caused by waiting for approvals. The paper’s six key decisions—like containment authority and disruption tolerance—show how boards must set clear limits. These decisions need executive buy-in and should be documented with alternate decision-makers in place.",
+      "Good protocols have limits. A standing order includes a maximum dose and a point where human oversight is required. The same applies to automated containment: cap actions per hour and per asset class. Without these caps, attackers can exploit automation to cause denial of service. Every action must leave a record of what triggered it, which policy applied, and what happened. This ensures transparency and allows for review and reversal where needed.",
+      "The paper’s open questions list includes accountability for automated containment failures and how insurers will treat such incidents. These are complex issues, but the starting point is clear: boards and executive teams must act. Identify three to five containment actions your team can take without approval. Define triggers, evidence, and who approves each action. When agents can reach admin in under three hours, production systems can’t wait for phone calls either."
     ]
   },
   {
@@ -863,6 +889,18 @@
       "The frameworks operate by planning attacks, testing vulnerabilities, and adapting in real-time. This means attackers can move from discovery to exploitation in minutes, making manual detection and response increasingly difficult. The volume and intensity of these attacks require a shift in how we approach security. We can’t rely on outdated models; we need to think about speed, visibility, and adaptive controls.",
       "Defending against these attacks starts with knowing what’s exposed and ensuring only authenticated users access critical systems. Zero trust principles, strong authentication, and continuous monitoring are essential. Additionally, we must focus on patching known vulnerabilities and fixing misconfigurations before they’re exploited. Tools like bot challenges and API rate limits can also help slow down automated attacks.",
       "Ultimately, the fundamentals of cybersecurity remain critical. AI-driven attacks don’t negate the need for strong controls, logging, and hygiene. We must apply modern frameworks like zero trust and the NIST CSF to build resilient systems. The goal is to stay ahead of threats that never tire and never stop evolving."
+    ]
+  },
+  {
+    "anchor": "post-34370",
+    "week": "2026-w49",
+    "title": "Every AI Agent Has to Cross Your Cloud Network. Contain It There.",
+    "publisher": "Dark Reading",
+    "date": "2026-11-23",
+    "paragraphs": [
+      "Every AI agent must traverse your cloud network. This is where containment becomes essential. Traditional security measures like patching are lagging, and new threats from AI agents complicate things further. You can't rely on patches alone to control what an agent does. What matters is what it can reach and what it can access.",
+      "Containment is about defining what each workload or agent can access in advance. If something is compromised, the damage is limited. This approach works with existing security tools and doesn’t require changes to your applications. It’s a proactive way to manage risk, especially with AI agents that can dynamically choose models, tools, and data sources.",
+      "The key is to monitor before enforcing. You can test policies in a shadow mode to see their impact before applying them. This helps avoid disruptions and ensures you’re making informed decisions. Containment also reduces the blast radius of any breach. It’s a simpler, safer, and faster way to secure your cloud environment."
     ]
   },
   {
