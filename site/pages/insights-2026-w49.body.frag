@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">30 November to 6 December 2026.</h1>
           <p class="page-lead">
-            67 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            68 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,6 +14,15 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-34402">
+            <p class="archive-meta"><time datetime="2026-12-06">6 December 2026</time> &middot; on SANS Institute</p>
+            <h3>AI and Encryption: What’s Real, What’s Hype, What to Do Now</h3>
+            <p>Experts advise organizations to adopt post-quantum cryptography and review encryption practices as quantum threats evolve and RSA remains vulnerable to future advances.</p>
+            <p>The urgency around post-quantum cryptography is real. The NSA and NIST are pushing for faster adoption as quantum threats evolve. Organizations must align with these guidelines to stay ahead of risks. This isn’t about panic but about proactive preparation.</p>
+            <p>The confusion around AI breaking encryption is misplaced. RSA remains intact, but there are valid concerns about current encryption practices. The NSA’s warnings highlight the need for structured action, not speculation. Clarity is key to making informed decisions.</p>
+            <p>What matters now is understanding where cryptography lives in your systems and supply chains. Building a flexible roadmap to adapt to evolving standards is critical. Teams must be ready to swap algorithms as new protocols emerge. This requires collaboration and strategic planning.</p>
+            <p>The path forward is clear: act with purpose, not fear. Stay informed, engage with experts, and prioritize compliance with regulatory guidance. The time to move is now. Let’s secure the future together.</p>
+          </article>
           <article class="archive-item" id="post-34367">
             <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Dark Reading</p>
             <h3>How Frontier Models Change Everything &amp; Nothing About Security</h3>

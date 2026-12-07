@@ -5,7 +5,56 @@
     <link>https://www.tectori.com/insights</link>
     <description>Short, plain takes on the security and AI stories Tectori read and responded to.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Increased AI Usage in Dark Web Markets Appears to Be Eroding Buyer Confidence</title>
+      <link>https://www.tectori.com/insights-2026-w50#post-34482</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34482</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On Openmeasures: Increased AI use in dark web markets is creating friction for buyers. As more sellers adopt AI to automate listings and customer interactions, trust is eroding. Users are questioning the authenticity of automated reviews and the security of AI-generated marketplaces. This shift highlights a growing challenge in these illicit ecosystems. Buyers are now more cautious. They’re skeptical of AI-driven content that mimics human reviews and worry about the security of transactions on platforms built with minimal oversight. One user noted, “How can I trust a market to be secure, if they market with posts written entirely by AI?” This sentiment reflects a broader concern about the reliability of AI-generated content in these spaces. The implications stretch beyond trust. AI tools used to build dark web sites may introduce vulnerabilities. Without proper checks, these platforms could expose users to risks, including law enforcement scrutiny. As AI becomes more integrated, the need for robust governance and security practices grows. This trend underscores the importance of AI security and governance. Whether in regulated industries or illicit markets, the same principles apply: transparency, accountability, and risk mitigation. As we monitor these spaces, we must also rethink how we secure and govern AI-driven systems.</description>
+    </item>
+    <item>
+      <title>Why your CA is about to have a busy December</title>
+      <link>https://www.tectori.com/insights-2026-w50#post-34430</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34430</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On Unmitigatedrisk: Chrome’s decision to phase out P-256 certificates by March 2027 is a clear signal that the web is moving to stronger classical algorithms. This isn’t just about key size it’s about cryptographic resilience in the face of emerging threats. The move affects nearly a quarter of all unexpired certificates on the web and forces CAs to switch to P-384 or RSA before a critical deadline. It’s a practical step toward post-quantum readiness, even if the exact nature of the risk remains undisclosed. The implications for supply chain security are significant. CAs with P-256 issuing certificates must transition to alternative chains, often involving new hardware security modules and audited key ceremonies. This is a test of preparedness for the broader shift to post-quantum cryptography. The NSA’s push for faster migration underscores the urgency, even if the specifics of the threat aren’t fully shared. For operators, the key is to ensure your certificate chain is up to date. If your CA is handling renewals, you’ll likely be fine. But if you’re managing certificates manually or relying on pinned intermediates, now is the time to check. This is a reminder that cryptographic practices are evolving rapidly, and staying ahead of the curve is essential for maintaining trust and security.</description>
+    </item>
+    <item>
+      <title>Risky Bulletin: AI labs broke P256 cryptography—because tech firms are rushing to drop it</title>
+      <link>https://www.tectori.com/insights-2026-w50#post-34417</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34417</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On Risky: The shift away from P-256 cryptography is accelerating. AI labs like Anthropic and OpenAI found a critical weakness in ECDSA P-256, prompting tech firms to rapidly phase it out. This isn't just a technical change—it's a signal that the future of security is post-quantum. The NSA's advisory and the swift actions by Chrome, Mozilla, and Cloudflare show how urgent this transition is. The implications for supply chain security are clear. P-256 is still widely used, but its deprecation timeline is tight. Certificate authorities are facing a deadline to stop issuing TLS certs with ECDSA 256-bit keys. This creates a ripple effect across industries, from cloud providers to financial institutions. It’s a wake-up call for teams to evaluate their cryptographic dependencies and plan for a smooth migration. Organizations must act now. Moving to PQC algorithms isn't just about staying ahead of quantum threats—it's about securing the infrastructure that supports modern digital operations. Teams need to collaborate across security, operations, and development to ensure compliance and resilience. The lessons here are practical: prioritize transparency, plan for the unexpected, and lead with urgency.</description>
+    </item>
+    <item>
+      <title>F5 to acquire AI agent security leader Zenity</title>
+      <link>https://www.tectori.com/insights-2026-w50#post-34523</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34523</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On F5: F5's acquisition of Zenity marks a clear step toward securing agentic AI. Agents act autonomously, which means their behavior can diverge from original intent. This creates new risks that traditional security tools can't address. Zenity's intent-based approach learns what each agent is meant to do and enforces boundaries dynamically. F5 can now extend that control across the entire AI workflow, from user input to final output. This integration is critical for governance and audit. Enterprises need to understand not just what agents do, but why they do it. Zenity’s behavioral models provide context, while F5’s platform ensures control at every stage. Together, they offer a way to protect against unintended actions without stifling innovation. The result is a more secure and compliant AI environment. The move also highlights the growing importance of intent in AI security. Traditional rules are too rigid for agents that evolve in real time. Zenity’s approach aligns with frameworks like NIST CSF and ISO 27001, which emphasize risk management and continuous monitoring. This acquisition positions F5 as a leader in securing the next generation of applications.</description>
+    </item>
+    <item>
+      <title>Google rushed to replace its P-256 signing key in Chrome 11 days before the NSA's AI cryptography warning</title>
+      <link>https://www.tectori.com/insights-2026-w50#post-34434</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34434</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On Xda Developers: Google's sudden shift to hybrid signatures in Chrome's remote configuration, combining post-quantum ML-DSA-44 with ECDSA P-256, underscores the urgency of cryptographic modernization in enterprise environments. The move, pushed through multiple release channels in under 24 hours, highlights the need for proactive updates to avoid reliance on vulnerable algorithms. This is not just about security but about supply chain resilience and the broader implications of cryptographic trust. The transition to hybrid signing, which permanently distrusts the old P-256 key once a hybrid-signed seed is accepted, signals a one-way migration. This approach ensures that even if a key is compromised, the system remains protected. It also demonstrates the complexity of updating legacy systems, especially when the stakes involve the security of remote configuration mechanisms that affect millions of users. The timing of this change, just days after the NSA and CISA urged a faster shift to post-quantum cryptography, raises questions about the broader context. While no direct link has been made, the speed and scale of the rollout suggest a high level of concern. Enterprises must take this as a call to action, not just for compliance but for safeguarding their infrastructure against emerging threats.</description>
+    </item>
+    <item>
+      <title>composer2shell: The PHP Package Manager can get you Hacked (CVSS 8.8)</title>
+      <link>https://www.tectori.com/insights-2026-w50#post-34514</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34514</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On Orca: composer2shell is a high-severity code execution flaw in Composer that lets attackers run arbitrary code by tricking a user into listing packages in a malicious project. Even a simple command like composer show can trigger the issue. This is a critical supply chain risk because CI/CD pipelines that run Composer on untrusted code can be compromised, exposing secrets and allowing unauthorized actions. The vulnerability stems from how Composer processes the installed.php file. An attacker can craft a project that bypasses safety checks, leading to code execution with the user’s permissions. This isn’t just about outdated software—it’s about how we handle untrusted inputs in our workflows. The fix is straightforward: upgrade to Composer 2.11.3 or 2.2.33 and review CI/CD pipelines that run Composer on pull requests from forks. Many runners still ship vulnerable versions, so self-update is key. Treat untrusted projects as untrusted code and limit what CI can access.</description>
+    </item>
+    <item>
+      <title>AI and Encryption: What’s Real, What’s Hype, What to Do Now</title>
+      <link>https://www.tectori.com/insights-2026-w49#post-34402</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w49#post-34402</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On SANS Institute: The urgency around post-quantum cryptography is real. The NSA and NIST are pushing for faster adoption as quantum threats evolve. Organizations must align with these guidelines to stay ahead of risks. This isn’t about panic but about proactive preparation. The confusion around AI breaking encryption is misplaced. RSA remains intact, but there are valid concerns about current encryption practices. The NSA’s warnings highlight the need for structured action, not speculation. Clarity is key to making informed decisions. What matters now is understanding where cryptography lives in your systems and supply chains. Building a flexible roadmap to adapt to evolving standards is critical. Teams must be ready to swap algorithms as new protocols emerge. This requires collaboration and strategic planning. The path forward is clear: act with purpose, not fear. Stay informed, engage with experts, and prioritize compliance with regulatory guidance. The time to move is now. Let’s secure the future together.</description>
+    </item>
     <item>
       <title>How Frontier Models Change Everything &amp; Nothing About Security</title>
       <link>https://www.tectori.com/insights-2026-w49#post-34367</link>
