@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">7 to 13 December 2026.</h1>
           <p class="page-lead">
-            6 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            10 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,6 +14,42 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-34666">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Exploits Move at AI Speed, So Why Do Pentest Retests Still Wait on a Calendar?</h3>
+            <p>AI validation agents help security teams automate retesting of fixed vulnerabilities in real-time, improving efficiency and reducing reliance on traditional annual pentest schedules.</p>
+            <p>AI validation agents are changing how we approach pentesting and retesting. With exploits moving at AI speed, traditional retest schedules are no longer viable. Security teams need real-time exploitability data to prioritize effectively, but annual tests can’t keep up with the pace of modern threats. This gap leaves organizations exposed and makes retesting a bottleneck in the process.</p>
+            <p>Validation agents bridge this gap by automating retests. When a finding is marked as fixed, an agent immediately validates it without waiting for a tester’s availability. It researches the vulnerability, writes exploit code, and stops to show its work. A human reviews the payload, approves it, and the exploit runs in the customer’s environment. The result is recorded with evidence, ensuring fixes are verified quickly and accurately.</p>
+            <p>This shift frees pentesters to focus on finding new vulnerabilities instead of repeating old work. Teams can plan capacity around new engagements, consultancies can offer on-demand validation, and internal teams get faster feedback on fixes. Developers also benefit, as they receive pass/fail results with evidence attached, reducing retest fatigue and improving overall efficiency.</p>
+            <p>Validation agents don’t replace the human element. They confirm known issues, but discovering novel attack paths remains a creative, human-driven task. Teams must stay in the loop, review payloads, and ensure agents run within defined scope. With the right controls, these tools enhance security operations without compromising governance or oversight.</p>
+          </article>
+          <article class="archive-item" id="post-34678">
+            <p class="archive-meta"><time datetime="2026-12-05">5 December 2026</time> &middot; on The Hacker News</p>
+            <h3>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</h3>
+            <p>Hackers are using autonomous AI tools to attack government and critical infrastructure, prompting the FBI and CISA to advise strengthening security measures and monitoring for unusual activity.</p>
+            <p>Hackers are deploying autonomous AI frameworks to attack government and critical infrastructure. The FBI warns these tools automate intrusion steps from reconnaissance to data theft. Human operators still direct them but the speed and scale are unprecedented.</p>
+            <p>ARTEX is an open-source AI penetration testing tool that attackers adopted quickly after its July release. It was pulled from GitHub in October but copies continue to spread. The tool allows attackers to target multiple systems in parallel.</p>
+            <p>The FBI and CISA advise defenders to shrink attack surfaces and harden identity controls. Zero Trust, least privilege, and phishing-resistant MFA are key. Organizations should also monitor for unusual activity like bursts of reconnaissance traffic or rapid API queries.</p>
+            <p>This shift demands proactive governance and continuous oversight. AI frameworks change tempo, not technique. The same tactics are now faster and more widespread. Defenders must adapt quickly to stay ahead.</p>
+          </article>
+          <article class="archive-item" id="post-34701">
+            <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Cybersecurity Dive</p>
+            <h3>DoorDash uncovered cyberattack that employed automated AI tools</h3>
+            <p>DoorDash&#x27;s breach revealed attackers using AI tools to access customer data highlighting the growing threat of AI-assisted cyberattacks.</p>
+            <p>DoorDash&#x27;s recent breach underscores the growing threat of AI-assisted hacking. Attackers used automated tools to access customer data, highlighting how threat actors are leveraging AI to scale their operations. This isn&#x27;t just about smarter attacks—it&#x27;s about faster, more targeted breaches.</p>
+            <p>Frameworks like Artex are enabling threat groups to conduct sophisticated campaigns across multiple sectors. Yet the core issue remains weak access controls and exposed systems. Stronger authentication and monitoring are critical to stopping these attacks before they escalate.</p>
+            <p>The incident reinforces the need for proactive security measures. Organizations must treat AI as both a tool and a threat. By integrating frameworks like NIST CSF and focusing on zero trust, we can build defenses that keep pace with evolving attack vectors.</p>
+            <p>Securing IT systems isn&#x27;t just about technology—it&#x27;s about culture and process. We need to bridge gaps between teams, enforce policies, and stay ahead of the next breach.</p>
+          </article>
+          <article class="archive-item" id="post-34700">
+            <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on TechTarget</p>
+            <h3>For banks, post-quantum security presents huge risks</h3>
+            <p>Banks face significant risks from quantum computing threats as existing encryption methods could be broken exposing vast digital assets.</p>
+            <p>The urgency for quantum-safe encryption in banking can&#x27;t be overstated. Attackers are already harvesting encrypted data with the intent to decrypt it later. This HNDL strategy is particularly dangerous for financial institutions that store static, high-value data. The threat is real and growing.</p>
+            <p>Modernizing infrastructure to quantum-safe standards is no longer optional. It&#x27;s a critical risk control measure. The U.S. Treasury&#x27;s Quantum-Readiness Task Force is a step in the right direction, but progress remains slow. Most banks haven&#x27;t even started planning for this transition.</p>
+            <p>The risks of inaction are immense. Quantum computing could break today&#x27;s encryption algorithms, exposing trillions in digital value. The potential for catastrophic financial loss is real, and the window to prepare is shrinking. We need proactive governance and infrastructure modernization now.</p>
+            <p>Banks must start by creating cryptographic inventories and prioritizing systems that require modernization. Education and collaboration across the ecosystem are essential. This is a team effort, and leadership must set the tone. The time to act is today.</p>
+          </article>
           <article class="archive-item" id="post-34482">
             <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Openmeasures</p>
             <h3>Increased AI Usage in Dark Web Markets Appears to Be Eroding Buyer Confidence</h3>

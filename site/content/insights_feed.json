@@ -1,5 +1,18 @@
 [
   {
+    "anchor": "post-34666",
+    "week": "2026-w50",
+    "title": "Exploits Move at AI Speed, So Why Do Pentest Retests Still Wait on a Calendar?",
+    "publisher": "The Hacker News",
+    "date": "2026-12-07",
+    "paragraphs": [
+      "AI validation agents are changing how we approach pentesting and retesting. With exploits moving at AI speed, traditional retest schedules are no longer viable. Security teams need real-time exploitability data to prioritize effectively, but annual tests can’t keep up with the pace of modern threats. This gap leaves organizations exposed and makes retesting a bottleneck in the process.",
+      "Validation agents bridge this gap by automating retests. When a finding is marked as fixed, an agent immediately validates it without waiting for a tester’s availability. It researches the vulnerability, writes exploit code, and stops to show its work. A human reviews the payload, approves it, and the exploit runs in the customer’s environment. The result is recorded with evidence, ensuring fixes are verified quickly and accurately.",
+      "This shift frees pentesters to focus on finding new vulnerabilities instead of repeating old work. Teams can plan capacity around new engagements, consultancies can offer on-demand validation, and internal teams get faster feedback on fixes. Developers also benefit, as they receive pass/fail results with evidence attached, reducing retest fatigue and improving overall efficiency.",
+      "Validation agents don’t replace the human element. They confirm known issues, but discovering novel attack paths remains a creative, human-driven task. Teams must stay in the loop, review payloads, and ensure agents run within defined scope. With the right controls, these tools enhance security operations without compromising governance or oversight."
+    ]
+  },
+  {
     "anchor": "post-34402",
     "week": "2026-w49",
     "title": "AI and Encryption: What’s Real, What’s Hype, What to Do Now",
@@ -10,6 +23,45 @@
       "The confusion around AI breaking encryption is misplaced. RSA remains intact, but there are valid concerns about current encryption practices. The NSA’s warnings highlight the need for structured action, not speculation. Clarity is key to making informed decisions.",
       "What matters now is understanding where cryptography lives in your systems and supply chains. Building a flexible roadmap to adapt to evolving standards is critical. Teams must be ready to swap algorithms as new protocols emerge. This requires collaboration and strategic planning.",
       "The path forward is clear: act with purpose, not fear. Stay informed, engage with experts, and prioritize compliance with regulatory guidance. The time to move is now. Let’s secure the future together."
+    ]
+  },
+  {
+    "anchor": "post-34678",
+    "week": "2026-w50",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "publisher": "The Hacker News",
+    "date": "2026-12-05",
+    "paragraphs": [
+      "Hackers are deploying autonomous AI frameworks to attack government and critical infrastructure. The FBI warns these tools automate intrusion steps from reconnaissance to data theft. Human operators still direct them but the speed and scale are unprecedented.",
+      "ARTEX is an open-source AI penetration testing tool that attackers adopted quickly after its July release. It was pulled from GitHub in October but copies continue to spread. The tool allows attackers to target multiple systems in parallel.",
+      "The FBI and CISA advise defenders to shrink attack surfaces and harden identity controls. Zero Trust, least privilege, and phishing-resistant MFA are key. Organizations should also monitor for unusual activity like bursts of reconnaissance traffic or rapid API queries.",
+      "This shift demands proactive governance and continuous oversight. AI frameworks change tempo, not technique. The same tactics are now faster and more widespread. Defenders must adapt quickly to stay ahead."
+    ]
+  },
+  {
+    "anchor": "post-34701",
+    "week": "2026-w50",
+    "title": "DoorDash uncovered cyberattack that employed automated AI tools",
+    "publisher": "Cybersecurity Dive",
+    "date": "2026-12-04",
+    "paragraphs": [
+      "DoorDash's recent breach underscores the growing threat of AI-assisted hacking. Attackers used automated tools to access customer data, highlighting how threat actors are leveraging AI to scale their operations. This isn't just about smarter attacks—it's about faster, more targeted breaches.",
+      "Frameworks like Artex are enabling threat groups to conduct sophisticated campaigns across multiple sectors. Yet the core issue remains weak access controls and exposed systems. Stronger authentication and monitoring are critical to stopping these attacks before they escalate.",
+      "The incident reinforces the need for proactive security measures. Organizations must treat AI as both a tool and a threat. By integrating frameworks like NIST CSF and focusing on zero trust, we can build defenses that keep pace with evolving attack vectors.",
+      "Securing IT systems isn't just about technology—it's about culture and process. We need to bridge gaps between teams, enforce policies, and stay ahead of the next breach."
+    ]
+  },
+  {
+    "anchor": "post-34700",
+    "week": "2026-w50",
+    "title": "For banks, post-quantum security presents huge risks",
+    "publisher": "TechTarget",
+    "date": "2026-12-04",
+    "paragraphs": [
+      "The urgency for quantum-safe encryption in banking can't be overstated. Attackers are already harvesting encrypted data with the intent to decrypt it later. This HNDL strategy is particularly dangerous for financial institutions that store static, high-value data. The threat is real and growing.",
+      "Modernizing infrastructure to quantum-safe standards is no longer optional. It's a critical risk control measure. The U.S. Treasury's Quantum-Readiness Task Force is a step in the right direction, but progress remains slow. Most banks haven't even started planning for this transition.",
+      "The risks of inaction are immense. Quantum computing could break today's encryption algorithms, exposing trillions in digital value. The potential for catastrophic financial loss is real, and the window to prepare is shrinking. We need proactive governance and infrastructure modernization now.",
+      "Banks must start by creating cryptographic inventories and prioritizing systems that require modernization. Education and collaboration across the ecosystem are essential. This is a team effort, and leadership must set the tone. The time to act is today."
     ]
   },
   {

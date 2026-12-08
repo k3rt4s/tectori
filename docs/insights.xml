@@ -7,6 +7,34 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
+      <title>Exploits Move at AI Speed, So Why Do Pentest Retests Still Wait on a Calendar?</title>
+      <link>https://www.tectori.com/insights-2026-w50#post-34666</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34666</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: AI validation agents are changing how we approach pentesting and retesting. With exploits moving at AI speed, traditional retest schedules are no longer viable. Security teams need real-time exploitability data to prioritize effectively, but annual tests can’t keep up with the pace of modern threats. This gap leaves organizations exposed and makes retesting a bottleneck in the process. Validation agents bridge this gap by automating retests. When a finding is marked as fixed, an agent immediately validates it without waiting for a tester’s availability. It researches the vulnerability, writes exploit code, and stops to show its work. A human reviews the payload, approves it, and the exploit runs in the customer’s environment. The result is recorded with evidence, ensuring fixes are verified quickly and accurately. This shift frees pentesters to focus on finding new vulnerabilities instead of repeating old work. Teams can plan capacity around new engagements, consultancies can offer on-demand validation, and internal teams get faster feedback on fixes. Developers also benefit, as they receive pass/fail results with evidence attached, reducing retest fatigue and improving overall efficiency. Validation agents don’t replace the human element. They confirm known issues, but discovering novel attack paths remains a creative, human-driven task. Teams must stay in the loop, review payloads, and ensure agents run within defined scope. With the right controls, these tools enhance security operations without compromising governance or oversight.</description>
+    </item>
+    <item>
+      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
+      <link>https://www.tectori.com/insights-2026-w50#post-34678</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34678</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: Hackers are deploying autonomous AI frameworks to attack government and critical infrastructure. The FBI warns these tools automate intrusion steps from reconnaissance to data theft. Human operators still direct them but the speed and scale are unprecedented. ARTEX is an open-source AI penetration testing tool that attackers adopted quickly after its July release. It was pulled from GitHub in October but copies continue to spread. The tool allows attackers to target multiple systems in parallel. The FBI and CISA advise defenders to shrink attack surfaces and harden identity controls. Zero Trust, least privilege, and phishing-resistant MFA are key. Organizations should also monitor for unusual activity like bursts of reconnaissance traffic or rapid API queries. This shift demands proactive governance and continuous oversight. AI frameworks change tempo, not technique. The same tactics are now faster and more widespread. Defenders must adapt quickly to stay ahead.</description>
+    </item>
+    <item>
+      <title>DoorDash uncovered cyberattack that employed automated AI tools</title>
+      <link>https://www.tectori.com/insights-2026-w50#post-34701</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34701</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On Cybersecurity Dive: DoorDash's recent breach underscores the growing threat of AI-assisted hacking. Attackers used automated tools to access customer data, highlighting how threat actors are leveraging AI to scale their operations. This isn't just about smarter attacks—it's about faster, more targeted breaches. Frameworks like Artex are enabling threat groups to conduct sophisticated campaigns across multiple sectors. Yet the core issue remains weak access controls and exposed systems. Stronger authentication and monitoring are critical to stopping these attacks before they escalate. The incident reinforces the need for proactive security measures. Organizations must treat AI as both a tool and a threat. By integrating frameworks like NIST CSF and focusing on zero trust, we can build defenses that keep pace with evolving attack vectors. Securing IT systems isn't just about technology—it's about culture and process. We need to bridge gaps between teams, enforce policies, and stay ahead of the next breach.</description>
+    </item>
+    <item>
+      <title>For banks, post-quantum security presents huge risks</title>
+      <link>https://www.tectori.com/insights-2026-w50#post-34700</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34700</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On TechTarget: The urgency for quantum-safe encryption in banking can't be overstated. Attackers are already harvesting encrypted data with the intent to decrypt it later. This HNDL strategy is particularly dangerous for financial institutions that store static, high-value data. The threat is real and growing. Modernizing infrastructure to quantum-safe standards is no longer optional. It's a critical risk control measure. The U.S. Treasury's Quantum-Readiness Task Force is a step in the right direction, but progress remains slow. Most banks haven't even started planning for this transition. The risks of inaction are immense. Quantum computing could break today's encryption algorithms, exposing trillions in digital value. The potential for catastrophic financial loss is real, and the window to prepare is shrinking. We need proactive governance and infrastructure modernization now. Banks must start by creating cryptographic inventories and prioritizing systems that require modernization. Education and collaboration across the ecosystem are essential. This is a team effort, and leadership must set the tone. The time to act is today.</description>
+    </item>
+    <item>
       <title>Increased AI Usage in Dark Web Markets Appears to Be Eroding Buyer Confidence</title>
       <link>https://www.tectori.com/insights-2026-w50#post-34482</link>
       <guid isPermaLink="true">https://www.tectori.com/insights-2026-w50#post-34482</guid>
