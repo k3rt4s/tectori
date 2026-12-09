@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">7 to 13 December 2026.</h1>
           <p class="page-lead">
-            10 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            17 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,6 +14,58 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-34982">
+            <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on Thenextweb</p>
+            <h3>EU names AWS and Azure its first cloud gatekeepers under the DMA</h3>
+            <p>The EU has designated AWS and Azure as the first cloud gatekeepers under the DMA requiring them to comply with new regulations to promote competition and reduce customer lock-in.</p>
+            <p>The EU has named AWS and Azure as the first cloud gatekeepers under the DMA, a move that places them under the bloc’s strictest tech regulations. This marks a significant shift, as it brings cloud computing into the scope of the Digital Markets Act for the first time. The decision gives both companies six months to comply with new obligations aimed at promoting competition and reducing customer lock-in.</p>
+            <p>Gatekeeper status introduces rules designed to limit the dominance of these providers. From interoperability requirements to restrictions on favoring their own services, the DMA seeks to ensure businesses can switch clouds or spread work across multiple platforms with less friction. The Commission highlighted their large market share and heavy investment in AI as key factors in this designation.</p>
+            <p>The implications for compliance and risk management are clear. Tech companies must now navigate a regulatory landscape that treats cloud infrastructure as a critical part of the digital ecosystem. This shift requires a reevaluation of how organizations approach governance, data flows, and vendor dependencies. The stakes are high, as the EU continues to reshape the rules of the game for global tech players.</p>
+          </article>
+          <article class="archive-item" id="post-34964">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on Insurancebusinessmag</p>
+            <h3>AI-assisted hackers breach Interac tools used by Canadian banks</h3>
+            <p>AI-assisted hackers breached Interac tools used by Canadian banks exposing contact details and payment card data while similar attacks targeted federal networks.</p>
+            <p>AI-assisted attacks are no longer hypothetical threats. A recent breach at Interac highlights how these methods are already being used to target critical infrastructure. Financial institutions using Interac&#x27;s administrative tools faced exposure of contact details and limited payment card data. The breach underscores the growing sophistication of adversaries leveraging AI to scale and automate attacks.</p>
+            <p>This incident isn&#x27;t an outlier. Ottawa confirmed a similar breach in federal networks, affecting thousands of documents and entities. Cybersecurity experts warn that AI is shifting the balance of power in cyber conflict. What was once a knife fight is now a gunfight. Attackers are outpacing defenders with tools that enable faster, more coordinated campaigns.</p>
+            <p>Organizations must act quickly to close gaps. Proactive governance frameworks and robust defenses are essential. We need to build systems that can detect, respond to, and mitigate AI-powered threats before they escalate. This requires more than technology—it demands culture, process, and leadership that prioritize security at every level.</p>
+            <p>Interac&#x27;s response shows the importance of speed and transparency. They contained the incident swiftly and are enhancing safeguards. But this is just one chapter. The threat landscape is evolving rapidly. We must stay ahead by investing in AI security, model evaluation, and continuous monitoring. The time to act is now.</p>
+          </article>
+          <article class="archive-item" id="post-34905">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on SANS Internet Storm Center</p>
+            <h3>One Does Not Simply Panic About Agentic AI - SANS ISC</h3>
+            <p>The article discusses how agentic AI amplifies existing cyber threats by increasing attack speed and persistence, emphasizing the need for accurate asset inventories and rapid response to maintain control.</p>
+            <p>Agentic AI doesn&#x27;t introduce new attack vectors. It amplifies existing ones by increasing speed and persistence. The same tactics attackers have used for years—recon, enumeration, testing—are now automated. This means the threat is faster, not more complex. The core issue isn&#x27;t the technology but the time between exposure and detection. We need to act faster than ever before.</p>
+            <p>The basics remain the same. Know what you have, what it does, and who owns it. An asset inventory is more than a list of IPs. It&#x27;s about understanding ownership, function, and data classification. Without this, you&#x27;re blind to what&#x27;s exposed. Teams often overlook SaaS and cloud resources, leaving gaps that agents can exploit quickly. Speed matters here. If you don’t know what’s there, you can’t defend it.</p>
+            <p>Tools like BBOT, gungnir, and ShadowSaaS can help you see what others can. Run them against your own domains and assets. Passive enumeration and certificate monitoring are early signals. Use these to identify unknown services and applications. Reconcile findings with your inventory. Anything without an owner or function is a priority. This isn’t just about visibility—it’s about control.</p>
+            <p>Don’t panic. Focus on making your inventory accurate and up to date. The same principles apply as always. Just faster. If your inventory is wrong, an agent’s speed works against you. If it’s right, that speed matters less. Start running these checks weekly. The most valuable outcome is not the tool output—it’s the list of things you didn’t know about. Each needs an owner.</p>
+          </article>
+          <article class="archive-item" id="post-34785">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on Cybersecurity Dive</p>
+            <h3>AI encryption research spurs government-industry clash over potential restrictions</h3>
+            <p>AI encryption research faces government restrictions as agencies and companies clash over balancing security and innovation.</p>
+            <p>The tension between AI-driven encryption research and government oversight is intensifying. The Trump administration&#x27;s proposal to restrict AI companies from exploring vulnerabilities in cryptographic algorithms has sparked fierce debate. Researchers argue that such limitations could stifle innovation and leave critical systems exposed. The NSA&#x27;s push for control raises concerns about balancing national security with the need for open research.</p>
+            <p>U.S. agencies have raised alarms about newly discovered weaknesses in encryption, which protect everything from sensitive data to financial systems. Yet, the response from AI firms like OpenAI and Anthropic highlights the risks of overregulation. They’ve limited access to findings and restricted model usage to prevent misuse. This reflects a broader struggle between innovation and control, where the stakes are high and the outcomes uncertain.</p>
+            <p>The industry’s pushback underscores the importance of a balanced approach. While government oversight is necessary, it must not hinder the progress of security research. Encouraging transparency and empowering bodies like NIST could help navigate this complex landscape. The goal should be to foster collaboration, not conflict, to ensure both security and innovation thrive.</p>
+          </article>
+          <article class="archive-item" id="post-34784">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on TechTarget</p>
+            <h3>Big Tech’s AI security launches preview the 2027 defense playbook</h3>
+            <p>Big Tech vendors are introducing AI security tools to automate threat detection and response while focusing on identity management and cross-cloud security frameworks.</p>
+            <p>The big tech vendors are moving fast on agentic AI security. AWS, Microsoft, and Google are all introducing tools that automate threat detection and response. They&#x27;re also helping enterprises secure the AI agents they build. These tools are part of a broader shift toward AI-driven defenses that keep up with modern threats.</p>
+            <p>The focus is on identity management and external controls. These principles help organizations determine what agents can do and ensure they behave as intended. AWS, Microsoft, and Google are applying these ideas differently but with similar goals. Identity verification and external checks are key to reducing risk and improving security.</p>
+            <p>Cross-cloud support is becoming a priority. Enterprises use multiple cloud providers, so vendors are aligning their tools to work across environments. This includes integrating security tools and supporting agent development across AWS, Azure, and Google Cloud. It’s a clear trend toward more flexible and unified security frameworks.</p>
+            <p>Adoption remains cautious. While many security teams are comfortable with AI for read-only tasks, fewer are ready to let agents make changes. This reflects both technical and cultural hesitancy. But the pressure to adopt AI-powered defenses is growing. Enterprises will likely be forced to embrace automation as attacks become more sophisticated.</p>
+          </article>
+          <article class="archive-item" id="post-34775">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on Dark Reading</p>
+            <h3>FBI: Artex Won&#x27;t Wait for Human-Speed Containment Measures</h3>
+            <p>The FBI warns that Artex is being used to steal credentials and bypass security measures requiring faster automated responses instead of relying on human-speed containment.</p>
+            <p>The FBI&#x27;s latest advisory on Artex abuse underscores a critical shift in how we defend against machine-speed attacks. As these frameworks evolve, defenders must rethink traditional containment strategies. Human-speed responses are no longer sufficient when threats operate at machine speed. This means we need to automate core containment actions like credential revocation and system isolation.</p>
+            <p>The advisory highlights how attackers are leveraging Artex to steal credentials, exfiltrate data, and bypass authentication mechanisms. These tools are not just faster—they’re also more adaptive. By modifying user agents and spoofing legitimate activity, attackers blend in with normal traffic. This makes detection harder and response slower. We must assume any client behavior is attacker-controlled and build defenses accordingly.</p>
+            <p>Automated containment isn&#x27;t just about speed—it&#x27;s about reducing the time between attack and mitigation. The FBI recommends configuring systems to trigger revocation and isolation automatically. This gives security teams time to analyze and respond without delay. It’s a pragmatic approach that aligns with the reality of AI-driven threats. We need to prioritize paths to sensitive data and eliminate exposures before they’re exploited.</p>
+            <p>U+2900 This isn&#x27;t about replacing human judgment—it&#x27;s about empowering it. Automated actions should be reversible, and evidence should be preserved before irreversible steps. The human element remains crucial for high-level decisions, like account deletion or system shutdown. The key is to build a defense that keeps pace with the threats we face.</p>
+          </article>
           <article class="archive-item" id="post-34666">
             <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on The Hacker News</p>
             <h3>Exploits Move at AI Speed, So Why Do Pentest Retests Still Wait on a Calendar?</h3>
@@ -98,6 +150,15 @@
             <p>composer2shell is a high-severity code execution flaw in Composer that lets attackers run arbitrary code by tricking a user into listing packages in a malicious project. Even a simple command like composer show can trigger the issue. This is a critical supply chain risk because CI/CD pipelines that run Composer on untrusted code can be compromised, exposing secrets and allowing unauthorized actions.</p>
             <p>The vulnerability stems from how Composer processes the installed.php file. An attacker can craft a project that bypasses safety checks, leading to code execution with the user’s permissions. This isn’t just about outdated software—it’s about how we handle untrusted inputs in our workflows.</p>
             <p>The fix is straightforward: upgrade to Composer 2.11.3 or 2.2.33 and review CI/CD pipelines that run Composer on pull requests from forks. Many runners still ship vulnerable versions, so self-update is key. Treat untrusted projects as untrusted code and limit what CI can access.</p>
+          </article>
+          <article class="archive-item" id="post-34777">
+            <p class="archive-meta"><time datetime="2026-11-09">9 November 2026</time> &middot; on Dark Reading</p>
+            <h3>When AI Voices Target the Service Desk</h3>
+            <p>Service desk attacks are increasing as AI impersonation makes it harder to detect fake calls using synthetic voices and personal details.</p>
+            <p>Service desk attacks are evolving with AI impersonation becoming harder to detect. Attackers use synthetic voices and personal details to mimic employees, making it tough to verify identity during password resets or MFA changes. This highlights the need for stronger verification before authorizing sensitive actions.</p>
+            <p>Identity verification must be a non-negotiable step in any service desk process. Even if a caller sounds familiar, the service desk should not assume legitimacy. AI makes it easier for attackers to create convincing scenarios, so we need frameworks that enforce consistent checks regardless of how credible a request seems.</p>
+            <p>Zero Trust principles can help here. By requiring predefined verification steps for sensitive actions, we reduce the risk of unauthorized access. Training alone isn’t enough—tools that independently validate identity are essential to keep up with AI-driven threats.</p>
+            <p>Stronger identity validation isn’t just about security; it’s about maintaining trust in service desk operations. Organizations must invest in solutions that verify callers without relying on voice or personal information. This protects against impersonation while ensuring legitimate users get the support they need.</p>
           </article>
         </div>
       </section>
