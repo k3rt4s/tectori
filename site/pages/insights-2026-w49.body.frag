@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">30 November to 6 December 2026.</h1>
           <p class="page-lead">
-            68 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            67 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -111,14 +111,6 @@
             <p>Ullie Whitehouse, the NCSC’s chief technology officer, emphasized the discovery is new and valid. He stressed that the threat is not in the same ballpark as the quantum attack research. The NSA also warned of impacts on cryptographic systems but did not elaborate.</p>
             <p>The NCSC has not changed its timeline for adopting post-quantum cryptography, urging the highest-priority systems to be migrated by the end of 2030. Whitehouse said the discovery should end any debate over whether these deadlines are optional. He argued that delays in transitioning risk exposure to national security threats.</p>
             <p>Public users of reputable services with automatic updates are already protected. The NCSC says most internet traffic is shielded by post-quantum encryption. For regulated industries, this reinforces the urgency of compliance with evolving standards.</p>
-          </article>
-          <article class="archive-item" id="post-33713">
-            <p class="archive-meta"><time datetime="2026-12-03">3 December 2026</time> &middot; on Risky</p>
-            <h3>Risky Bulletin: NSA urges immediate PQC transition</h3>
-            <p>The NSA urges federal agencies to transition to post-quantum cryptography due to AI&#x27;s potential to break current encryption and adversaries hoarding encrypted data.</p>
-            <p>The NSA is pushing federal agencies to transition to post-quantum cryptography (PQC) now. The move isn’t about quantum computers—those are still far off—but about AI’s growing ability to crack weaker encryption. Frontier AI models may already be capable of breaking current systems, even before quantum threats materialize. The NSA warns that foreign adversaries are hoarding encrypted data, planning to decrypt it once their AI matures. This is a clear signal that we need to act fast.</p>
-            <p>PQC isn’t just a technical upgrade—it’s a strategic shift. The advisory highlights the urgency of moving away from 256-bit elliptic curves, which may be significantly weaker than previously thought. AI-driven security strategies must now include proactive governance and continuous monitoring. We can’t wait for perfect models; we need to build resilience against evolving threats. The pace of AI advancement means we must stay ahead, not just react.</p>
-            <p>The NSA’s call for PQC transition is a wake-up call for all organizations. It underscores the need for stronger cryptographic standards and better oversight of AI research. While some experts question the practicality of certain findings, the message is clear: we must prepare for a future where AI could undermine even the strongest encryption. Governance frameworks must evolve to ensure AI is used responsibly and securely. The time to act is now, before adversaries gain an advantage.</p>
           </article>
           <article class="archive-item" id="post-33581">
             <p class="archive-meta"><time datetime="2026-12-03">3 December 2026</time> &middot; on Dark Reading</p>

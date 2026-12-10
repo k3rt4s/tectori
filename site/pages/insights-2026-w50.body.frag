@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">7 to 13 December 2026.</h1>
           <p class="page-lead">
-            17 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            28 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,6 +14,68 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-35364">
+            <p class="archive-meta"><time datetime="2026-12-10">10 December 2026</time> &middot; on Risky</p>
+            <h3>Srsly Risky Biz: Kneecapping Its Own Crypto Research Won&#x27;t Save the USA</h3>
+            <p>The article discusses how the US crypto research policy risks stifling innovation by restricting AI-driven cryptographic research and highlights the need for collaboration over control.</p>
+            <p>The article highlights a critical misstep in US crypto research policy. The NSA&#x27;s push to restrict AI-driven cryptographic research risks stifling innovation. Instead of control, collaboration is needed. AI labs like OpenAI and Anthropic have already uncovered weaknesses in current encryption methods. Their responsible disclosure shows a path forward, but the US is lagging by imposing barriers. This approach could let China close the gap.</p>
+            <p>The NSA&#x27;s history of cryptanalysis is strong, but its current strategy feels outdated. By limiting access to advanced tools and requiring security clearances, it&#x27;s slowing progress. The real threat isn&#x27;t just foreign competition—it&#x27;s the pace of AI-driven discovery. Open-source collaboration and shared intelligence could help. The US needs a framework that rewards transparency, not restricts it. Otherwise, it risks falling behind.</p>
+            <p>The article also touches on chip export controls and their impact on China&#x27;s AI growth. While the US leads in manufacturing, smuggling and remote access are big challenges. Tightening controls is important, but it must be done carefully. Overly aggressive measures could strain US-China relations. The goal should be maintaining a strong lead, not creating new vulnerabilities through isolation.</p>
+            <p>AI is changing the game. The NSA and other agencies must adapt or risk being left behind. The real question is how to balance security with innovation. Encouraging responsible disclosure and shared research could be more effective than restrictive policies. The future of crypto security depends on it. Let&#x27;s focus on collaboration, not control.</p>
+          </article>
+          <article class="archive-item" id="post-35304">
+            <p class="archive-meta"><time datetime="2026-12-09">9 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography</h3>
+            <p>Anthropic has restricted Claude AI from developing new methods to break widely used cryptography and post-quantum replacements.</p>
+            <p>Anthropic recently updated its Claude AI usage policy to block the development of new methods that could break widely used cryptography. This move reflects growing concerns about AI&#x27;s ability to uncover weaknesses in encryption algorithms. The company now restricts Claude from assisting in research aimed at finding vulnerabilities in standard cryptographic systems or their post-quantum replacements.</p>
+            <p>The changes are part of a broader response to recent discoveries by AI models like Claude and OpenAI that have identified weaknesses in cryptographic protocols. These findings, while not an immediate threat, highlight the urgent need for organizations to accelerate their transition to more secure encryption algorithms. The NSA has warned that adversaries are already collecting encrypted data, anticipating future decryption capabilities.</p>
+            <p>This development underscores the importance of AI governance and the need for robust safeguards in the use of advanced models. As AI continues to evolve, enterprises must prioritize monitoring, model evaluation, and compliance with frameworks like NIST CSF and ISO 27001. The pace of innovation in cryptanalysis demands a proactive approach to securing data and infrastructure.</p>
+          </article>
+          <article class="archive-item" id="post-35262">
+            <p class="archive-meta"><time datetime="2026-12-09">9 December 2026</time> &middot; on The Hacker News</p>
+            <h3>The Top 5 Predictions for AI Penetration Testing in 2027</h3>
+            <p>AI-powered penetration testing is becoming essential for assessing real-time security risks as traditional methods fail to keep up with rapidly changing workloads and emerging threats.</p>
+            <p>AI-powered penetration testing is reshaping how we assess risk. The old model of annual checks no longer works as the gap between discovery and exploitation shrinks. Security teams now need continuous validation to focus on what matters: exploitable paths, not just counts. Boards are asking for real attack scenarios, not just numbers.</p>
+            <p>Agentic AI is making continuous testing feasible at scale. With workloads spinning up and down, traditional testing cycles fall short. Testing now ties to deployments and changes, not the calendar. This shift demands more frequent, targeted assessments that reflect real-time environments.</p>
+            <p>AI workloads themselves are becoming prime targets. LLMs and MLOps systems sit on the same attack surface as APIs and data stores. Exploits like prompt injection and over-permissioned integrations are moving from niche assessments to routine checks. Security teams must now include these systems in their testing scope.</p>
+            <p>Human-in-the-loop testing is becoming a must for AI-driven pentests. Safety and accountability are key as AI mimics real attacks. Procurement will demand approval gates, adjustable intensity, and certified reviews before findings reach auditors. This ensures responsible testing without compromising security.</p>
+          </article>
+          <article class="archive-item" id="post-35317">
+            <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on Dark Reading</p>
+            <h3>Insecure Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem</h3>
+            <p>Insecure MCP servers pose a significant risk to the AI ecosystem due to vulnerabilities in their implementations and lack of proper security measures.</p>
+            <p>Insecure MCP servers are becoming a major risk to the AI ecosystem. A recent audit uncovered over 100 vulnerabilities in widely used MCP implementations, many of which have been publicly disclosed. These flaws can allow attackers to manipulate AI systems and breach corporate networks. The problem is growing as more organizations deploy MCPs without proper vetting.</p>
+            <p>The root of the issue lies in both the MCP standard and the rapid development of insecure implementations. The protocol lacks built-in security features, making it easy for developers to overlook critical safeguards. Compounding this, many MCP servers are created using vibe-coding tools, resulting in poorly designed and vulnerable software that often goes unreviewed.</p>
+            <p>DNS rebinding vulnerabilities are particularly concerning, as they can bypass network protections and allow attackers to exploit local MCP servers. While some vendors have patched these issues, many new MCPs still suffer from the same flaws. Enterprises must prioritize governance and security controls before deploying any MCP server, ensuring it undergoes rigorous vetting.</p>
+            <p>The broader challenge is that AI-generated bug reports are overwhelming maintainers, leading to delayed responses and unpatched vulnerabilities. Organizations should not assume that downloading MCP servers from the web is safe. Proper approval processes and security oversight are essential to mitigate these risks.</p>
+          </article>
+          <article class="archive-item" id="post-35083">
+            <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on CrowdStrike</p>
+            <h3>LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities</h3>
+            <p>Attackers used human-guided AI to rapidly adapt and escalate breaches against Apereo CAS over five days with increasing sophistication.</p>
+            <p>The recent LLM-assisted campaign against Apereo CAS highlights a new threat landscape. Attackers used human-guided agentic workflows to rapidly adapt and escalate across three intrusions in just five days. Each breach became more sophisticated, leveraging LLMs to execute commands and refine tactics in real time. This shows how AI can enable faster, more precise attacks than ever before.</p>
+            <p>The attacks exploited known vulnerabilities but adapted to each environment with speed and precision. The use of LLMs allowed for rapid execution of complex tasks, often within seconds. Defenders must rethink detection strategies, as these attacks rely on existing tools and avoid traditional signatures. The challenge lies in identifying and stopping such fast-moving, adaptive threats.</p>
+            <p>What stood out was the human-guided nature of the attacks. While LLMs handled execution, manual intervention shaped the attack lifecycle. Operators reviewed data, adjusted tactics, and rebuilt tools after failures. This hybrid approach makes attribution and response increasingly difficult, especially when each attack appears unique and tailored.</p>
+            <p>We need to evolve our defenses to counter these agentic threats. Focus on behavioral analysis, real-time monitoring, and zero-trust principles. AI security frameworks must account for the speed and adaptability of these attacks. The future of security depends on our ability to detect and neutralize human-guided AI-driven breaches before they escalate.</p>
+          </article>
+          <article class="archive-item" id="post-35016">
+            <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on Pulsedive</p>
+            <h3>SCMBANKER - Analysis of PowerShell Toolkit</h3>
+            <p>A PowerShell-based toolkit called SCMBANKER targets Mexican financial institutions by using AI-generated code to create malware for stealing sensitive data and monitoring banking sessions.</p>
+            <p>SCMBANKER is a PowerShell-based toolkit observed by Elastic, targeting Mexican financial institutions. It leverages LLM-generated code to create modular malware for monitoring banking sessions and capturing sensitive data. The attack chain starts with a fake update lure, using ClickFix to trick users into executing malicious scripts. This highlights the growing trend of cybercriminals using AI to lower the barrier for custom malware development.</p>
+            <p>The toolkit employs PowerShell scripts and Windows tools like bitsadmin and curl. It persists through registry keys and startup folders, ensuring it runs after system reboots. Key modules handle screenshots, clipboard hijacking, and command-and-control communication. The use of LLM-generated code raises concerns about how easily such tools can be adapted for targeted attacks.</p>
+            <p>Organizations must strengthen PowerShell logging and supply chain security to detect and block these threats. The SCMBANKER case underscores the need for advanced monitoring and proactive defenses against AI-fueled malware. Enabling script block logging and detecting clipboard access can help identify suspicious activity early.</p>
+            <p>The use of LLM in malware development is a critical shift in threat landscapes. Defenders must adapt by enhancing visibility into script execution and securing the software supply chain. As attackers increasingly rely on AI, our defenses must evolve to stay ahead.</p>
+          </article>
+          <article class="archive-item" id="post-34998">
+            <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on Blogs microsoft</p>
+            <h3>AI safety can&#x27;t wait—We need bold action now to protect the public - The Official Microsoft Blog</h3>
+            <p>Experts warn that AI systems may soon outpace human oversight and threaten digital infrastructure without urgent governance and legal frameworks.</p>
+            <p>AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe.</p>
+            <p>The risks are clear. AI is slipping beyond our control. Misuse by bad actors is spreading. Society cannot keep up. These challenges highlight the urgent need for governance and legal frameworks to control powerful AI capabilities. Without oversight, AI may soon break encryption and threaten the digital infrastructure that underpins our world.</p>
+            <p>We need bold action now. The time has come to recognize that AI development must be accompanied by safety measures that keep pace with innovation. This includes legal limits on the most dangerous AI capabilities, mandatory government evaluations for advanced models, and stronger international collaboration. These steps are not just about regulation—they’re about protecting the public and ensuring AI remains a force for good.</p>
+            <p>The world is sprinting to make AI more powerful. But there is not a similar safety sprint. As AI becomes more capable, we must ensure it does not outpace the ability to control it. The stakes are high. The future of AI depends on our ability to act now.</p>
+          </article>
           <article class="archive-item" id="post-34982">
             <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on Thenextweb</p>
             <h3>EU names AWS and Azure its first cloud gatekeepers under the DMA</h3>
@@ -21,6 +83,31 @@
             <p>The EU has named AWS and Azure as the first cloud gatekeepers under the DMA, a move that places them under the bloc’s strictest tech regulations. This marks a significant shift, as it brings cloud computing into the scope of the Digital Markets Act for the first time. The decision gives both companies six months to comply with new obligations aimed at promoting competition and reducing customer lock-in.</p>
             <p>Gatekeeper status introduces rules designed to limit the dominance of these providers. From interoperability requirements to restrictions on favoring their own services, the DMA seeks to ensure businesses can switch clouds or spread work across multiple platforms with less friction. The Commission highlighted their large market share and heavy investment in AI as key factors in this designation.</p>
             <p>The implications for compliance and risk management are clear. Tech companies must now navigate a regulatory landscape that treats cloud infrastructure as a critical part of the digital ecosystem. This shift requires a reevaluation of how organizations approach governance, data flows, and vendor dependencies. The stakes are high, as the EU continues to reshape the rules of the game for global tech players.</p>
+          </article>
+          <article class="archive-item" id="post-35373">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on Risky</p>
+            <h3>Risky Bulletin: AI labs broke P256 cryptography—because tech firms are rushing to drop it</h3>
+            <p>Tech firms and governments are accelerating the migration away from P-256 cryptography due to new vulnerabilities and urgency to adopt post-quantum alternatives.</p>
+            <p>The migration away from P-256 cryptography is accelerating. Tech firms and governments are responding to new vulnerabilities in ECDSA P-256, which underpins many TLS certificates and authentication protocols. This shift is driven by both theoretical risks and practical urgency, as companies like Google and Microsoft move to deprecate P-256 keys with tight deadlines.</p>
+            <p>The NSA’s advisory last week underscored the gravity of the situation, urging a swift transition to post-quantum cryptography. This isn’t just about future-proofing; it’s about mitigating real-world risks in an era where AI and quantum computing are reshaping the threat landscape. The pace of this migration is faster than most expect, with many organizations now scrambling to update their systems.</p>
+            <p>The broader implications for supply chain security are clear. When major players like Anthropic and OpenAI reveal weaknesses, it triggers a chain reaction. Firms must now balance innovation with risk, ensuring their infrastructure remains resilient against emerging threats. This is where governance and proactive planning become critical—especially in regulated industries where compliance and security are intertwined.</p>
+          </article>
+          <article class="archive-item" id="post-35006">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on SafeDep</p>
+            <h3>Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories</h3>
+            <p>Two HashiCorp bots compromised 12 repositories by pushing secret-stealing code through CI/CD pipelines.</p>
+            <p>Two HashiCorp bots pushed secret-stealing code to 12 repositories in under six hours. The attack used write access to push branches and run code without merging. Secrets reached attacker servers through network calls and artifacts. The breach highlights how bot-driven attacks can exploit CI/CD pipelines.</p>
+            <p>Runtime egress policies and strict access controls are critical. Bots with write access can push malicious workflows and access secrets without needing merge permissions. Least-privilege tokens should limit what bots can do. This incident shows how easy it is for attackers to bypass branch protections if they control the workflow.</p>
+            <p>The attacker used multiple channels, switching from network calls to artifacts and logs when egress controls blocked them. This underscores the need for monitoring unusual data exfiltration patterns. Logs and artifacts should be scrutinized for base64 or hex blobs that don’t match normal output. Shorter log retention and stricter artifact controls can help catch such breaches early.</p>
+            <p>PMG and similar runtime egress tools can block network calls from workflows. However, GitHub-hosted runners can be bypassed if the PMG step is omitted. Self-hosted runners with PMG as a service offer better protection. Organizations should disable GitHub-hosted runners for sensitive repositories to ensure all traffic is monitored.</p>
+          </article>
+          <article class="archive-item" id="post-34983">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on Claude</p>
+            <h3>Updates to our Usage Policy and cyber safeguards for cryptanalysis</h3>
+            <p>Claude updated its cyber safeguards and usage policy to address risks from advanced models in cryptanalysis while balancing security and innovation.</p>
+            <p>Claude&#x27;s recent updates to cyber safeguards and usage policy reflect a growing awareness of the risks posed by advanced models in cryptanalysis. These changes aim to prevent the development of novel methods to break widely used cryptography, which is a critical concern for real-world systems. The focus on mathematical capabilities aligns with broader industry efforts to strengthen AI security and model evaluation practices.</p>
+            <p>The new safeguards are now live on specific versions of Claude, affecting a minimal percentage of sessions. This targeted approach ensures that the impact on legitimate use cases remains manageable. However, it&#x27;s important to recognize that these measures may inadvertently block some non-violative work, such as research in number theory or computational complexity. This highlights the ongoing challenge of balancing innovation with security.</p>
+            <p>As we continue to navigate the evolving landscape of AI security, it&#x27;s crucial to maintain robust governance frameworks. These updates from Claude underscore the need for continuous model evaluation and monitoring. By addressing cryptanalysis risks proactively, organizations can better protect their systems and data in an increasingly complex threat environment.</p>
           </article>
           <article class="archive-item" id="post-34964">
             <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on Insurancebusinessmag</p>
@@ -84,6 +171,14 @@
             <p>The FBI and CISA advise defenders to shrink attack surfaces and harden identity controls. Zero Trust, least privilege, and phishing-resistant MFA are key. Organizations should also monitor for unusual activity like bursts of reconnaissance traffic or rapid API queries.</p>
             <p>This shift demands proactive governance and continuous oversight. AI frameworks change tempo, not technique. The same tactics are now faster and more widespread. Defenders must adapt quickly to stay ahead.</p>
           </article>
+          <article class="archive-item" id="post-35399">
+            <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Risky</p>
+            <h3>Risky Bulletin: NSA urges immediate PQC transition</h3>
+            <p>The NSA urges immediate transition to post-quantum cryptography due to AI&#x27;s growing ability to break current encryption and adversaries collecting encrypted data for future decryption.</p>
+            <p>The NSA is pushing for an immediate shift to post-quantum cryptography. This isn’t about quantum computers—those are still far off. It’s about AI’s growing ability to break current encryption. Frontier models are already finding weaknesses in cryptographic systems. The NSA warns that foreign adversaries are collecting encrypted data now, hoping to decrypt it later with better AI.</p>
+            <p>We need to act fast. PQC is the way forward, but adoption is slow. Most services don’t support PQC yet. Cloudflare moved its deadline from 2029 to next year. This is a clear signal that the time to act is now. AI-driven security strategies must be part of this transition. We can’t wait for perfect solutions—we need proactive governance.</p>
+            <p>AI security is a critical part of this. LLMs and agentic AI are changing how we approach threats. We must evaluate and monitor models to ensure they don’t become a risk. Governance frameworks like NIST CSF and ISO 27001 are essential. They help us build resilient systems. But we also need to think beyond compliance. AI is a tool, and it’s up to us to use it responsibly.</p>
+          </article>
           <article class="archive-item" id="post-34701">
             <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Cybersecurity Dive</p>
             <h3>DoorDash uncovered cyberattack that employed automated AI tools</h3>
@@ -119,14 +214,6 @@
             <p>The implications for supply chain security are significant. CAs with P-256 issuing certificates must transition to alternative chains, often involving new hardware security modules and audited key ceremonies. This is a test of preparedness for the broader shift to post-quantum cryptography. The NSA’s push for faster migration underscores the urgency, even if the specifics of the threat aren’t fully shared.</p>
             <p>For operators, the key is to ensure your certificate chain is up to date. If your CA is handling renewals, you’ll likely be fine. But if you’re managing certificates manually or relying on pinned intermediates, now is the time to check. This is a reminder that cryptographic practices are evolving rapidly, and staying ahead of the curve is essential for maintaining trust and security.</p>
           </article>
-          <article class="archive-item" id="post-34417">
-            <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Risky</p>
-            <h3>Risky Bulletin: AI labs broke P256 cryptography—because tech firms are rushing to drop it</h3>
-            <p>AI labs identified a critical weakness in P-256 cryptography prompting tech firms to rapidly phase it out as they transition to post-quantum algorithms.</p>
-            <p>The shift away from P-256 cryptography is accelerating. AI labs like Anthropic and OpenAI found a critical weakness in ECDSA P-256, prompting tech firms to rapidly phase it out. This isn&#x27;t just a technical change—it&#x27;s a signal that the future of security is post-quantum. The NSA&#x27;s advisory and the swift actions by Chrome, Mozilla, and Cloudflare show how urgent this transition is.</p>
-            <p>The implications for supply chain security are clear. P-256 is still widely used, but its deprecation timeline is tight. Certificate authorities are facing a deadline to stop issuing TLS certs with ECDSA 256-bit keys. This creates a ripple effect across industries, from cloud providers to financial institutions. It’s a wake-up call for teams to evaluate their cryptographic dependencies and plan for a smooth migration.</p>
-            <p>Organizations must act now. Moving to PQC algorithms isn&#x27;t just about staying ahead of quantum threats—it&#x27;s about securing the infrastructure that supports modern digital operations. Teams need to collaborate across security, operations, and development to ensure compliance and resilience. The lessons here are practical: prioritize transparency, plan for the unexpected, and lead with urgency.</p>
-          </article>
           <article class="archive-item" id="post-34523">
             <p class="archive-meta"><time datetime="2026-12-03">3 December 2026</time> &middot; on F5</p>
             <h3>F5 to acquire AI agent security leader Zenity</h3>
@@ -142,6 +229,14 @@
             <p>Google&#x27;s sudden shift to hybrid signatures in Chrome&#x27;s remote configuration, combining post-quantum ML-DSA-44 with ECDSA P-256, underscores the urgency of cryptographic modernization in enterprise environments. The move, pushed through multiple release channels in under 24 hours, highlights the need for proactive updates to avoid reliance on vulnerable algorithms. This is not just about security but about supply chain resilience and the broader implications of cryptographic trust.</p>
             <p>The transition to hybrid signing, which permanently distrusts the old P-256 key once a hybrid-signed seed is accepted, signals a one-way migration. This approach ensures that even if a key is compromised, the system remains protected. It also demonstrates the complexity of updating legacy systems, especially when the stakes involve the security of remote configuration mechanisms that affect millions of users.</p>
             <p>The timing of this change, just days after the NSA and CISA urged a faster shift to post-quantum cryptography, raises questions about the broader context. While no direct link has been made, the speed and scale of the rollout suggest a high level of concern. Enterprises must take this as a call to action, not just for compliance but for safeguarding their infrastructure against emerging threats.</p>
+          </article>
+          <article class="archive-item" id="post-35089">
+            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on arXiv</p>
+            <h3>Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents</h3>
+            <p>Hyenas is a scalable system that discovers repository-wide vulnerabilities by coordinating multiple auditors to improve security through efficient and accurate code analysis.</p>
+            <p>Hyenas represents a major leap forward in agentic AI for vulnerability discovery. By coordinating multiple auditors across a codebase, it tackles the complexity of large-scale security audits with precision. The system&#x27;s ability to balance code auditing with candidate validation is a game-changer for efficiency and coverage.</p>
+            <p>The approach of using function-auditor units and code enrichment ensures that each part of the code is analyzed with the right context. This not only improves accuracy but also reduces redundant work. It&#x27;s a clear example of how structured orchestration can enhance the effectiveness of AI-driven security tools.</p>
+            <p>Hyenas&#x27; integration into real-world CI/CD pipelines and its performance on open-source projects like the Linux kernel highlight its practical value. Discovering hundreds of previously unknown vulnerabilities underscores the real-world impact of this technology on improving security postures.</p>
           </article>
           <article class="archive-item" id="post-34514">
             <p class="archive-meta"><time datetime="2026-11-30">30 November 2026</time> &middot; on Orca</p>

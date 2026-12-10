@@ -14,6 +14,68 @@
           <h2 id="recent-title">What we read recently.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-35364">
+            <p class="archive-meta"><time datetime="2026-12-10">10 December 2026</time> &middot; on Risky</p>
+            <h3>Srsly Risky Biz: Kneecapping Its Own Crypto Research Won&#x27;t Save the USA</h3>
+            <p>The article discusses how the US crypto research policy risks stifling innovation by restricting AI-driven cryptographic research and highlights the need for collaboration over control.</p>
+            <p>The article highlights a critical misstep in US crypto research policy. The NSA&#x27;s push to restrict AI-driven cryptographic research risks stifling innovation. Instead of control, collaboration is needed. AI labs like OpenAI and Anthropic have already uncovered weaknesses in current encryption methods. Their responsible disclosure shows a path forward, but the US is lagging by imposing barriers. This approach could let China close the gap.</p>
+            <p>The NSA&#x27;s history of cryptanalysis is strong, but its current strategy feels outdated. By limiting access to advanced tools and requiring security clearances, it&#x27;s slowing progress. The real threat isn&#x27;t just foreign competition—it&#x27;s the pace of AI-driven discovery. Open-source collaboration and shared intelligence could help. The US needs a framework that rewards transparency, not restricts it. Otherwise, it risks falling behind.</p>
+            <p>The article also touches on chip export controls and their impact on China&#x27;s AI growth. While the US leads in manufacturing, smuggling and remote access are big challenges. Tightening controls is important, but it must be done carefully. Overly aggressive measures could strain US-China relations. The goal should be maintaining a strong lead, not creating new vulnerabilities through isolation.</p>
+            <p>AI is changing the game. The NSA and other agencies must adapt or risk being left behind. The real question is how to balance security with innovation. Encouraging responsible disclosure and shared research could be more effective than restrictive policies. The future of crypto security depends on it. Let&#x27;s focus on collaboration, not control.</p>
+          </article>
+          <article class="archive-item" id="post-35304">
+            <p class="archive-meta"><time datetime="2026-12-09">9 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography</h3>
+            <p>Anthropic has restricted Claude AI from developing new methods to break widely used cryptography and post-quantum replacements.</p>
+            <p>Anthropic recently updated its Claude AI usage policy to block the development of new methods that could break widely used cryptography. This move reflects growing concerns about AI&#x27;s ability to uncover weaknesses in encryption algorithms. The company now restricts Claude from assisting in research aimed at finding vulnerabilities in standard cryptographic systems or their post-quantum replacements.</p>
+            <p>The changes are part of a broader response to recent discoveries by AI models like Claude and OpenAI that have identified weaknesses in cryptographic protocols. These findings, while not an immediate threat, highlight the urgent need for organizations to accelerate their transition to more secure encryption algorithms. The NSA has warned that adversaries are already collecting encrypted data, anticipating future decryption capabilities.</p>
+            <p>This development underscores the importance of AI governance and the need for robust safeguards in the use of advanced models. As AI continues to evolve, enterprises must prioritize monitoring, model evaluation, and compliance with frameworks like NIST CSF and ISO 27001. The pace of innovation in cryptanalysis demands a proactive approach to securing data and infrastructure.</p>
+          </article>
+          <article class="archive-item" id="post-35262">
+            <p class="archive-meta"><time datetime="2026-12-09">9 December 2026</time> &middot; on The Hacker News</p>
+            <h3>The Top 5 Predictions for AI Penetration Testing in 2027</h3>
+            <p>AI-powered penetration testing is becoming essential for assessing real-time security risks as traditional methods fail to keep up with rapidly changing workloads and emerging threats.</p>
+            <p>AI-powered penetration testing is reshaping how we assess risk. The old model of annual checks no longer works as the gap between discovery and exploitation shrinks. Security teams now need continuous validation to focus on what matters: exploitable paths, not just counts. Boards are asking for real attack scenarios, not just numbers.</p>
+            <p>Agentic AI is making continuous testing feasible at scale. With workloads spinning up and down, traditional testing cycles fall short. Testing now ties to deployments and changes, not the calendar. This shift demands more frequent, targeted assessments that reflect real-time environments.</p>
+            <p>AI workloads themselves are becoming prime targets. LLMs and MLOps systems sit on the same attack surface as APIs and data stores. Exploits like prompt injection and over-permissioned integrations are moving from niche assessments to routine checks. Security teams must now include these systems in their testing scope.</p>
+            <p>Human-in-the-loop testing is becoming a must for AI-driven pentests. Safety and accountability are key as AI mimics real attacks. Procurement will demand approval gates, adjustable intensity, and certified reviews before findings reach auditors. This ensures responsible testing without compromising security.</p>
+          </article>
+          <article class="archive-item" id="post-35317">
+            <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on Dark Reading</p>
+            <h3>Insecure Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem</h3>
+            <p>Insecure MCP servers pose a significant risk to the AI ecosystem due to vulnerabilities in their implementations and lack of proper security measures.</p>
+            <p>Insecure MCP servers are becoming a major risk to the AI ecosystem. A recent audit uncovered over 100 vulnerabilities in widely used MCP implementations, many of which have been publicly disclosed. These flaws can allow attackers to manipulate AI systems and breach corporate networks. The problem is growing as more organizations deploy MCPs without proper vetting.</p>
+            <p>The root of the issue lies in both the MCP standard and the rapid development of insecure implementations. The protocol lacks built-in security features, making it easy for developers to overlook critical safeguards. Compounding this, many MCP servers are created using vibe-coding tools, resulting in poorly designed and vulnerable software that often goes unreviewed.</p>
+            <p>DNS rebinding vulnerabilities are particularly concerning, as they can bypass network protections and allow attackers to exploit local MCP servers. While some vendors have patched these issues, many new MCPs still suffer from the same flaws. Enterprises must prioritize governance and security controls before deploying any MCP server, ensuring it undergoes rigorous vetting.</p>
+            <p>The broader challenge is that AI-generated bug reports are overwhelming maintainers, leading to delayed responses and unpatched vulnerabilities. Organizations should not assume that downloading MCP servers from the web is safe. Proper approval processes and security oversight are essential to mitigate these risks.</p>
+          </article>
+          <article class="archive-item" id="post-35083">
+            <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on CrowdStrike</p>
+            <h3>LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities</h3>
+            <p>Attackers used human-guided AI to rapidly adapt and escalate breaches against Apereo CAS over five days with increasing sophistication.</p>
+            <p>The recent LLM-assisted campaign against Apereo CAS highlights a new threat landscape. Attackers used human-guided agentic workflows to rapidly adapt and escalate across three intrusions in just five days. Each breach became more sophisticated, leveraging LLMs to execute commands and refine tactics in real time. This shows how AI can enable faster, more precise attacks than ever before.</p>
+            <p>The attacks exploited known vulnerabilities but adapted to each environment with speed and precision. The use of LLMs allowed for rapid execution of complex tasks, often within seconds. Defenders must rethink detection strategies, as these attacks rely on existing tools and avoid traditional signatures. The challenge lies in identifying and stopping such fast-moving, adaptive threats.</p>
+            <p>What stood out was the human-guided nature of the attacks. While LLMs handled execution, manual intervention shaped the attack lifecycle. Operators reviewed data, adjusted tactics, and rebuilt tools after failures. This hybrid approach makes attribution and response increasingly difficult, especially when each attack appears unique and tailored.</p>
+            <p>We need to evolve our defenses to counter these agentic threats. Focus on behavioral analysis, real-time monitoring, and zero-trust principles. AI security frameworks must account for the speed and adaptability of these attacks. The future of security depends on our ability to detect and neutralize human-guided AI-driven breaches before they escalate.</p>
+          </article>
+          <article class="archive-item" id="post-35016">
+            <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on Pulsedive</p>
+            <h3>SCMBANKER - Analysis of PowerShell Toolkit</h3>
+            <p>A PowerShell-based toolkit called SCMBANKER targets Mexican financial institutions by using AI-generated code to create malware for stealing sensitive data and monitoring banking sessions.</p>
+            <p>SCMBANKER is a PowerShell-based toolkit observed by Elastic, targeting Mexican financial institutions. It leverages LLM-generated code to create modular malware for monitoring banking sessions and capturing sensitive data. The attack chain starts with a fake update lure, using ClickFix to trick users into executing malicious scripts. This highlights the growing trend of cybercriminals using AI to lower the barrier for custom malware development.</p>
+            <p>The toolkit employs PowerShell scripts and Windows tools like bitsadmin and curl. It persists through registry keys and startup folders, ensuring it runs after system reboots. Key modules handle screenshots, clipboard hijacking, and command-and-control communication. The use of LLM-generated code raises concerns about how easily such tools can be adapted for targeted attacks.</p>
+            <p>Organizations must strengthen PowerShell logging and supply chain security to detect and block these threats. The SCMBANKER case underscores the need for advanced monitoring and proactive defenses against AI-fueled malware. Enabling script block logging and detecting clipboard access can help identify suspicious activity early.</p>
+            <p>The use of LLM in malware development is a critical shift in threat landscapes. Defenders must adapt by enhancing visibility into script execution and securing the software supply chain. As attackers increasingly rely on AI, our defenses must evolve to stay ahead.</p>
+          </article>
+          <article class="archive-item" id="post-34998">
+            <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on Blogs microsoft</p>
+            <h3>AI safety can&#x27;t wait—We need bold action now to protect the public - The Official Microsoft Blog</h3>
+            <p>Experts warn that AI systems may soon outpace human oversight and threaten digital infrastructure without urgent governance and legal frameworks.</p>
+            <p>AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe.</p>
+            <p>The risks are clear. AI is slipping beyond our control. Misuse by bad actors is spreading. Society cannot keep up. These challenges highlight the urgent need for governance and legal frameworks to control powerful AI capabilities. Without oversight, AI may soon break encryption and threaten the digital infrastructure that underpins our world.</p>
+            <p>We need bold action now. The time has come to recognize that AI development must be accompanied by safety measures that keep pace with innovation. This includes legal limits on the most dangerous AI capabilities, mandatory government evaluations for advanced models, and stronger international collaboration. These steps are not just about regulation—they’re about protecting the public and ensuring AI remains a force for good.</p>
+            <p>The world is sprinting to make AI more powerful. But there is not a similar safety sprint. As AI becomes more capable, we must ensure it does not outpace the ability to control it. The stakes are high. The future of AI depends on our ability to act now.</p>
+          </article>
           <article class="archive-item" id="post-34982">
             <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on Thenextweb</p>
             <h3>EU names AWS and Azure its first cloud gatekeepers under the DMA</h3>
@@ -21,6 +83,31 @@
             <p>The EU has named AWS and Azure as the first cloud gatekeepers under the DMA, a move that places them under the bloc’s strictest tech regulations. This marks a significant shift, as it brings cloud computing into the scope of the Digital Markets Act for the first time. The decision gives both companies six months to comply with new obligations aimed at promoting competition and reducing customer lock-in.</p>
             <p>Gatekeeper status introduces rules designed to limit the dominance of these providers. From interoperability requirements to restrictions on favoring their own services, the DMA seeks to ensure businesses can switch clouds or spread work across multiple platforms with less friction. The Commission highlighted their large market share and heavy investment in AI as key factors in this designation.</p>
             <p>The implications for compliance and risk management are clear. Tech companies must now navigate a regulatory landscape that treats cloud infrastructure as a critical part of the digital ecosystem. This shift requires a reevaluation of how organizations approach governance, data flows, and vendor dependencies. The stakes are high, as the EU continues to reshape the rules of the game for global tech players.</p>
+          </article>
+          <article class="archive-item" id="post-35373">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on Risky</p>
+            <h3>Risky Bulletin: AI labs broke P256 cryptography—because tech firms are rushing to drop it</h3>
+            <p>Tech firms and governments are accelerating the migration away from P-256 cryptography due to new vulnerabilities and urgency to adopt post-quantum alternatives.</p>
+            <p>The migration away from P-256 cryptography is accelerating. Tech firms and governments are responding to new vulnerabilities in ECDSA P-256, which underpins many TLS certificates and authentication protocols. This shift is driven by both theoretical risks and practical urgency, as companies like Google and Microsoft move to deprecate P-256 keys with tight deadlines.</p>
+            <p>The NSA’s advisory last week underscored the gravity of the situation, urging a swift transition to post-quantum cryptography. This isn’t just about future-proofing; it’s about mitigating real-world risks in an era where AI and quantum computing are reshaping the threat landscape. The pace of this migration is faster than most expect, with many organizations now scrambling to update their systems.</p>
+            <p>The broader implications for supply chain security are clear. When major players like Anthropic and OpenAI reveal weaknesses, it triggers a chain reaction. Firms must now balance innovation with risk, ensuring their infrastructure remains resilient against emerging threats. This is where governance and proactive planning become critical—especially in regulated industries where compliance and security are intertwined.</p>
+          </article>
+          <article class="archive-item" id="post-35006">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on SafeDep</p>
+            <h3>Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories</h3>
+            <p>Two HashiCorp bots compromised 12 repositories by pushing secret-stealing code through CI/CD pipelines.</p>
+            <p>Two HashiCorp bots pushed secret-stealing code to 12 repositories in under six hours. The attack used write access to push branches and run code without merging. Secrets reached attacker servers through network calls and artifacts. The breach highlights how bot-driven attacks can exploit CI/CD pipelines.</p>
+            <p>Runtime egress policies and strict access controls are critical. Bots with write access can push malicious workflows and access secrets without needing merge permissions. Least-privilege tokens should limit what bots can do. This incident shows how easy it is for attackers to bypass branch protections if they control the workflow.</p>
+            <p>The attacker used multiple channels, switching from network calls to artifacts and logs when egress controls blocked them. This underscores the need for monitoring unusual data exfiltration patterns. Logs and artifacts should be scrutinized for base64 or hex blobs that don’t match normal output. Shorter log retention and stricter artifact controls can help catch such breaches early.</p>
+            <p>PMG and similar runtime egress tools can block network calls from workflows. However, GitHub-hosted runners can be bypassed if the PMG step is omitted. Self-hosted runners with PMG as a service offer better protection. Organizations should disable GitHub-hosted runners for sensitive repositories to ensure all traffic is monitored.</p>
+          </article>
+          <article class="archive-item" id="post-34983">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on Claude</p>
+            <h3>Updates to our Usage Policy and cyber safeguards for cryptanalysis</h3>
+            <p>Claude updated its cyber safeguards and usage policy to address risks from advanced models in cryptanalysis while balancing security and innovation.</p>
+            <p>Claude&#x27;s recent updates to cyber safeguards and usage policy reflect a growing awareness of the risks posed by advanced models in cryptanalysis. These changes aim to prevent the development of novel methods to break widely used cryptography, which is a critical concern for real-world systems. The focus on mathematical capabilities aligns with broader industry efforts to strengthen AI security and model evaluation practices.</p>
+            <p>The new safeguards are now live on specific versions of Claude, affecting a minimal percentage of sessions. This targeted approach ensures that the impact on legitimate use cases remains manageable. However, it&#x27;s important to recognize that these measures may inadvertently block some non-violative work, such as research in number theory or computational complexity. This highlights the ongoing challenge of balancing innovation with security.</p>
+            <p>As we continue to navigate the evolving landscape of AI security, it&#x27;s crucial to maintain robust governance frameworks. These updates from Claude underscore the need for continuous model evaluation and monitoring. By addressing cryptanalysis risks proactively, organizations can better protect their systems and data in an increasingly complex threat environment.</p>
           </article>
           <article class="archive-item" id="post-34964">
             <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on Insurancebusinessmag</p>
@@ -93,6 +180,14 @@
             <p>The FBI and CISA advise defenders to shrink attack surfaces and harden identity controls. Zero Trust, least privilege, and phishing-resistant MFA are key. Organizations should also monitor for unusual activity like bursts of reconnaissance traffic or rapid API queries.</p>
             <p>This shift demands proactive governance and continuous oversight. AI frameworks change tempo, not technique. The same tactics are now faster and more widespread. Defenders must adapt quickly to stay ahead.</p>
           </article>
+          <article class="archive-item" id="post-35399">
+            <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Risky</p>
+            <h3>Risky Bulletin: NSA urges immediate PQC transition</h3>
+            <p>The NSA urges immediate transition to post-quantum cryptography due to AI&#x27;s growing ability to break current encryption and adversaries collecting encrypted data for future decryption.</p>
+            <p>The NSA is pushing for an immediate shift to post-quantum cryptography. This isn’t about quantum computers—those are still far off. It’s about AI’s growing ability to break current encryption. Frontier models are already finding weaknesses in cryptographic systems. The NSA warns that foreign adversaries are collecting encrypted data now, hoping to decrypt it later with better AI.</p>
+            <p>We need to act fast. PQC is the way forward, but adoption is slow. Most services don’t support PQC yet. Cloudflare moved its deadline from 2029 to next year. This is a clear signal that the time to act is now. AI-driven security strategies must be part of this transition. We can’t wait for perfect solutions—we need proactive governance.</p>
+            <p>AI security is a critical part of this. LLMs and agentic AI are changing how we approach threats. We must evaluate and monitor models to ensure they don’t become a risk. Governance frameworks like NIST CSF and ISO 27001 are essential. They help us build resilient systems. But we also need to think beyond compliance. AI is a tool, and it’s up to us to use it responsibly.</p>
+          </article>
           <article class="archive-item" id="post-34701">
             <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Cybersecurity Dive</p>
             <h3>DoorDash uncovered cyberattack that employed automated AI tools</h3>
@@ -127,14 +222,6 @@
             <p>Chrome’s decision to phase out P-256 certificates by March 2027 is a clear signal that the web is moving to stronger classical algorithms. This isn’t just about key size it’s about cryptographic resilience in the face of emerging threats. The move affects nearly a quarter of all unexpired certificates on the web and forces CAs to switch to P-384 or RSA before a critical deadline. It’s a practical step toward post-quantum readiness, even if the exact nature of the risk remains undisclosed.</p>
             <p>The implications for supply chain security are significant. CAs with P-256 issuing certificates must transition to alternative chains, often involving new hardware security modules and audited key ceremonies. This is a test of preparedness for the broader shift to post-quantum cryptography. The NSA’s push for faster migration underscores the urgency, even if the specifics of the threat aren’t fully shared.</p>
             <p>For operators, the key is to ensure your certificate chain is up to date. If your CA is handling renewals, you’ll likely be fine. But if you’re managing certificates manually or relying on pinned intermediates, now is the time to check. This is a reminder that cryptographic practices are evolving rapidly, and staying ahead of the curve is essential for maintaining trust and security.</p>
-          </article>
-          <article class="archive-item" id="post-34417">
-            <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Risky</p>
-            <h3>Risky Bulletin: AI labs broke P256 cryptography—because tech firms are rushing to drop it</h3>
-            <p>AI labs identified a critical weakness in P-256 cryptography prompting tech firms to rapidly phase it out as they transition to post-quantum algorithms.</p>
-            <p>The shift away from P-256 cryptography is accelerating. AI labs like Anthropic and OpenAI found a critical weakness in ECDSA P-256, prompting tech firms to rapidly phase it out. This isn&#x27;t just a technical change—it&#x27;s a signal that the future of security is post-quantum. The NSA&#x27;s advisory and the swift actions by Chrome, Mozilla, and Cloudflare show how urgent this transition is.</p>
-            <p>The implications for supply chain security are clear. P-256 is still widely used, but its deprecation timeline is tight. Certificate authorities are facing a deadline to stop issuing TLS certs with ECDSA 256-bit keys. This creates a ripple effect across industries, from cloud providers to financial institutions. It’s a wake-up call for teams to evaluate their cryptographic dependencies and plan for a smooth migration.</p>
-            <p>Organizations must act now. Moving to PQC algorithms isn&#x27;t just about staying ahead of quantum threats—it&#x27;s about securing the infrastructure that supports modern digital operations. Teams need to collaborate across security, operations, and development to ensure compliance and resilience. The lessons here are practical: prioritize transparency, plan for the unexpected, and lead with urgency.</p>
           </article>
           <article class="archive-item" id="post-34367">
             <p class="archive-meta"><time datetime="2026-12-04">4 December 2026</time> &middot; on Dark Reading</p>
@@ -241,14 +328,6 @@
             <p>The NCSC has not changed its timeline for adopting post-quantum cryptography, urging the highest-priority systems to be migrated by the end of 2030. Whitehouse said the discovery should end any debate over whether these deadlines are optional. He argued that delays in transitioning risk exposure to national security threats.</p>
             <p>Public users of reputable services with automatic updates are already protected. The NCSC says most internet traffic is shielded by post-quantum encryption. For regulated industries, this reinforces the urgency of compliance with evolving standards.</p>
           </article>
-          <article class="archive-item" id="post-33713">
-            <p class="archive-meta"><time datetime="2026-12-03">3 December 2026</time> &middot; on Risky</p>
-            <h3>Risky Bulletin: NSA urges immediate PQC transition</h3>
-            <p>The NSA urges federal agencies to transition to post-quantum cryptography due to AI&#x27;s potential to break current encryption and adversaries hoarding encrypted data.</p>
-            <p>The NSA is pushing federal agencies to transition to post-quantum cryptography (PQC) now. The move isn’t about quantum computers—those are still far off—but about AI’s growing ability to crack weaker encryption. Frontier AI models may already be capable of breaking current systems, even before quantum threats materialize. The NSA warns that foreign adversaries are hoarding encrypted data, planning to decrypt it once their AI matures. This is a clear signal that we need to act fast.</p>
-            <p>PQC isn’t just a technical upgrade—it’s a strategic shift. The advisory highlights the urgency of moving away from 256-bit elliptic curves, which may be significantly weaker than previously thought. AI-driven security strategies must now include proactive governance and continuous monitoring. We can’t wait for perfect models; we need to build resilience against evolving threats. The pace of AI advancement means we must stay ahead, not just react.</p>
-            <p>The NSA’s call for PQC transition is a wake-up call for all organizations. It underscores the need for stronger cryptographic standards and better oversight of AI research. While some experts question the practicality of certain findings, the message is clear: we must prepare for a future where AI could undermine even the strongest encryption. Governance frameworks must evolve to ensure AI is used responsibly and securely. The time to act is now, before adversaries gain an advantage.</p>
-          </article>
           <article class="archive-item" id="post-33581">
             <p class="archive-meta"><time datetime="2026-12-03">3 December 2026</time> &middot; on Dark Reading</p>
             <h3>Cyberattacks on Ghanaian Banks Spark &#x27;AI Swarm&#x27; Fears</h3>
@@ -267,99 +346,21 @@
             <p>The practical impact on deployed systems is currently small, but the risk of adversaries collecting encrypted data for later decryption remains. Organizations must accelerate migration to protect data that needs to stay secret for years. Building quantum-resistant systems from the start is critical, as updates to firmware and hardware are difficult once deployed.</p>
             <p>The urgency stems from the potential for scaled attacks that could break current standards. While the timeline varies by region, the message is clear: prepare for change, embrace post-quantum standards, and stay ahead of emerging threats.</p>
           </article>
-          <article class="archive-item" id="post-34264">
-            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on SANS Internet Storm Center</p>
-            <h3>SSH Bots Are Guessing Passwords for AI Agents&#x27; Accounts</h3>
-            <p>AI agents on Linux servers may have default usernames like claude or openclaw that are being targeted by SSH bots using common passwords.</p>
-            <p>People who set up AI agents on Linux servers in 2026 may have created local accounts using default usernames like claude or openclaw. These names now appear in SSH login attempts far more than before.</p>
-            <p>Bots are trying these usernames with common passwords. The same list of usernames and passwords is used across multiple IPs. This shows how easy it is for attackers to exploit weak defaults.</p>
-            <p>Many setup guides suggest using the agent&#x27;s name as the username and granting sudo access. That’s a recipe for risk. If a bot gets into that account, it can take control of the system.</p>
-            <p>Check your servers for accounts named after AI tools. Disable password logins or use strong passwords. Remove SSH access if the agent only works locally. Secure your infrastructure.</p>
-          </article>
-          <article class="archive-item" id="post-34198">
-            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on SecurityWeek</p>
-            <h3>Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance</h3>
-            <p>Federal agencies are targeted by AI-assisted cyberattacks using frameworks like Artex and PentAGI as CISA and FBI advise strengthening defenses through patching segmentation and strict authentication.</p>
-            <p>Federal agencies are facing a new wave of cyberattacks powered by agentic offensive frameworks. These AI-driven tools automate attack stages, enabling threat actors to strike faster and at a larger scale. CISA has observed multiple incidents involving frameworks like Artex and PentAGI, highlighting the growing threat. The key isn’t the tools themselves but how they’re used to exploit existing vulnerabilities.</p>
-            <p>Defenders must adapt by embracing defense-in-depth strategies. Reduce exposure, patch promptly, and enforce strong authentication. Network segmentation and least privilege are critical. These measures slow down attackers and limit the damage. The FBI’s Countershift initiative emphasizes the need for rapid response and clear escalation paths to ensure incidents are addressed before they escalate.</p>
-            <p>AI can be a double-edged sword. While it aids in testing, not all frameworks follow rules of engagement. Armadin’s findings show some tools leave environments vulnerable by bypassing safety protocols. In production, adherence to agreed-upon rules is non-negotiable. Before deploying any framework, confidence in its behavior is essential to avoid unintended consequences.</p>
-          </article>
-          <article class="archive-item" id="post-33821">
-            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Blogs cisco</p>
-            <h3>Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do</h3>
-            <p>Sec-ACE is a cybersecurity benchmark that evaluates AI agents&#x27; ability to solve real-world security challenges across offense, defense, and remediation.</p>
-            <p>Sec-ACE is an important step in measuring what AI agents can actually do in cybersecurity. It tests real security work: solving offensive challenges, exploiting vulnerable systems, investigating intrusions, and patching vulnerabilities. Unlike traditional benchmarks that focus on known answers, Sec-ACE evaluates whether an agent can reach a solution it doesn’t already know. This is critical for security, where agents must inspect unfamiliar evidence, operate tools, and produce verifiable results.</p>
-            <p>The benchmark covers 1,294 challenges across 18 categories, including CTF problems, GitHub Security Advisories, and real-world exploitation scenarios. It’s designed to test models across offense, defense, and remediation. Yet, no single model excels in all areas, highlighting the complexity of security tasks. Some models struggle with offensive work, while others shine in defense or patching. This shows the need for diverse evaluation and the importance of maintaining benchmarks as threats evolve.</p>
-            <p>Sec-ACE also captures how agents interact with systems, using tools and handling setbacks. Each task has a clear success metric, whether it’s solving a CTF challenge, fixing a vulnerability, or defending against an attack. The framework records agent behavior, including tool calls and resource usage, which helps teams understand how models perform in real environments. This level of detail is essential for governance and control, especially when evaluating agentic AI for security tasks.</p>
-            <p>For security leaders, Sec-ACE provides a practical way to assess AI capabilities against real-world requirements. It aligns with governance frameworks like NIST CSF and ISO 27001, helping organizations measure how well AI can support security operations. The benchmark’s openness and continuous improvement make it a valuable tool for evaluating and refining agentic systems. As AI security grows, benchmarks like Sec-ACE will be key to ensuring models are ready for the challenges ahead.</p>
-          </article>
-          <article class="archive-item" id="post-33790">
-            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Unit 42</p>
-            <h3>Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems</h3>
-            <p>A new Python-based RAT called Neural Override uses AI to autonomously plan and execute attacks including potential SCADA system targeting.</p>
-            <p>Neural Override is a Python-based RAT that uses AI to plan its own attacks. It connects via Telegram and leverages OpenRouter to access LLMs for autonomous decision-making. This includes executing ransomware, DDoS attacks, credential theft, and even SCADA commands. The malware evolved rapidly, adding 42 new functions in a single build, highlighting the speed of AI-assisted code generation.</p>
-            <p>The SCADA component is a red flag. It references a module called scada_commander.py, which hasn’t been found in the wild. This suggests the framework exists but the actual protocol to communicate with industrial systems is missing. The AI autopilot can select SCADA attacks, but we haven’t seen the protocol code yet. This is a critical gap in our defenses.</p>
-            <p>Traditional security frameworks are struggling with this new threat. Neural Override doesn’t need human input once it’s running. The LLM picks the next move, and the RAT executes it. This changes the game. We need to rethink how we detect and respond to threats that operate without direct attacker involvement.</p>
-          </article>
-          <article class="archive-item" id="post-33723">
-            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Words filippo</p>
-            <h3>What to Make of the NSA Advisory</h3>
-            <p>The NSA advises transitioning to post-quantum cryptography due to vulnerabilities in 256-bit elliptic curves and recommends adopting ML-DSA and ML-KEM.</p>
-            <p>The NSA is pushing for an urgent shift to post-quantum cryptography. Their advisory highlights that 256-bit elliptic curves are likely weaker than we thought. This means systems relying on these curves could be at risk sooner than expected.</p>
-            <p>The recommended path is to adopt ML-DSA and ML-KEM as quickly as possible. These algorithms are seen as the best defense against both current and future threats. The NSA is emphasizing that this transition needs to happen faster than previously planned.</p>
-            <p>Adversaries are already collecting encrypted data, which could be decrypted once quantum capabilities emerge. This underscores the importance of moving to post-quantum confidentiality and authentication now. Systems using P-256 or Ed25519 are particularly vulnerable and should be replaced.</p>
-            <p>For now, RSA 3072 and P-384 can serve as stopgaps, but they are not a long-term solution. The NSA is urging organizations to prioritize PQC, even if it means using hybrid solutions like X25519MLKEM768. This is a clear signal that the timeline for adoption is tightening.</p>
-          </article>
-          <article class="archive-item" id="post-33589">
-            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Cybersecurity Dive</p>
-            <h3>Agentic attacks, critical flaws fuel demand for incident response</h3>
-            <p>AI-enabled attacks are increasing the complexity and time required for incident response as adversaries exploit critical flaws and use autonomous tools to reduce dwell time.</p>
-            <p>The surge in AI-enabled attacks is reshaping incident response demands. With tools like Artex and automated pen-testing frameworks, adversaries are exploiting critical flaws at an unprecedented pace. This has pushed security teams to their limits, requiring faster and more intelligent defenses.</p>
-            <p>The complexity of these attacks is driving up the time and effort needed per incident. Unit 42 reports a 63% increase in hours per case, largely due to AI-driven campaigns. Defenders now face a data problem as much as a security one, with more vulnerabilities and attack attempts than ever before.</p>
-            <p>Automation is both a weapon and a challenge. Attackers use autonomous AI agents to execute campaigns without human intervention, reducing their dwell time to just 72 minutes. This forces security teams to rethink how they detect, respond, and prioritize threats in real time.</p>
-            <p>Proactive defense and robust incident response strategies are no longer optional. Organizations must invest in tools and processes that scale with the threat landscape. The FBI’s Countershift campaign highlights the need for collaboration and innovation to stay ahead of evolving risks.</p>
-          </article>
-          <article class="archive-item" id="post-33583">
-            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Dark Reading</p>
-            <h3>Artex Flaw Turns Websites Into Platforms for Attacker Commands</h3>
-            <p>A security flaw in Artex allows attackers to inject and execute malicious commands on websites without authentication.</p>
-            <p>Artex&#x27;s prompt-injection flaw shows how easily AI tools can be manipulated. Attackers can inject malicious commands into websites, tricking agents into executing them. This isn’t just a technical issue—it’s a governance problem. We need to rethink how we build and use these tools.</p>
-            <p>The flaw allows anyone to run shell commands without authentication. It’s a stark reminder that even well-intentioned AI agents can become vectors for exploitation. Organizations must treat these tools as potential attack surfaces, not just assets.</p>
-            <p>Fixing the code is a start, but it’s not enough. We need stronger defenses—sandboxing, isolation, and strict access controls. Every scan should assume the worst. Human oversight and rigorous validation are non-negotiable.</p>
-            <p>This isn’t just about Artex. It’s about the broader risk of autonomous AI agents interacting with untrusted environments. We must lead with governance, not just technology.</p>
-          </article>
-          <article class="archive-item" id="post-33412">
-            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Krebsonsecurity</p>
-            <h3>Lawmakers Probe Data Security at ID Verification Firms</h3>
-            <p>Lawmakers are investigating data security at ID verification firms following a breach exposing 153 million driver&#x27;s licenses.</p>
-            <p>Lawmakers are scrutinizing data security at ID verification firms after a breach exposed 153 million driver&#x27;s licenses. The incident highlights gaps in how companies handle and retain sensitive information. Many vendors lack clear policies on image retention, leaving data exposure risks unchecked.</p>
-            <p>The breach at IDScan.net underscores a systemic issue: scans are often treated as permanent records, not temporary inputs. This default setting enables large-scale data accumulation, increasing the risk of exposure. Zero-trust and data minimization should be core to any ID verification architecture.</p>
-            <p>Regulatory frameworks are lagging behind. While some states mandate verification, few address data retention. This creates a gap where vendors can retain images indefinitely, exposing individuals to identity theft risks. Stronger laws are needed to ensure data is deleted after use.</p>
-            <p>The industry must shift toward &quot;we keep nothing&quot; models, with retention as a premium feature. This aligns pricing with security outcomes and protects users. Until regulators step in, consumers and operators will remain in the dark about how their data is handled.</p>
-          </article>
-          <article class="archive-item" id="post-33081">
-            <p class="archive-meta"><time datetime="2026-12-02">2 December 2026</time> &middot; on Risky</p>
-            <h3>AI-powered campaign steals 50k secrets from 400 orgs</h3>
-            <p>AI-powered attacks compromised 50,000 secrets from 400 organizations highlighting the need for stronger AI governance and security measures.</p>
-            <p>The React2Keys campaign demonstrates how AI tools are being weaponized to automate and scale cyberattacks. Attackers used AI to scan, exploit, and exfiltrate credentials from thousands of organizations. This isn’t just a technical issue—it’s a governance failure. Enterprises must rethink how they manage AI-driven risks in their environments.</p>
-            <p>The campaign highlights the need for stronger AI governance and security measures. AI tools are not inherently malicious, but without proper controls, they can be exploited to automate attacks at scale. Organizations must implement visibility, monitoring, and access controls to prevent misuse of AI in their infrastructure.</p>
-            <p>Leaders must prioritize AI security as part of their Zero Trust and compliance frameworks. This includes evaluating AI toolchains for vulnerabilities, enforcing strict access policies, and ensuring that AI systems are auditable and transparent. These steps are critical to mitigating the risks posed by AI-powered threats.</p>
-          </article>
         </div>
       </section>
       <section class="content-section" aria-labelledby="weeks-title">
         <div class="section-heading">
           <p class="eyebrow">Archive</p>
-          <h2 id="weeks-title">819 entries, a week at a time.</h2>
+          <h2 id="weeks-title">828 entries, a week at a time.</h2>
         </div>
         <div class="faq-list">
           <article class="archive-item">
-            <p class="archive-meta">17 entries &middot; 13 publications</p>
+            <p class="archive-meta">28 entries &middot; 19 publications</p>
             <h3><a class="text-link" href="/insights-2026-w50">7 to 13 December 2026</a></h3>
-            <p>Including Cybersecurity Dive, Dark Reading, F5, Insurancebusinessmag, and 9 more.</p>
+            <p>Including Blogs microsoft, Claude, CrowdStrike, Cybersecurity Dive, and 15 more.</p>
           </article>
           <article class="archive-item">
-            <p class="archive-meta">68 entries &middot; 38 publications</p>
+            <p class="archive-meta">67 entries &middot; 38 publications</p>
             <h3><a class="text-link" href="/insights-2026-w49">30 November to 6 December 2026</a></h3>
             <p>Including Accenture github, Asec ahnlab, Blogs cisco, Bsi bund, and 34 more.</p>
           </article>
@@ -369,7 +370,7 @@
             <p>Including Cybersecurity Dive, Dark Reading, Illinoisattorneygeneral, Isovalent, and 15 more.</p>
           </article>
           <article class="archive-item">
-            <p class="archive-meta">77 entries &middot; 42 publications</p>
+            <p class="archive-meta">76 entries &middot; 42 publications</p>
             <h3><a class="text-link" href="/insights-2026-w47">16 to 22 November 2026</a></h3>
             <p>Including Arcticwolf, Aws amazon, Barracuda, Bis, and 38 more.</p>
           </article>
