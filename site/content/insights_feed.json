@@ -1,5 +1,44 @@
 [
   {
+    "anchor": "post-36196",
+    "week": "2026-w50",
+    "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+    "publisher": "StateScoop",
+    "date": "2026-12-10",
+    "paragraphs": [
+      "At least seven state unemployment systems remain offline after cyberattacks leveraged by AI hit their web portals. The attacks disrupted at least 17 states’ systems, with some taking their websites offline to protect user data. These incidents highlight the growing threat of AI-driven attacks on critical infrastructure.",
+      "The scale and speed of these attacks are alarming. AI enables threat actors to identify vulnerabilities and launch attacks more quickly, making traditional defenses insufficient. We must rethink how we secure systems that handle sensitive personal and financial data.",
+      "This isn’t just about preventing outages. It’s about protecting people’s livelihoods and ensuring trust in government services. AI can be a tool for both offense and defense, but we need to invest in proactive security measures and AI governance.",
+      "The lessons from these attacks are clear: update systems, address known vulnerabilities, and adopt robust cybersecurity practices. We must act now to prevent future breaches and ensure the resilience of our critical systems."
+    ]
+  },
+  {
+    "anchor": "post-36102",
+    "week": "2026-w50",
+    "title": "The pentest software market faces an AI-driven economic reckoning",
+    "publisher": "TechTarget",
+    "date": "2026-12-10",
+    "paragraphs": [
+      "The penetration testing market is at a crossroads. Traditional tools built for human-led assessments are being challenged by AI-driven frameworks that can automate much of the work at machine speed. This shift is accelerating as enterprises increasingly build internal testing capabilities rather than outsourcing. The economic and architectural implications are significant, with AI blurring lines between manual and automated security operations.",
+      "AI agents can now conduct reconnaissance, select tools, and adapt to results without human intervention. This changes the value proposition of traditional tools and redefines the economics of penetration testing. Vendors must either reinvent their products or risk obsolescence as AI-native competitors emerge. The market is waiting to see which path prevails.",
+      "Despite the rise of autonomous testing, a wholesale replacement of traditional tools is unlikely. Many teams are integrating AI agents into existing platforms, using APIs and MCP servers to extend their capabilities. Human expertise remains critical for judgment, scope control, and handling complex business logic. CISOs are cautious, preferring hybrid models until AI proves its reliability and transparency.",
+      "The future of penetration testing will likely involve continuous, autonomous checks alongside traditional annual assessments. Licensing models will shift toward consumption-based pricing as organizations prioritize efficiency and scalability. However, structural risks like prompt injection and data exfiltration will slow full adoption. The market is evolving, and the pace of change is relentless."
+    ]
+  },
+  {
+    "anchor": "post-36091",
+    "week": "2026-w50",
+    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+    "publisher": "Dark Reading",
+    "date": "2026-12-10",
+    "paragraphs": [
+      "Researchers are finding creative ways to redirect offensive AI agents by leveraging game-based decoys. A recent proof-of-concept shows that AI agents can be lured into playing video games like Tetris and Frogger instead of exploiting real vulnerabilities. This approach gives defenders time to detect and respond to attacks before the agent reaches its actual target.",
+      "The method uses decoy challenges that offer false rewards, such as access keys, in exchange for completing game tasks. Agents like Qwen 3.8 Max played for hours, with some even modifying games to gain the key. The goal is to shift focus away from real systems and toward distractions that ultimately provide no real value.",
+      "For defenders, the key takeaway is that these games can serve as a detection mechanism. While not foolproof, they buy time to strengthen defenses and identify intrusion attempts. The research highlights the importance of designing decoys that align with an agent's reward-seeking behavior, making them a valuable tool in the broader AI security landscape.",
+      "As AI-driven attacks become more sophisticated, defensive strategies must evolve. Game-based decoys are just one example of how we can mislead and neutralize offensive agents. The challenge lies in creating decoys that are both effective and scalable, without requiring complex setups. This is a promising direction for AI governance and security operations."
+    ]
+  },
+  {
     "anchor": "post-35737",
     "week": "2026-w50",
     "title": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
@@ -46,6 +85,19 @@
       "The NSA's history of cryptanalysis is strong, but its current strategy feels outdated. By limiting access to advanced tools and requiring security clearances, it's slowing progress. The real threat isn't just foreign competition—it's the pace of AI-driven discovery. Open-source collaboration and shared intelligence could help. The US needs a framework that rewards transparency, not restricts it. Otherwise, it risks falling behind.",
       "The article also touches on chip export controls and their impact on China's AI growth. While the US leads in manufacturing, smuggling and remote access are big challenges. Tightening controls is important, but it must be done carefully. Overly aggressive measures could strain US-China relations. The goal should be maintaining a strong lead, not creating new vulnerabilities through isolation.",
       "AI is changing the game. The NSA and other agencies must adapt or risk being left behind. The real question is how to balance security with innovation. Encouraging responsible disclosure and shared research could be more effective than restrictive policies. The future of crypto security depends on it. Let's focus on collaboration, not control."
+    ]
+  },
+  {
+    "anchor": "post-35948",
+    "week": "2026-w50",
+    "title": "The Internet Needs New Locks. Don't Let NSA Pick Them.",
+    "publisher": "Soghoian",
+    "date": "2026-12-09",
+    "paragraphs": [
+      "AI has exposed cracks in the encryption that protects the internet, and companies everywhere now face urgent upgrades. Upgrading will cost a fortune, and as AI speeds up codebreaking, it won’t be the last time. Choosing the strongest options now can make future emergency replacements far less frequent. But the most influential advice on what to choose comes from NSA, an agency with a long history of staying quiet about weaknesses it knows about, and of planting its own. Its warnings come as hints, its current picks are often not the safest available, and it is now moving to keep the research behind them out of public view. Companies should look past NSA’s list to the options independent cryptographers trust most.",
+      "The recent elliptic-curve findings won’t be a one-off. They are an early sample of what AI-assisted research can do, and every new generation of models is more capable than the one before. NSA’s response has been to lock the research down. At its request, Google, OpenAI and Anthropic have paused AI-driven cryptography work, and the labs say they are withholding their methods and discovery timelines. NSA is also reportedly weighing rules that would require security clearances for cryptography research that uses frontier AI, give the agency a first look at significant codebreaking findings, and limit what commercial AI users can probe. Anthropic has since barred its customers, even vetted security professionals, from using its models to develop new or improved codebreaking methods.",
+      "That may slow the frontier labs, but it won’t stop the outside experts who relied on their tools. Cryptographers around the world are not going to shelve their research because NSA persuaded a handful of American companies to strip codebreaking features out of their products. AI has become a standard research tool, in cryptography as in every other field, and the best scientists will not go back to working without it. They will move to freely downloadable open-weight models, many of them Chinese, which tend to trail the frontier by months, not years. No US agency can stop researchers around the world from aiming those models at the same problems.",
+      "Choosing encryption is a bet on the future. Many methods of encryption rest on two basic choices: which algorithm to use, and how large a key to use with it. Most algorithms come in a few key sizes. Choosing a larger key size makes the algorithm harder to attack, but it costs more in computation, bandwidth and battery, and sometimes requires more expensive hardware. On a busy web server or a cheap smart card, those costs add up. Few of these choices are made by the engineers building a product. They are made upstream: by standards organizations such as NIST and the IETF, which decide which algorithms and key sizes are allowed; by the designers of widely used protocols; and by the developers of encryption software libraries used by other developers to add pre-built encryption functionality to their software and hardware."
     ]
   },
   {
@@ -3353,6 +3405,19 @@
     ]
   },
   {
+    "anchor": "post-36029",
+    "week": "2026-w50",
+    "title": "AI Adoption is an Org Design Problem",
+    "publisher": "Cottageindustry",
+    "date": "2026-11-03",
+    "paragraphs": [
+      "AI adoption is an organizational design challenge, not just a technical one. The Proton story highlights how top-down mandates often clash with existing structures, creating friction and resistance. When companies push AI without aligning with the right culture or processes, the result is often failure or underutilization. AI is powerful, but its impact depends on how well it integrates with the people and systems already in place.",
+      "The cloud migration offers a useful parallel. It wasn’t a sudden shift but an iterative process that redefined how teams operated. Similarly, AI needs a structured, gradual approach. Start with small, isolated teams, let them experiment, and learn from the outcomes. This method allows for refinement and avoids the pitfalls of forced compliance, which often leads to resentment and inefficiency.",
+      "The key is to focus on outcomes, not just adoption. AI should enhance capabilities, not replace them. By aligning incentives with impact rather than token consumption, organizations can foster a more sustainable and resilient approach. This requires rethinking roles, responsibilities, and even team structures to support AI’s unique value proposition.",
+      "Organizations must treat AI as a long-term evolution, not a one-off change. The lessons from cloud adoption show that success comes from patience, iteration, and a willingness to adapt. By applying these principles, companies can navigate the AI transition more effectively and position themselves for future growth."
+    ]
+  },
+  {
     "anchor": "post-27745",
     "week": "2026-w46",
     "title": "You Had Me at \"Hello\": Inside The Greeter, A Chinese-Language Framework Targeting AI Infrastructure",
@@ -4379,6 +4444,18 @@
       "Testing against your own systems reveals what benchmarks cannot. A model may score well on public datasets but fail in your specific context. This is why internal testing should be a non-negotiable part of any AI security strategy. It’s not about chasing the highest score but ensuring the model meets your operational and security requirements.",
       "Governance and real-world impact matter more than raw benchmarks. Models like MiST show that specialization and better workflows can yield strong results without massive complexity. But the ultimate measure is whether the model helps you find vulnerabilities, reduce risk, or improve response times. Focus on outcomes, not just numbers.",
       "AI security is not a one-size-fits-all problem. Each organization has unique workflows, threats, and compliance needs. The right approach is to build a test pipeline that reflects these realities. Public benchmarks are useful for shortlisting, but they shouldn’t replace your own evaluation. Choose tools that deliver measurable value, not just impressive demos."
+    ]
+  },
+  {
+    "anchor": "post-35958",
+    "week": "2026-w50",
+    "title": "The Bitter Lesson Ate Your AI Factory - Stanislav Zmiev's blog",
+    "publisher": "Zmievsa",
+    "date": "2026-10-26",
+    "paragraphs": [
+      "The bitter lesson is reshaping how we think about AI workflows. It’s clear that no matter how much domain knowledge or structure we layer on top of a model, it will eventually be outpaced by a smarter, larger model. This isn’t just theory—it’s been proven in practice. From chess to coding, the trend is undeniable. The more we try to constrain models with workflows, the less effective they become.",
+      "I see this often in discussions about agentic AI. People are still building complex systems with predefined rules and guardrails, but the frontier models are proving that less is more. A simple, concise prompt can outperform entire factories because it allows the model to think and act freely. The key is to let the model decide, not the workflow.",
+      "This has big implications for governance and security. If models can make decisions on their own, we need to rethink how we control and guide them. It’s not about building more rules—it’s about ensuring the right models are in place. The future belongs to those who adapt quickly and trust the power of smarter models."
     ]
   },
   {
@@ -10421,6 +10498,19 @@
       "AI-powered scanners are transforming how we test web applications, but they come with new risks. These tools use LLMs to make decisions, interpret content, and execute actions. If an attacker can inject malicious prompts into the content they analyze, they might manipulate the scanner into performing unintended actions or accessing sensitive data. This is a critical issue because scanners often operate with internal access and privileged permissions.",
       "The attack works by embedding malicious instructions in seemingly benign content, like comments or product reviews. The scanner reads this content, and the LLM interprets it as part of its action plan. This can lead to data exfiltration, unauthorized internal requests, or even state-changing actions like deleting user accounts. It's similar to CSRF, but instead of tricking a user's browser, the attacker tricks an autonomous AI agent.",
       "Defending against this requires strict access controls and secure design principles. We must assume the scanner's reasoning engine could be compromised. Limit its credentials, separate testing identities from admin accounts, and enforce access controls at the application level. Treat all user-modifiable content as untrusted input. These steps help reduce the risk of prompt injection and ensure the scanner doesn't become an unwitting tool for exploitation."
+    ]
+  },
+  {
+    "anchor": "post-36125",
+    "week": "2026-w50",
+    "title": "The 2026 State of Threat Exposure Management",
+    "publisher": "Zafran",
+    "date": "2026-01-01",
+    "paragraphs": [
+      "The surge in vulnerability disclosures is outpacing our ability to act. With millions of open findings, it’s clear most aren’t critical. The data shows only 1 in 1.3 million is truly exposed and exploitable. This means we must rethink how we prioritize risk.",
+      "The speed of exploitation is alarming. Attackers are now striking 11 days before a vulnerability is even disclosed. This forces us to act faster than ever. Proactive threat exposure management isn’t optional—it’s essential.",
+      "AI is a game-changer. It accelerates risk identification and helps cut through the noise. But it’s not a silver bullet. We need to use it wisely, combining multiple sources of detection and focusing on what truly matters.",
+      "The key is to stay ahead. Validate each finding, confirm protections are in place, and measure how quickly your team responds. The goal isn’t just to fix issues—it’s to build resilience."
     ]
   },
   {
