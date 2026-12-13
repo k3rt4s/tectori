@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">7 to 13 December 2026.</h1>
           <p class="page-lead">
-            54 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            55 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -143,6 +143,14 @@
             <p>Agentic AI is making continuous testing feasible at scale. With workloads spinning up and down, traditional testing cycles fall short. Testing now ties to deployments and changes, not the calendar. This shift demands more frequent, targeted assessments that reflect real-time environments.</p>
             <p>AI workloads themselves are becoming prime targets. LLMs and MLOps systems sit on the same attack surface as APIs and data stores. Exploits like prompt injection and over-permissioned integrations are moving from niche assessments to routine checks. Security teams must now include these systems in their testing scope.</p>
             <p>Human-in-the-loop testing is becoming a must for AI-driven pentests. Safety and accountability are key as AI mimics real attacks. Procurement will demand approval gates, adjustable intensity, and certified reviews before findings reach auditors. This ensures responsible testing without compromising security.</p>
+          </article>
+          <article class="archive-item" id="post-36281">
+            <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Privileged Access Has Outgrown the Admin: What the 2026 Gartner® Magic Quadrant™ for PAM Means for the Market</h3>
+            <p>The article discusses how privileged access has expanded beyond human admins to include non-human identities and how this shift impacts the evaluation of PAM platforms.</p>
+            <p>Privileged access has outgrown the admin. A decade ago, it meant a short list of domain admins and shared passwords. Today, it includes every service account, API key, cloud role, and automation pipeline that can change something important. AI agents are now part of this growing list. Most organizations have far more of these identities than people to manage them.</p>
+            <p>This shift is shaping the 2026 Gartner Magic Quadrant for PAM. One Identity was named a Challenger, which raises a key question: how should a PAM platform be evaluated? Execution matters more than vision. A product that deploys cleanly, keeps customers, and earns praise without vendor presence shows real capability.</p>
+            <p>Coverage beyond people is critical. Non-human identities now outnumber human admins in many environments. Buyers should ask how a platform discovers, vaults, and rotates credentials for these identities. Policies should apply to them just as they do to people. Visibility and governance are also essential. PAM tracks who used access, but identity governance shows who should have it. Connecting these two closes the gap between granted and reviewed access.</p>
           </article>
           <article class="archive-item" id="post-35704">
             <p class="archive-meta"><time datetime="2026-12-08">8 December 2026</time> &middot; on Microsoft</p>

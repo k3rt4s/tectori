@@ -190,6 +190,18 @@
     ]
   },
   {
+    "anchor": "post-36281",
+    "week": "2026-w50",
+    "title": "Privileged Access Has Outgrown the Admin: What the 2026 Gartner® Magic Quadrant™ for PAM Means for the Market",
+    "publisher": "The Hacker News",
+    "date": "2026-12-08",
+    "paragraphs": [
+      "Privileged access has outgrown the admin. A decade ago, it meant a short list of domain admins and shared passwords. Today, it includes every service account, API key, cloud role, and automation pipeline that can change something important. AI agents are now part of this growing list. Most organizations have far more of these identities than people to manage them.",
+      "This shift is shaping the 2026 Gartner Magic Quadrant for PAM. One Identity was named a Challenger, which raises a key question: how should a PAM platform be evaluated? Execution matters more than vision. A product that deploys cleanly, keeps customers, and earns praise without vendor presence shows real capability.",
+      "Coverage beyond people is critical. Non-human identities now outnumber human admins in many environments. Buyers should ask how a platform discovers, vaults, and rotates credentials for these identities. Policies should apply to them just as they do to people. Visibility and governance are also essential. PAM tracks who used access, but identity governance shows who should have it. Connecting these two closes the gap between granted and reviewed access."
+    ]
+  },
+  {
     "anchor": "post-35704",
     "week": "2026-w50",
     "title": "ClickFix campaign targets crypto users with AI coding agent",
