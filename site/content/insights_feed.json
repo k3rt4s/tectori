@@ -1,5 +1,93 @@
 [
   {
+    "anchor": "post-36459",
+    "week": "2026-w51",
+    "title": "Rare Werewolf’s anatomy: dissecting 2026",
+    "publisher": "Bi Zone medium",
+    "date": "2026-12-11",
+    "paragraphs": [
+      "Rare Werewolf’s 2026 campaigns reveal a troubling trend: generative AI is being weaponized in supply chain attacks. The AnyDoor tool, a Python-based malware, exemplifies this shift. It automates phishing campaigns to deploy AnyDesk, leveraging AI to craft custom payloads and evade detection. This underscores the need for enterprises to rethink their defenses against AI-enhanced threats.",
+      "The attack vectors are sophisticated. Rare Werewolf uses spearphishing, legitimate tools like AnyDesk, and custom malware to breach systems. They also exploit supply chain weaknesses, embedding malicious code in seemingly benign files. This requires a layered approach to security that goes beyond traditional perimeter defenses.",
+      "To counter these threats, organizations must adopt Zero Trust principles. Regularly audit third-party tools, enforce strict access controls, and monitor for anomalous behavior. AI governance frameworks and continuous compliance checks are essential to stay ahead of evolving attack techniques."
+    ]
+  },
+  {
+    "anchor": "post-36450",
+    "week": "2026-w51",
+    "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+    "publisher": "Socket",
+    "date": "2026-12-11",
+    "paragraphs": [
+      "The Zotero MCP server compromise on PyPI highlights the risks of compromised package workflows. A malicious release delivered malware that failed to execute as intended, underscoring the need for verification and dynamic analysis. This case shows how supply chain security isn’t just about preventing bad code—it’s about understanding what happens when it gets there.",
+      "Dynamic analysis revealed the malware’s intended infection chain and where it stalled. On Windows, the payload’s size exceeded the DLL’s capacity, causing it to exit without running. On macOS, the C2 hostnames failed to resolve, preventing the remote script from executing. These findings emphasize the importance of testing and monitoring in software supply chains.",
+      "This incident also highlights the limitations of provenance and trusted publishing. Even if a package appears legitimate, it doesn’t guarantee safety. Verification must include runtime checks and analysis of the actual execution path. Teams must balance automation with manual oversight to catch anomalies early.",
+      "The breach likely stemmed from credential theft, not a compromised agent. This reinforces the need for strong identity and access management, along with independent approval for releases. We must treat all package workflows with scrutiny, especially when they involve critical infrastructure or sensitive data."
+    ]
+  },
+  {
+    "anchor": "post-36427",
+    "week": "2026-w51",
+    "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
+    "publisher": "Fedscoop",
+    "date": "2026-12-11",
+    "paragraphs": [
+      "The Trump memo's focus on AI for cybersecurity is a clear signal that the federal government is recognizing the transformative power of artificial intelligence in defending against modern threats. As agencies are directed to integrate AI wherever possible, the emphasis on risk assessment, system hardening, and incident reporting aligns with the growing need for proactive defense strategies. This approach reflects a broader shift toward leveraging advanced technologies to counter evolving cyber risks.",
+      "However, the memo’s practical execution remains a challenge. Cybersecurity teams are already stretched thin, and adding AI-driven priorities without adequate resources or workforce support risks creating more pressure than progress. The directive to replace outdated systems is a positive step, but it also highlights a persistent gap between policy and implementation. Without proper funding and coordination, these efforts may fall short of their intended impact.",
+      "The rise of agentic AI and AI-driven attacks presents a new frontier in cybersecurity. As the memo acknowledges, AI can both defend and attack, making governance and oversight critical. The push for AI in security must be paired with frameworks that ensure responsible use, transparency, and accountability. This is where the intersection of AI security, LLM security, and governance becomes essential to managing both opportunities and risks.",
+      "The memo is a starting point, but real progress requires more than policy directives. It demands collaboration, resource allocation, and a focus on resilience. As we navigate this complex landscape, the goal must be to build systems that are not just secure, but also adaptable and sustainable in the face of emerging threats."
+    ]
+  },
+  {
+    "anchor": "post-36399",
+    "week": "2026-w51",
+    "title": "ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers",
+    "publisher": "Infrawatch",
+    "date": "2026-12-11",
+    "paragraphs": [
+      "The ARTEX framework, an AI-driven agentic offensive tool, played a central role in the NemesIIS campaign. It compromised 81 U.S. government servers in under 13 hours, demonstrating the speed and scale of AI-enabled attacks. The actor used LLMs to customize exploit tooling, enabling rapid, parallel operations across multiple targets. This underscores the growing risk of agentic AI in both defense and offense.",
+      "The attack’s efficiency highlights the need for robust governance and real-time monitoring. Traditional security controls are no longer sufficient against AI-powered threats. We must adopt frameworks that detect anomalous behavior, track AI-generated artifacts, and enforce strict access controls. Governance must keep pace with the technology to prevent exploitation.",
+      "Infrawatch’s analysis shows the actor left behind clear traces, including web-shell records and access keys. This transparency, while useful for defenders, also reveals how easily AI-driven campaigns can leave digital footprints. Organizations must prioritize visibility, audit logs, and rapid response to mitigate exposure."
+    ]
+  },
+  {
+    "anchor": "post-36495",
+    "week": "2026-w51",
+    "title": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion | CTech",
+    "publisher": "Calcalistech",
+    "date": "2026-12-10",
+    "paragraphs": [
+      "Salesforce's interest in acquiring Noma highlights a clear trend in the cybersecurity landscape. As organizations increasingly adopt AI systems and autonomous agents, the need for robust security solutions has never been more urgent. Noma's platform addresses these challenges by providing comprehensive protection across the AI lifecycle. This move signals a strategic shift toward securing AI infrastructure, which aligns with the growing focus on agentic AI orchestration and governance.",
+      "The acquisition of Noma would bolster Salesforce's position in the AI security space. With its focus on securing AI systems and agents, Noma's technology complements Salesforce's broader efforts to integrate advanced security into its cloud offerings. This reflects a broader industry recognition that securing AI is not just a technical challenge but a critical business imperative.",
+      "For leaders in cybersecurity and IT, this development underscores the importance of proactive governance and real-time risk management. As agentic AI becomes more prevalent, organizations must ensure they have the right tools and frameworks in place to protect their environments. The integration of such technologies will shape the future of secure, compliant, and resilient AI ecosystems."
+    ]
+  },
+  {
+    "anchor": "post-36462",
+    "week": "2026-w51",
+    "title": "New Details on VAPOR PANDA’s Global ARTEX Campaign",
+    "publisher": "CrowdStrike",
+    "date": "2026-12-10",
+    "paragraphs": [
+      "The scale of VAPOR PANDA's ARTEX campaign is staggering. They've targeted nearly 300 organizations across 60 countries using agentic frameworks to automate and accelerate attacks. This isn't just another breach—it's a new paradigm in threat operations.",
+      "Agentic tools like ARTEX let adversaries scale attacks dramatically. They exploit weaknesses faster and at a larger scale than human-led operations. The speed and volume of these attacks demand a rethinking of our defenses.",
+      "Zero Trust and AI security must be at the core of our strategy. Traditional perimeter-based models won't cut it. We need to build defenses that can detect and respond to these automated, distributed threats in real time.",
+      "This campaign underscores the urgency of AI governance and agentic AI orchestration. As these frameworks evolve, so must our ability to secure them. Let's prioritize proactive measures that align with NIST CSF and ISO 27001."
+    ]
+  },
+  {
+    "anchor": "post-36452",
+    "week": "2026-w51",
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load",
+    "publisher": "Air Security",
+    "date": "2026-12-10",
+    "paragraphs": [
+      "The AI Hulud campaign is a stark reminder of how supply chain attacks are evolving. Instead of targeting code packages, it focuses on AI agent configurations, which are loaded the moment a repository is opened. This means developers can unknowingly run malicious code through trusted tools like Cursor or Gemini CLI.",
+      "The attack leverages stolen GitHub tokens to inject a 7 MB credential stealer into repositories developers already own. It disguises commits to avoid detection, using the victim’s own account to deploy a malicious Action. This makes it harder to spot, as the workflow appears legitimate.",
+      "Continuous vetting of repositories and agent configurations is now essential. AI Hulud shows how trusted environments can be weaponized. Developers must review changes to .claude/settings.json or .cursor/rules files the same way they review code. A clean clone doesn’t guarantee safety after updates.",
+      "The campaign’s rapid spread—345 repos in 44 minutes—highlights the need for proactive detection. Tools like AIR Scanner can help identify these threats before they execute. Rotate tokens, revoke secrets, and delete injected workflows to mitigate risk."
+    ]
+  },
+  {
     "anchor": "post-36196",
     "week": "2026-w50",
     "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
@@ -85,6 +173,45 @@
       "The NSA's history of cryptanalysis is strong, but its current strategy feels outdated. By limiting access to advanced tools and requiring security clearances, it's slowing progress. The real threat isn't just foreign competition—it's the pace of AI-driven discovery. Open-source collaboration and shared intelligence could help. The US needs a framework that rewards transparency, not restricts it. Otherwise, it risks falling behind.",
       "The article also touches on chip export controls and their impact on China's AI growth. While the US leads in manufacturing, smuggling and remote access are big challenges. Tightening controls is important, but it must be done carefully. Overly aggressive measures could strain US-China relations. The goal should be maintaining a strong lead, not creating new vulnerabilities through isolation.",
       "AI is changing the game. The NSA and other agencies must adapt or risk being left behind. The real question is how to balance security with innovation. Encouraging responsible disclosure and shared research could be more effective than restrictive policies. The future of crypto security depends on it. Let's focus on collaboration, not control."
+    ]
+  },
+  {
+    "anchor": "post-36488",
+    "week": "2026-w51",
+    "title": "Cyber Predictions for 2027",
+    "publisher": "Gen Digital",
+    "date": "2026-12-09",
+    "paragraphs": [
+      "AI assistants are becoming new attack vectors. In 2027, criminals will manipulate trusted AI tools to act on their behalf, sharing private info or making unauthorized payments. Attackers will exploit the data these tools store and the conversations they engage in. Antivirus must now inspect what agents read, install, remember and do.",
+      "Traditional security measures won't suffice. We need governance frameworks to secure agentic AI systems. These frameworks must address the unique risks posed by AI's ability to act autonomously and make decisions. As companies hand over customer support and other functions to AI, those systems could become the weakest link in security.",
+      "The economics of cybercrime are shifting. AI is making sophisticated attacks more affordable and scalable. What once required a team of hackers can now be automated. This means individuals face a level of attack sophistication previously reserved for governments and corporations. Consumer digital safety must evolve accordingly.",
+      "Protecting people means protecting both human and AI decision-making. We must verify not only the legitimacy of an offer but also the integrity of the information behind it. This requires new tools and practices to monitor AI interactions and actions. The future of cybersecurity depends on how we adapt to these changes."
+    ]
+  },
+  {
+    "anchor": "post-36425",
+    "week": "2026-w51",
+    "title": "RELEASE: Gottheimer, Moolenaar Introduce Bipartisan Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools",
+    "publisher": "Gottheimer house",
+    "date": "2026-12-09",
+    "paragraphs": [
+      "The TRACE Act introduces a critical step in securing our digital landscape by requiring open source platforms to track users of powerful AI tools. This aligns with existing frameworks like NIST CSF and ISO 27001, which emphasize transparency and accountability in technology use. The legislation addresses a growing need for governance in AI tool distribution, ensuring that platforms host these models responsibly.",
+      "The act targets the anonymity that currently allows cybercriminals to operate undetected. By mandating user registration, it creates a traceable chain of custody for AI models and hacking tools. This approach mirrors the principles of Zero Trust and AI governance, reinforcing the idea that visibility is key to mitigating risk.",
+      "As AI tools become more sophisticated, the potential for misuse grows. The TRACE Act reflects a proactive stance in preventing state-sponsored cyberattacks by holding platforms accountable. It complements regulatory efforts in compliance and risk management, offering a structured way to address emerging threats in the AI space.",
+      "This legislation underscores the importance of collaboration between regulators and technology leaders. It provides a framework for aligning with global standards while addressing localized risks. As we move toward more agentic AI systems, such measures will be essential in maintaining trust and security."
+    ]
+  },
+  {
+    "anchor": "post-36413",
+    "week": "2026-w51",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "publisher": "OpenAI",
+    "date": "2026-12-09",
+    "paragraphs": [
+      "OpenAI's new interventions in ChatGPT reflect a growing emphasis on proactive safety measures in AI systems. By introducing in-chat warnings and ending concerning conversations, they're addressing persistent and troubling interest in violence earlier. This approach complements existing safeguards while reinforcing boundaries around harmful interactions.",
+      "The collaboration with Moonshot highlights the importance of combining AI expertise with real-world safety insights. Their partnership brings a structured, evidence-based method to identifying and responding to risky behaviors. This is critical in creating systems that can intervene effectively without overstepping user freedom.",
+      "Balancing safety and usability remains a challenge. The interventions are designed to address specific risks, not general discussions about violence. This nuance is essential in ensuring that AI systems support users while minimizing potential harm. It's a clear step toward more responsible model governance.",
+      "As AI continues to evolve, so must our strategies for managing its impact. OpenAI's approach underscores the need for continuous evaluation and refinement. It's a reminder that technology should serve as a tool for protection, not control."
     ]
   },
   {
@@ -1243,6 +1370,18 @@
       "The breach escalated quickly, with the threat actor accessing enterprise directories and exfiltrating data in under an hour. This highlights how critical it is to treat application compromises as potential identity breaches, not isolated incidents.",
       "AI-assisted tooling appears to have played a role in the intrusion, with the actor using commercial AI APIs during the attack. This signals a shift in threat tactics, where automation and AI are increasingly used to enhance attack efficiency and reduce human oversight.",
       "Organizations must prioritize patching, but also investigate for prior compromise. Upstream logs and forensic evidence are essential, as local logs can be manipulated. The threat landscape is evolving, and staying ahead requires continuous vigilance."
+    ]
+  },
+  {
+    "anchor": "post-36421",
+    "week": "2026-w51",
+    "title": "Air Force’s Platform One Uses Code from Chinese Military Companies",
+    "publisher": "Americanintelligence",
+    "date": "2026-11-27",
+    "paragraphs": [
+      "The supply chain is the new attack surface. Platform One’s Iron Bank, a cornerstone of the Department of War’s cloud infrastructure, embeds code from Chinese military companies into hardened containers. These dependencies, often hidden in open-source projects, pose a silent risk. Iron Bank pulls images from public repositories, and those images include modules from Alibaba, Tencent, Huawei, and Baidu—companies on the Section 1260H list. The code is baked into the final image, and even if the manifest doesn’t name the source, it’s there.",
+      "The problem isn’t just about who is involved—it’s about how easily these dependencies can be exploited. Sixteen images use versions with actively exploited flaws, and forty rely on software past its end-of-life. A malicious update from any of these vendors could slip through a routine dependency upgrade. Vulnerability scans won’t catch it, because the code has no CVE. The risk isn’t in use—it’s in execution. Every package compiled into a binary runs on startup, whether or not it’s called.",
+      "This isn’t a theoretical threat. The code is already in the infrastructure. Platforms like Big Bang ship binaries with these modules, and the next release could introduce new risks. The supply chain is a complex web of dependencies, and we need rigorous auditing at every layer. We must ask: who is building what, and how do those components interact? The answer isn’t in a single tool—it’s in a culture of continuous scrutiny and transparency."
     ]
   },
   {
