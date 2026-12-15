@@ -7,6 +7,27 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
+      <title>Your CI/CD Pipeline Has Production Access. Who Controls It?</title>
+      <link>https://www.tectori.com/insights-2026-w51#post-36636</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w51#post-36636</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: CI/CD pipelines often have production access. Who controls that access? It’s a critical question. The risk of compromised third-party components can lead to credential misuse or deployment tampering. We need governance over workflows and the identities that use them. Secrets management alone isn’t enough. Malicious code in a job can access credentials even if they’re stored securely. Teams must control which code runs and limit secret access to only what’s needed. Build and deployment should use separate identities with limited permissions. Staging shouldn’t inherit production credentials. Applications should retrieve their own secrets at runtime, not during builds. Short-lived tokens help, but they don’t replace narrow permissions. Trust policies must define what a workload can access. Revocation and containment plans are essential if a job is compromised.</description>
+    </item>
+    <item>
+      <title>GitHub Tightens Development Workflows, But Threats Persist</title>
+      <link>https://www.tectori.com/insights-2026-w51#post-36690</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w51#post-36690</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On Dark Reading: GitHub's recent security updates aim to close a common vulnerability in development workflows, but the broader landscape remains risky. The change targets a specific trigger in public repositories, which has been exploited in past supply chain attacks. While this step improves security, it doesn't eliminate other threats. Developers continue to face risks from unsafe automation and poorly designed workflows. The issue highlights a gap in awareness and tools for securing workflows. As Meged points out, workflows are code and should be audited like any application. Yet many traditional tools fail to detect these vulnerabilities. Attackers are leveraging weaknesses in automation to steal credentials and execute malicious code, showing that secure development practices are more critical than ever. GitHub's efforts are a step in the right direction, but they're not enough. The problem spans multiple attack vectors, including Comment2Shell and other indirect injection methods. These are harder to find because they spread across multiple files. The responsibility lies with everyone — from developers to AI-assisted tools — to adopt secure patterns and ensure workflows are as resilient as the code they run. Secure development workflows are essential in an era of AI-assisted coding and automation. Without proper governance and oversight, we risk repeating the same vulnerabilities we see in software. The path forward requires collaboration, funding, and a cultural shift toward security as a core part of the development lifecycle.</description>
+    </item>
+    <item>
+      <title>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</title>
+      <link>https://www.tectori.com/insights-2026-w51#post-36689</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w51#post-36689</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On Dark Reading: NemesIIS is being exploited at an alarming rate, with thousands of hosts compromised in less than 48 hours. The flaw, tracked as CVE-2026-142748, allows remote code execution on IIS and ASP.NET servers. Patching is critical, but it may not be enough to fully mitigate the risk. Attackers are already probing and exploiting the vulnerability, and the low complexity of the exploit means it's easy to weaponize. The attack surface is vast, with over 1.49 million IIS servers running classic ASP.NET. Even after patching, attackers are finding ways to persist. One concerning trend is the hunt for ASP.NET machine keys. These keys are dangerous in the wrong hands, as they can be used to forge ViewState and maintain access even after a patch is applied. Agentic AI is playing a role in amplifying these attacks. Tools like Artex are being used to automate multiple stages of exploitation, increasing the speed and scale of attacks. This shows how attackers are evolving their tactics, leveraging AI to conduct more sophisticated and efficient campaigns. It's a clear sign that traditional defenses may not be sufficient. Organizations must act quickly. Patch all vulnerable systems, isolate affected servers, and monitor for signs of persistent access. Regenerate machine keys and rotate credentials as a proactive measure. The threat landscape is changing rapidly, and staying ahead requires vigilance, agility, and a strong security posture.</description>
+    </item>
+    <item>
       <title>Rare Werewolf’s anatomy: dissecting 2026</title>
       <link>https://www.tectori.com/insights-2026-w51#post-36459</link>
       <guid isPermaLink="true">https://www.tectori.com/insights-2026-w51#post-36459</guid>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Tectori's Insights archive for 14 to 20 December 2026 carries 11 short takes on the security and AI reporting read that week. -->
+<!-- Tectori's Insights archive for 14 to 20 December 2026 carries 14 short takes on the security and AI reporting read that week. -->
 <html lang="en">
   <head>
     <meta charset="utf-8">
@@ -7,7 +7,7 @@
     <title>Insights, 14 to 20 December 2026 | Tectori</title>
     <meta
       name="description"
-      content="11 short takes on the security and AI reporting Tectori read in the week of 14 to 20 December 2026, each credited to the publication that reported it."
+      content="14 short takes on the security and AI reporting Tectori read in the week of 14 to 20 December 2026, each credited to the publication that reported it."
     >
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta property="og:title" content="Insights, 14 to 20 December 2026">
@@ -32,7 +32,7 @@
             "@id": "https://www.tectori.com/insights-2026-w51#webpage",
             "name": "Insights, 14 to 20 December 2026 | Tectori",
             "url": "https://www.tectori.com/insights-2026-w51",
-            "description": "11 short takes on the security and AI reporting Tectori read in the week of 14 to 20 December 2026, each credited to the publication that reported it.",
+            "description": "14 short takes on the security and AI reporting Tectori read in the week of 14 to 20 December 2026, each credited to the publication that reported it.",
             "publisher": {
               "@id": "https://www.tectori.com/#organization"
             }
@@ -118,7 +118,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">14 to 20 December 2026.</h1>
           <p class="page-lead">
-            11 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            14 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -129,6 +129,33 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-36636">
+            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Your CI/CD Pipeline Has Production Access. Who Controls It?</h3>
+            <p>CI/CD pipelines with production access pose security risks due to potential credential misuse and deployment tampering requiring strict governance and limited permissions.</p>
+            <p>CI/CD pipelines often have production access. Who controls that access? It’s a critical question. The risk of compromised third-party components can lead to credential misuse or deployment tampering. We need governance over workflows and the identities that use them.</p>
+            <p>Secrets management alone isn’t enough. Malicious code in a job can access credentials even if they’re stored securely. Teams must control which code runs and limit secret access to only what’s needed.</p>
+            <p>Build and deployment should use separate identities with limited permissions. Staging shouldn’t inherit production credentials. Applications should retrieve their own secrets at runtime, not during builds.</p>
+            <p>Short-lived tokens help, but they don’t replace narrow permissions. Trust policies must define what a workload can access. Revocation and containment plans are essential if a job is compromised.</p>
+          </article>
+          <article class="archive-item" id="post-36690">
+            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Dark Reading</p>
+            <h3>GitHub Tightens Development Workflows, But Threats Persist</h3>
+            <p>GitHub&#x27;s security updates address a specific vulnerability in development workflows but highlight ongoing risks from unsafe automation and other threats.</p>
+            <p>GitHub&#x27;s recent security updates aim to close a common vulnerability in development workflows, but the broader landscape remains risky. The change targets a specific trigger in public repositories, which has been exploited in past supply chain attacks. While this step improves security, it doesn&#x27;t eliminate other threats. Developers continue to face risks from unsafe automation and poorly designed workflows.</p>
+            <p>The issue highlights a gap in awareness and tools for securing workflows. As Meged points out, workflows are code and should be audited like any application. Yet many traditional tools fail to detect these vulnerabilities. Attackers are leveraging weaknesses in automation to steal credentials and execute malicious code, showing that secure development practices are more critical than ever.</p>
+            <p>GitHub&#x27;s efforts are a step in the right direction, but they&#x27;re not enough. The problem spans multiple attack vectors, including Comment2Shell and other indirect injection methods. These are harder to find because they spread across multiple files. The responsibility lies with everyone — from developers to AI-assisted tools — to adopt secure patterns and ensure workflows are as resilient as the code they run.</p>
+            <p>Secure development workflows are essential in an era of AI-assisted coding and automation. Without proper governance and oversight, we risk repeating the same vulnerabilities we see in software. The path forward requires collaboration, funding, and a cultural shift toward security as a core part of the development lifecycle.</p>
+          </article>
+          <article class="archive-item" id="post-36689">
+            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Dark Reading</p>
+            <h3>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</h3>
+            <p>NemesIIS exploitation is surging with thousands of hosts compromised as attackers target ASP.NET keys for persistent access.</p>
+            <p>NemesIIS is being exploited at an alarming rate, with thousands of hosts compromised in less than 48 hours. The flaw, tracked as CVE-2026-142748, allows remote code execution on IIS and ASP.NET servers. Patching is critical, but it may not be enough to fully mitigate the risk. Attackers are already probing and exploiting the vulnerability, and the low complexity of the exploit means it&#x27;s easy to weaponize.</p>
+            <p>The attack surface is vast, with over 1.49 million IIS servers running classic ASP.NET. Even after patching, attackers are finding ways to persist. One concerning trend is the hunt for ASP.NET machine keys. These keys are dangerous in the wrong hands, as they can be used to forge ViewState and maintain access even after a patch is applied.</p>
+            <p>Agentic AI is playing a role in amplifying these attacks. Tools like Artex are being used to automate multiple stages of exploitation, increasing the speed and scale of attacks. This shows how attackers are evolving their tactics, leveraging AI to conduct more sophisticated and efficient campaigns. It&#x27;s a clear sign that traditional defenses may not be sufficient.</p>
+            <p>Organizations must act quickly. Patch all vulnerable systems, isolate affected servers, and monitor for signs of persistent access. Regenerate machine keys and rotate credentials as a proactive measure. The threat landscape is changing rapidly, and staying ahead requires vigilance, agility, and a strong security posture.</p>
+          </article>
           <article class="archive-item" id="post-36459">
             <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Bi Zone medium</p>
             <h3>Rare Werewolf’s anatomy: dissecting 2026</h3>
