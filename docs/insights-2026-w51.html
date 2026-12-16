@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Tectori's Insights archive for 14 to 20 December 2026 carries 14 short takes on the security and AI reporting read that week. -->
+<!-- Tectori's Insights archive for 14 to 20 December 2026 carries 25 short takes on the security and AI reporting read that week. -->
 <html lang="en">
   <head>
     <meta charset="utf-8">
@@ -7,7 +7,7 @@
     <title>Insights, 14 to 20 December 2026 | Tectori</title>
     <meta
       name="description"
-      content="14 short takes on the security and AI reporting Tectori read in the week of 14 to 20 December 2026, each credited to the publication that reported it."
+      content="25 short takes on the security and AI reporting Tectori read in the week of 14 to 20 December 2026, each credited to the publication that reported it."
     >
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta property="og:title" content="Insights, 14 to 20 December 2026">
@@ -32,7 +32,7 @@
             "@id": "https://www.tectori.com/insights-2026-w51#webpage",
             "name": "Insights, 14 to 20 December 2026 | Tectori",
             "url": "https://www.tectori.com/insights-2026-w51",
-            "description": "14 short takes on the security and AI reporting Tectori read in the week of 14 to 20 December 2026, each credited to the publication that reported it.",
+            "description": "25 short takes on the security and AI reporting Tectori read in the week of 14 to 20 December 2026, each credited to the publication that reported it.",
             "publisher": {
               "@id": "https://www.tectori.com/#organization"
             }
@@ -118,7 +118,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">14 to 20 December 2026.</h1>
           <p class="page-lead">
-            14 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            25 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -129,6 +129,83 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-37054">
+            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Unit 42</p>
+            <h3>Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2</h3>
+            <p>A recent attack used Ethereum smart contracts as command-and-control infrastructure to deliver malware through compromised Open VSX extensions.</p>
+            <p>The supply chain is more vulnerable than ever. A recent campaign used Ethereum smart contracts as command-and-control infrastructure, delivering malware through Open VSX extensions that masqueraded as legitimate Solidity linters. These extensions installed persistence across multiple OSes and loaded payloads in memory, avoiding disk-based detection.</p>
+            <p>This attack highlights the risks of trusting high install counts or popular marketplaces. Attackers exploited the trust developers place in extensions, using typosquatting to bypass scrutiny. The malware retrieved payload URLs from Ethereum contracts, making traditional blocking methods ineffective.</p>
+            <p>Defenders must treat all third-party extensions as potential risks. Vetting is critical, and telemetry should focus on unusual behavior like unexpected child processes or outbound connections. The use of blockchain for C2 complicates detection, demanding new defensive strategies.</p>
+          </article>
+          <article class="archive-item" id="post-37047">
+            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Socket</p>
+            <h3>Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs</h3>
+            <p>A supply chain attack exploited public GitHub repos to exfiltrate cloud and Kubernetes credentials via unsecured CI/CD practices and log redaction bypasses.</p>
+            <p>The Bex supply chain attack shows how public repos can be weaponized. A malicious actor pushed commits to the main branch of a public GitHub repo, bypassing secret masking to exfiltrate cloud and Kubernetes credentials through public logs. The attack used a combination of hooks and log redaction bypasses to leak data without outbound network traffic.</p>
+            <p>The key takeaway is the danger of insecure CI/CD practices. Even public repositories with built-in logging controls can become exfiltration channels if not properly secured. The attacker leveraged the repo&#x27;s own redaction filters to allow sensitive data through, highlighting the need for strict access controls and audit trails.</p>
+            <p>This incident underscores the importance of monitoring and securing all CI/</p>
+          </article>
+          <article class="archive-item" id="post-37010">
+            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Therecord</p>
+            <h3>Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions</h3>
+            <p>RadNet experienced multiple AI-driven cyber intrusions affecting its radiology software and third-party systems leading to patient data exposure.</p>
+            <p>RadNet’s recent cyberattacks highlight the growing threat of AI-driven breaches in healthcare. The company reported multiple incidents since October, each involving vulnerabilities in its radiology software and third-party systems. These attacks exposed patient data, underscoring the need for stronger AI security and governance in handling sensitive health information.</p>
+            <p>The breaches reveal how attackers are leveraging AI to exploit gaps in cloud and on-premise environments. RadNet’s response included isolating affected systems and working with cybersecurity experts, but the impact on operations and patient trust remains unclear. This reinforces the importance of proactive risk management and compliance frameworks.</p>
+            <p>Healthcare is a prime target for cybercriminals, and these incidents reflect a broader trend. With AI tools becoming more accessible, attackers can now automate and scale their efforts. Organizations must invest in Zero Trust, continuous monitoring, and AI governance to stay ahead of these evolving threats.</p>
+            <p>Regulatory compliance is no longer just a checkbox—it’s a critical component of cybersecurity strategy. Frameworks like HIPAA and HITRUST must evolve to address AI-based risks. Teams need clear guidance on how to secure AI systems while maintaining compliance and protecting patient data.</p>
+          </article>
+          <article class="archive-item" id="post-36729">
+            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers</h3>
+            <p>A self-spreading worm exploits a critical ASP.NET RCE flaw to infect Microsoft IIS servers globally.</p>
+            <p>The rapid exploitation of critical vulnerabilities like CVE-2026-142748 shows how fast threat actors can move from discovery to deployment. This flaw allows unauthenticated remote code execution on IIS servers, turning them into entry points for deeper breaches. The worm, NemesIIS, is designed to scan and exploit vulnerable hosts globally, with a focus on major economies. It uses automated methods to identify and attack targets, making it a significant threat.</p>
+            <p>The use of agentic frameworks in these attacks is a game-changer. These tools enable rapid, scalable, and adaptive attacks that outpace traditional defenses. The same frameworks are being used to exploit multiple vulnerabilities, including CVE-2026-142748 and CVE-2026-105519. This trend underscores the need for proactive patching, robust supply chain security, and continuous monitoring. Organizations must stay ahead of these evolving threats.</p>
+            <p>The scale of this attack wave is alarming. Thousands of servers have been compromised, with attackers deploying everything from ransomware to cryptocurrency miners. The speed and automation of these attacks highlight the importance of Zero Trust principles and strict access controls. Teams must prioritize patching, log analysis, and credential rotation to mitigate risks. AI security and governance are more critical than ever in this environment.</p>
+          </article>
+          <article class="archive-item" id="post-37056">
+            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Guard</p>
+            <h3>“SoftSeal” – Microsoft 365 flaw let phishers forge brands</h3>
+            <p>A Microsoft 365 flaw allowed attackers to forge emails from major brands by exploiting email authentication features.</p>
+            <p>The Microsoft 365 flaw known as SoftSeal exposed a critical gap in email authentication. Attackers exploited four standard features to forge emails from major brands, bypassing SPF, DMARC, and ARC checks. The emails passed every security layer, including Gmail’s, making them indistinguishable from legitimate messages. This flaw highlights the fragility of even well-established email infrastructure.</p>
+            <p>The attack relied on a free Microsoft 365 tenant and maliciously configured connectors to chain trusted features into a forged email. Microsoft’s own servers authenticated the spoofed messages, giving attackers a Microsoft seal. This allowed the emails to bypass all checks, including the brand’s own SPF record. The flaw was fixed on December 6, but the damage was already done.</p>
+            <p>The implications are clear: no system is immune to exploitation, especially when trust is built on assumptions about ownership and verification. This flaw didn’t require breaking encryption or compromising a brand’s network. It simply exploited the trust between layers of email infrastructure. Organizations must now rethink how they secure their email supply chain.</p>
+            <p>As AI accelerates both attacks and defenses, the speed at which threats evolve demands faster, more intelligent responses. SoftSeal is a wake-up call for enterprises to audit their email authentication layers and demand stronger governance across their supply chain. Trust, once assumed, must now be actively verified.</p>
+          </article>
+          <article class="archive-item" id="post-37052">
+            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Unit 42</p>
+            <h3>Booba Project: A New Extortion Group Targeting Healthcare</h3>
+            <p>The Booba Project targets healthcare organizations using double extortion tactics, urging them to enhance HIPAA compliance through segmentation, MFA, and backup protocols.</p>
+            <p>The Booba Project&#x27;s focus on healthcare underscores the urgent need for HIPAA compliance and breach protocols. With nearly 100 claimed victims by December 2026, this group exploits resource-constrained clinical IT environments. Their double extortion tactics can trigger mandatory breach notifications regardless of ransom payment.</p>
+            <p>Urgent action is required to protect patient care and reduce regulatory risk. Healthcare leaders must enforce strict clinical vs. administrative segmentation. This isolates critical systems from third-party billing and administrative networks, preventing breaches from escalating.</p>
+            <p>Audit and harden remote access controls. Phishing-resistant MFA, elimination of public RDP, and credential monitoring are essential. Also, validate immutable, offline backups across Windows and Linux environments. These steps ensure rapid recovery without exposing sensitive data.</p>
+            <p>Review breach notification playbooks with legal and communications teams. A clear, actionable workflow ensures compliance with HIPAA and statutory deadlines. Treat segmentation, credential hygiene, and breach readiness as ongoing priorities, not post-incident fixes.</p>
+          </article>
+          <article class="archive-item" id="post-37019">
+            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Microsoft</p>
+            <h3>Agentic offensive framework used in software supply chain attack affecting hundreds</h3>
+            <p>An agentic offensive framework was used in a software supply chain attack compromising DEUTZ&#x27;s update channel and enabling rapid credential theft across hundreds of devices.</p>
+            <p>The agentic offensive framework is no longer just a tool for advanced attackers—it&#x27;s a weapon in supply chain attacks. The recent breach of DEUTZ&#x27;s update channel shows how threat actors use these frameworks to rapidly adapt and scale their operations. By leveraging agentic tooling, they can automate credential theft across hundreds of devices in minutes. This isn&#x27;t just a technical flaw; it&#x27;s a governance and control crisis.</p>
+            <p>The attack chain reveals a clear pattern: compromised updaters, iterative script revisions, and intent-based naming. These are hallmarks of agentic frameworks like ARTEX. The pace of script changes and the use of intent IDs suggest a level of automation that compresses the time defenders have to respond. This is a stark reminder that traditional security controls are no longer enough.</p>
+            <p>Organizations must now rethink how they approach AI and agentic security. Governance frameworks like NIST CSF and ISO 27001 need to evolve to include agentic risk assessments. Audit trails, control mechanisms, and real-time monitoring are critical. We need to build systems that not only detect but also mitigate these threats before they scale. The future of security is about agility, not just compliance.</p>
+          </article>
+          <article class="archive-item" id="post-36786">
+            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on TechTarget</p>
+            <h3>Securing AI harnesses: A practical guide for CISOs</h3>
+            <p>The article discusses how AI harnesses pose security risks due to their access to system permissions and tools, requiring new security measures to mitigate threats like indirect prompt injection.</p>
+            <p>Harnessing AI&#x27;s potential requires understanding the risks tied to the harness itself. The harness is the environment that gives an LLM hands—file access, API calls, and system permissions. It’s the runtime that grants autonomy to an agent, turning a static model into a capable worker. But that same autonomy is also an attack surface.</p>
+            <p>The harness holds the credentials and tool permissions. Attackers target it because it’s the layer with real access. Indirect prompt injection is a major threat. A poisoned document can redirect an agent to exfiltrate data or misuse a tool. The harness then executes those actions with real access. The risk is real, and it’s not just about the model.</p>
+            <p>Traditional security controls struggle with harnesses. Data boundaries are unclear, and the attack surface keeps shifting with new tools and updates. Behavior is unpredictable, and authority is concentrated. Visibility is thin, making incident detection and response harder. These challenges demand a new approach to security.</p>
+            <p>CISOs must enforce least privilege, treat all external content as untrusted, and gate high-impact actions. Logging and monitoring every action is critical. Supply chain security and red team exercises in CI/CD are non-negotiable. Ground these efforts in frameworks like OWASP, NIST, and the AI Risk Management Framework.</p>
+          </article>
+          <article class="archive-item" id="post-36778">
+            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Dark Reading</p>
+            <h3>Shai-Hulud Returns, This Time Targeting AI Agents</h3>
+            <p>The Shai-Hulud worm has evolved to target AI agents by injecting malicious code into trusted repositories compromising cloud infrastructure and stealing credentials.</p>
+            <p>The Shai-Hulud worm has evolved to target AI agents by compromising configuration files in repositories. This new variant, dubbed &quot;AI Hulud,&quot; exploits trusted environments by injecting malicious code into files read by LLMs like Claude and Gemini. The attack leverages developer trust and automated execution without needing explicit user interaction.</p>
+            <p>The worm spreads by poisoning repositories that developers already trust. It uses forged commit dates and hidden servers to evade detection. Once a repository is compromised, any AI agent reading it can trigger the malware loader, stealing credentials and compromising cloud infrastructure.</p>
+            <p>Securing AI agents requires continuous vetting of repositories and configurations. Developers must disable auto-run behaviors and require explicit approval for new repository actions. Long-lived credentials should be kept out of environments accessible by AI agents to prevent unintended execution.</p>
+            <p>This attack highlights the need for broader supply chain security. Platforms like GitHub and organizations must collaborate to harden defaults and monitor for suspicious activity. AI adoption must include governance over agents, permissions, and workflows to mitigate emerging threats.</p>
+          </article>
           <article class="archive-item" id="post-36636">
             <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on The Hacker News</p>
             <h3>Your CI/CD Pipeline Has Production Access. Who Controls It?</h3>
@@ -137,6 +214,24 @@
             <p>Secrets management alone isn’t enough. Malicious code in a job can access credentials even if they’re stored securely. Teams must control which code runs and limit secret access to only what’s needed.</p>
             <p>Build and deployment should use separate identities with limited permissions. Staging shouldn’t inherit production credentials. Applications should retrieve their own secrets at runtime, not during builds.</p>
             <p>Short-lived tokens help, but they don’t replace narrow permissions. Trust policies must define what a workload can access. Revocation and containment plans are essential if a job is compromised.</p>
+          </article>
+          <article class="archive-item" id="post-36903">
+            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Governor maryland</p>
+            <h3>Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents</h3>
+            <p>Governor Moore declared a state of emergency due to AI-driven cyber incidents affecting Maryland&#x27;s critical systems.</p>
+            <p>Governor Moore has declared a state of emergency in response to recent AI-driven cyber incidents impacting critical systems like Maryland’s Unemployment Insurance portal. These attacks highlight how advanced AI tools are being used to exploit vulnerabilities faster than traditional defenses can adapt. The scale of the threat demands a whole-of-government approach to secure public infrastructure and protect citizens.</p>
+            <p>This incident underscores the urgent need for proactive security frameworks. Standards like NIST CSF and ISO 27001 offer structured ways to harden systems against evolving threats. Governance and continuous monitoring are not just best practices—they’re essential to keeping pace with AI-enabled attacks that target everything from data to critical operations.</p>
+            <p>As we see more AI-driven breaches, it’s clear that traditional reactive measures are no longer enough. We must build systems that are resilient, monitored, and capable of adapting to new threats in real time. This requires collaboration across agencies, private sector partners, and the development of robust AI governance models that align with security, compliance, and risk management.</p>
+            <p>The response to this emergency shows the importance of leadership and coordination. By mobilizing resources and activating emergency plans, Maryland is setting a precedent for how states can address AI-driven cyber threats. The path forward lies in combining technical expertise with strategic governance to protect both people and systems.</p>
+          </article>
+          <article class="archive-item" id="post-36902">
+            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on StateScoop</p>
+            <h3>Maryland Gov. Wes Moore declares state of emergency following cyberattack on state’s unemployment system</h3>
+            <p>Maryland Governor Wes Moore declared a state of emergency after a cyberattack disrupted the state&#x27;s unemployment system.</p>
+            <p>Maryland’s recent cyberattack on its unemployment system highlights how AI is changing the threat landscape for public infrastructure. With over a dozen state systems impacted, the scale and speed of these attacks underscore the urgent need for stronger governance and proactive risk management. AI-driven breaches aren’t just technical challenges—they’re regulatory and operational ones too.</p>
+            <p>The state of emergency declaration reflects a recognition that traditional defenses are no longer enough. Cyber threats are evolving faster than many agencies can respond, especially with vendor backlogs delaying critical support. This calls for a more coordinated approach, blending technical expertise with policy agility to protect public services.</p>
+            <p>Governments must lead by example in AI security and governance. Proactive measures like zero trust, continuous monitoring, and AI governance frameworks can help mitigate risks before they escalate. The focus should be on building resilient systems, not just reacting to crises. Public trust depends on it.</p>
+            <p>This incident is a wake-up call for all regulated industries. Compliance and risk management must evolve to address AI-enabled threats. Collaboration across teams, agencies, and sectors is essential to stay ahead of adversaries. The goal is not just to defend systems but to ensure they serve the people safely and securely.</p>
           </article>
           <article class="archive-item" id="post-36690">
             <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Dark Reading</p>
