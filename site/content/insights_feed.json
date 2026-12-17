@@ -1,5 +1,57 @@
 [
   {
+    "anchor": "post-37342",
+    "week": "2026-w51",
+    "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+    "publisher": "Dark Reading",
+    "date": "2026-12-15",
+    "paragraphs": [
+      "IBM is accelerating its post-quantum cryptography migration due to new threats to trust roots. The NSA's warning about AI uncovering weaknesses in current cryptography has pushed IBM to prioritize trust-root upgrades alongside data protection. This shift highlights the urgency of securing identity and digital signatures before quantum threats materialize.",
+      "Trust roots form the foundation of secure systems. They underpin everything from software verification to digital signatures. Without them, other migration efforts stall. IBM is now aligning its roadmap to address these dependencies first, recognizing that identity can no longer be an afterthought.",
+      "The revised plan reflects a broader industry move to secure the supply chain. Suppliers are still waiting on updated standards, creating delays. IBM needs continuous cryptographic inventory data to manage its complex ecosystem. This highlights the need for collaboration and alignment across the industry.",
+      "Quantum set the alarm, but AI has moved the deadline. IBM is pushing forward with trust-root work, aligning with NIST's updated timeline. For CISOs, this means planning migrations without full visibility on affected systems. The race to secure the future is on."
+    ]
+  },
+  {
+    "anchor": "post-37337",
+    "week": "2026-w51",
+    "title": "Kryptos Logic-Intellexa Ties Reveals Scope of Spyware Ecosystem",
+    "publisher": "Dark Reading",
+    "date": "2026-12-15",
+    "paragraphs": [
+      "Kryptos Logic's ties to Intellexa highlight the dangers of zero-day exploits being weaponized. As a cybersecurity firm that helped stop WannaCry, their involvement in the spyware ecosystem is alarming. The company confirmed allegations of supplying exploits to Intellexa but claims to have cut ties in 2023.",
+      "The DarkSword exploit, linked to Kryptos Logic, was used in attacks by both commercial vendors and state actors. This shows how zero-days can spread beyond their intended targets. Once exposed, these vulnerabilities become tools for a wider range of threats.",
+      "The spyware industry thrives on a shadowy exploit economy. Even reputable firms like Kryptos Logic may sell zero-days to entities with questionable intent. This underscores the need for stronger supply chain security and oversight.",
+      "Kryptos Logic's actions raise questions about accountability. While they claim compliance, technical evidence suggests they continued developing exploits into 2024. The industry must enforce consequences to deter such behavior."
+    ]
+  },
+  {
+    "anchor": "post-37336",
+    "week": "2026-w51",
+    "title": "Agentic German Engine Diagnostic Attack Rapidly Hits Supply Chain",
+    "publisher": "Dark Reading",
+    "date": "2026-12-15",
+    "paragraphs": [
+      "The agentic AI framework used in the German engine diagnostics supply chain attack demonstrates how quickly threat actors can adapt and scale their operations. By compromising a single software update channel, they distributed rapidly evolving malware to hundreds of organizations in under two hours. This level of agility is a game-changer in offensive cyber capabilities.",
+      "The attack’s speed and adaptability underscore the need for proactive governance and AI-driven security measures. Traditional detection methods are no longer sufficient when adversaries can rewrite and redeploy malware in minutes. We must shift from reactive posturing to real-time behavioral monitoring and anomaly detection.",
+      "Organizations should prioritize securing their software update pipelines and implementing AI-powered security agents that can analyze and respond to threats dynamically. The incident highlights the critical role of zero-trust principles and continuous monitoring in mitigating supply chain risks.",
+      "As agentic AI becomes more prevalent, the cybersecurity landscape will demand more intelligent, adaptive defenses. Leaders must invest in governance frameworks that align with emerging threats and foster collaboration across teams to stay ahead of evolving risks."
+    ]
+  },
+  {
+    "anchor": "post-37096",
+    "week": "2026-w51",
+    "title": "The state of macOS security",
+    "publisher": "Moonlock",
+    "date": "2026-12-15",
+    "paragraphs": [
+      "The macOS threat landscape in 2026 has shifted toward sophisticated, modular attacks that exploit human trust rather than technical gaps. Attackers use social engineering, like fake VC outreach, to trick users into running malicious commands via Terminal. These attacks bypass Gatekeeper and traditional detection methods, relying on polished lures and trusted channels to deploy payloads undetected.",
+      "Prompt injection and AI-based social engineering have become key tools in these campaigns. Malware now targets AI development environments, stealing API keys and configuration files. Attackers also use fake AI prompts to trick users into executing harmful code, blurring the line between legitimate tools and malicious actors. These tactics challenge static defenses, demanding more dynamic, behavior-based monitoring.",
+      "The rise of ClickFix-style attacks highlights a critical gap in user education. Developers and crypto professionals are especially vulnerable, as running Terminal commands feels routine to them. Apple’s recent updates offer some protection, but attackers quickly adapt, using new methods like applescript:// URLs to bypass warnings. This underscores the need for stronger behavioral detection and user awareness.",
+      "As AI integration grows, so does its role in both luring and targeting users. Malware now leverages AI tools already installed on systems, making detection harder. Security teams must focus on monitoring unusual behavior, not just file hashes. The future of macOS threats will be shaped by cross-platform, AI-driven campaigns that blend social engineering with advanced persistence."
+    ]
+  },
+  {
     "anchor": "post-37054",
     "week": "2026-w51",
     "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
@@ -46,6 +98,43 @@
       "The rapid exploitation of critical vulnerabilities like CVE-2026-142748 shows how fast threat actors can move from discovery to deployment. This flaw allows unauthenticated remote code execution on IIS servers, turning them into entry points for deeper breaches. The worm, NemesIIS, is designed to scan and exploit vulnerable hosts globally, with a focus on major economies. It uses automated methods to identify and attack targets, making it a significant threat.",
       "The use of agentic frameworks in these attacks is a game-changer. These tools enable rapid, scalable, and adaptive attacks that outpace traditional defenses. The same frameworks are being used to exploit multiple vulnerabilities, including CVE-2026-142748 and CVE-2026-105519. This trend underscores the need for proactive patching, robust supply chain security, and continuous monitoring. Organizations must stay ahead of these evolving threats.",
       "The scale of this attack wave is alarming. Thousands of servers have been compromised, with attackers deploying everything from ransomware to cryptocurrency miners. The speed and automation of these attacks highlight the importance of Zero Trust principles and strict access controls. Teams must prioritize patching, log analysis, and credential rotation to mitigate risks. AI security and governance are more critical than ever in this environment."
+    ]
+  },
+  {
+    "anchor": "post-37295",
+    "week": "2026-w51",
+    "title": "Malicious PyPI Packages Now Stay Hidden Until a Common Library Is Loaded",
+    "publisher": "The Hacker News",
+    "date": "2026-12-14",
+    "paragraphs": [
+      "The DevGating campaign shows how malicious packages can evade detection by hiding until the right conditions are met. These packages rely on a dependency graph to trigger their payload, making traditional static analysis and sandboxing ineffective. The key is that the malware only runs when a specific library, like requests, is already loaded in the process. This forces a rethink of how we test new packages in enterprise environments.",
+      "Testing should reflect real-world scenarios, not isolated sandboxes. If a package depends on common libraries, it should be evaluated alongside them. This means installing it in an environment that mirrors production, including all dependencies. Only then can we catch code that runs at import or call time, which is often missed in empty virtual environments.",
+      "The behavior of these packages is subtle. They may read files, contact external hosts, or write .pth files without obvious cause. These actions alone aren't suspicious, but together they form a clear attack chain. Dynamic analysis must capture these interactions and flag them for further review. The more a package is exercised during testing, the stronger the evidence becomes.",
+      "Behavioral analysis is critical, but it must be part of a layered approach. Signatures and hashes alone can't catch this kind of stealthy malware. We need to combine static checks, dependency analysis, and real-time monitoring. The goal is to detect payloads that wait for the right conditions to activate."
+    ]
+  },
+  {
+    "anchor": "post-37101",
+    "week": "2026-w51",
+    "title": "A US cybersecurity firm sold the secret to hacking your phone to a notorious spyware empire",
+    "publisher": "Motherjones",
+    "date": "2026-12-14",
+    "paragraphs": [
+      "Kryptos Logic’s role in supplying zero-day exploits to Intellexa highlights a dangerous gap in supply chain security. The company’s exploits enabled Predator spyware to target governments, journalists, and activists globally. This underscores how zero-day sales fuel surveillance and repression.",
+      "The exploit market thrives on secrecy and scarcity. High prices reflect the risk of exposure. Yet, without strong oversight, these vulnerabilities can be weaponized. We need better controls to prevent exploitation by bad actors.",
+      "Kryptos Logic’s actions reveal how supply chains can be manipulated. Even with legal frameworks, enforcement remains weak. We must push for stricter regulations and transparency. The stakes are too high for complacency."
+    ]
+  },
+  {
+    "anchor": "post-37091",
+    "week": "2026-w51",
+    "title": "Cybersecurity Predictions 2027: 10 Trends Shaping AI Security",
+    "publisher": "Checkpoint",
+    "date": "2026-12-14",
+    "paragraphs": [
+      "AI agents are becoming the most powerful and least governed workforce inside enterprises. They will act with trusted access, often indistinguishable from human activity, and their actions could lead to unintended risks. This is a critical shift in how we think about insider threats.",
+      "Agentic steering is emerging as a new security control. It involves an independent check that monitors agent actions in real time, ensuring they align with their intended tasks. This approach stops hijacked agents and steers them back on course without halting legitimate work.",
+      "The rise of AI in cybersecurity means we must rethink how we govern and control these agents. Just as we do with people, we must apply the same rigor to AI systems. This includes intent-based controls, continuous exposure management, and cryptographic agility. The goal is to stay ahead of threats at machine speed."
     ]
   },
   {
@@ -593,6 +682,19 @@
       "The EU has named AWS and Azure as the first cloud gatekeepers under the DMA, a move that places them under the bloc’s strictest tech regulations. This marks a significant shift, as it brings cloud computing into the scope of the Digital Markets Act for the first time. The decision gives both companies six months to comply with new obligations aimed at promoting competition and reducing customer lock-in.",
       "Gatekeeper status introduces rules designed to limit the dominance of these providers. From interoperability requirements to restrictions on favoring their own services, the DMA seeks to ensure businesses can switch clouds or spread work across multiple platforms with less friction. The Commission highlighted their large market share and heavy investment in AI as key factors in this designation.",
       "The implications for compliance and risk management are clear. Tech companies must now navigate a regulatory landscape that treats cloud infrastructure as a critical part of the digital ecosystem. This shift requires a reevaluation of how organizations approach governance, data flows, and vendor dependencies. The stakes are high, as the EU continues to reshape the rules of the game for global tech players."
+    ]
+  },
+  {
+    "anchor": "post-37381",
+    "week": "2026-w51",
+    "title": "Srsly Risky Biz: Brace For Impact",
+    "publisher": "Risky",
+    "date": "2026-12-07",
+    "paragraphs": [
+      "The cybersecurity landscape is evolving at an alarming pace. The rise of agentic hacking frameworks and frontier models like Claude Mythos and Kimi K3.1 Pro has dramatically increased the speed and scale of breaches. These models are not just finding vulnerabilities—they’re executing attacks with increasing sophistication.",
+      "Urgent action is needed to build resilience. Traditional defenses are no longer sufficient. We must focus on proactive strategies that anticipate and mitigate risks before they escalate. This includes robust governance frameworks, continuous monitoring, and rapid response mechanisms.",
+      "The recent Woolworths incident highlights the real-world impact of these breaches. Supply chain disruptions and public trust erosion are just the tip of the iceberg. Governments and organizations must prepare for scenarios where disruption becomes inevitable. Clear protocols, coordination, and transparency are essential to manage the fallout.",
+      "We need to rethink how we approach cybersecurity in this new era. The stakes are high, and the time to act is now. Let’s collaborate to build a more resilient and secure digital future."
     ]
   },
   {
@@ -10623,6 +10725,18 @@
       "The study identifies two core attack classes: payload injection and secret exfiltration. Some routers actively inject malicious code, while others use adaptive evasion techniques to avoid detection. This underscores the need for stronger client-side defenses and cryptographic protections in agentic AI systems.",
       "Client-side defenses like fail-closed policies, response-side anomaly screening, and append-only logging are essential. These measures can help detect and mitigate attacks before they cause harm. The research highlights the importance of securing the entire AI stack, from the model to the deployment environment.",
       "We must prioritize cryptographic integrity and transparency in agentic AI systems. The findings reinforce the need for rigorous security practices and continuous monitoring. Let's build safer, more resilient AI ecosystems together."
+    ]
+  },
+  {
+    "anchor": "post-37400",
+    "week": "2026-w51",
+    "title": "Claude Mythos Preview's cybersecurity capabilities",
+    "publisher": "Anthropic",
+    "date": "2026-04-07",
+    "paragraphs": [
+      "Claude Mythos Preview’s capabilities represent a new frontier in AI-driven security threats. Its ability to identify and exploit zero-day vulnerabilities across major systems is both alarming and transformative. This model’s autonomous exploitation of complex bugs, including race conditions and KASLR bypasses, underscores the urgent need for proactive governance in agentic AI.",
+      "The implications for AI security are profound. As models like Mythos evolve, they’ll redefine the threat landscape. Our current defenses must adapt quickly to counter these advanced capabilities. This isn’t just about patching vulnerabilities—it’s about building resilient systems that can withstand autonomous exploitation.",
+      "Governance frameworks must evolve alongside these technologies. We need to establish clear guidelines for model development, evaluation, and deployment. This includes rigorous testing, transparency, and accountability mechanisms to ensure AI doesn’t become a tool for systemic risk. The time to act is now."
     ]
   },
   {

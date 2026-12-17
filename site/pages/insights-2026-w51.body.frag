@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">14 to 20 December 2026.</h1>
           <p class="page-lead">
-            25 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            34 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,6 +14,42 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-37342">
+            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Dark Reading</p>
+            <h3>IBM Resets PQC Timeline, Moves Trust Roots Up</h3>
+            <p>IBM is accelerating its post-quantum cryptography migration due to new threats to trust roots and AI uncovering weaknesses in current cryptography.</p>
+            <p>IBM is accelerating its post-quantum cryptography migration due to new threats to trust roots. The NSA&#x27;s warning about AI uncovering weaknesses in current cryptography has pushed IBM to prioritize trust-root upgrades alongside data protection. This shift highlights the urgency of securing identity and digital signatures before quantum threats materialize.</p>
+            <p>Trust roots form the foundation of secure systems. They underpin everything from software verification to digital signatures. Without them, other migration efforts stall. IBM is now aligning its roadmap to address these dependencies first, recognizing that identity can no longer be an afterthought.</p>
+            <p>The revised plan reflects a broader industry move to secure the supply chain. Suppliers are still waiting on updated standards, creating delays. IBM needs continuous cryptographic inventory data to manage its complex ecosystem. This highlights the need for collaboration and alignment across the industry.</p>
+            <p>Quantum set the alarm, but AI has moved the deadline. IBM is pushing forward with trust-root work, aligning with NIST&#x27;s updated timeline. For CISOs, this means planning migrations without full visibility on affected systems. The race to secure the future is on.</p>
+          </article>
+          <article class="archive-item" id="post-37337">
+            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Dark Reading</p>
+            <h3>Kryptos Logic-Intellexa Ties Reveals Scope of Spyware Ecosystem</h3>
+            <p>Kryptos Logic&#x27;s ties to Intellexa reveal how zero-day exploits are weaponized by cybersecurity firms and state actors.</p>
+            <p>Kryptos Logic&#x27;s ties to Intellexa highlight the dangers of zero-day exploits being weaponized. As a cybersecurity firm that helped stop WannaCry, their involvement in the spyware ecosystem is alarming. The company confirmed allegations of supplying exploits to Intellexa but claims to have cut ties in 2023.</p>
+            <p>The DarkSword exploit, linked to Kryptos Logic, was used in attacks by both commercial vendors and state actors. This shows how zero-days can spread beyond their intended targets. Once exposed, these vulnerabilities become tools for a wider range of threats.</p>
+            <p>The spyware industry thrives on a shadowy exploit economy. Even reputable firms like Kryptos Logic may sell zero-days to entities with questionable intent. This underscores the need for stronger supply chain security and oversight.</p>
+            <p>Kryptos Logic&#x27;s actions raise questions about accountability. While they claim compliance, technical evidence suggests they continued developing exploits into 2024. The industry must enforce consequences to deter such behavior.</p>
+          </article>
+          <article class="archive-item" id="post-37336">
+            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Dark Reading</p>
+            <h3>Agentic German Engine Diagnostic Attack Rapidly Hits Supply Chain</h3>
+            <p>A supply chain attack used an agentic AI framework to rapidly distribute malware through a software update channel affecting hundreds of organizations.</p>
+            <p>The agentic AI framework used in the German engine diagnostics supply chain attack demonstrates how quickly threat actors can adapt and scale their operations. By compromising a single software update channel, they distributed rapidly evolving malware to hundreds of organizations in under two hours. This level of agility is a game-changer in offensive cyber capabilities.</p>
+            <p>The attack’s speed and adaptability underscore the need for proactive governance and AI-driven security measures. Traditional detection methods are no longer sufficient when adversaries can rewrite and redeploy malware in minutes. We must shift from reactive posturing to real-time behavioral monitoring and anomaly detection.</p>
+            <p>Organizations should prioritize securing their software update pipelines and implementing AI-powered security agents that can analyze and respond to threats dynamically. The incident highlights the critical role of zero-trust principles and continuous monitoring in mitigating supply chain risks.</p>
+            <p>As agentic AI becomes more prevalent, the cybersecurity landscape will demand more intelligent, adaptive defenses. Leaders must invest in governance frameworks that align with emerging threats and foster collaboration across teams to stay ahead of evolving risks.</p>
+          </article>
+          <article class="archive-item" id="post-37096">
+            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Moonlock</p>
+            <h3>The state of macOS security</h3>
+            <p>macOS users face increased risks from sophisticated attacks using social engineering and AI tools to bypass defenses and steal sensitive data.</p>
+            <p>The macOS threat landscape in 2026 has shifted toward sophisticated, modular attacks that exploit human trust rather than technical gaps. Attackers use social engineering, like fake VC outreach, to trick users into running malicious commands via Terminal. These attacks bypass Gatekeeper and traditional detection methods, relying on polished lures and trusted channels to deploy payloads undetected.</p>
+            <p>Prompt injection and AI-based social engineering have become key tools in these campaigns. Malware now targets AI development environments, stealing API keys and configuration files. Attackers also use fake AI prompts to trick users into executing harmful code, blurring the line between legitimate tools and malicious actors. These tactics challenge static defenses, demanding more dynamic, behavior-based monitoring.</p>
+            <p>The rise of ClickFix-style attacks highlights a critical gap in user education. Developers and crypto professionals are especially vulnerable, as running Terminal commands feels routine to them. Apple’s recent updates offer some protection, but attackers quickly adapt, using new methods like applescript:// URLs to bypass warnings. This underscores the need for stronger behavioral detection and user awareness.</p>
+            <p>As AI integration grows, so does its role in both luring and targeting users. Malware now leverages AI tools already installed on systems, making detection harder. Security teams must focus on monitoring unusual behavior, not just file hashes. The future of macOS threats will be shaped by cross-platform, AI-driven campaigns that blend social engineering with advanced persistence.</p>
+          </article>
           <article class="archive-item" id="post-37054">
             <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Unit 42</p>
             <h3>Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2</h3>
@@ -46,6 +82,31 @@
             <p>The rapid exploitation of critical vulnerabilities like CVE-2026-142748 shows how fast threat actors can move from discovery to deployment. This flaw allows unauthenticated remote code execution on IIS servers, turning them into entry points for deeper breaches. The worm, NemesIIS, is designed to scan and exploit vulnerable hosts globally, with a focus on major economies. It uses automated methods to identify and attack targets, making it a significant threat.</p>
             <p>The use of agentic frameworks in these attacks is a game-changer. These tools enable rapid, scalable, and adaptive attacks that outpace traditional defenses. The same frameworks are being used to exploit multiple vulnerabilities, including CVE-2026-142748 and CVE-2026-105519. This trend underscores the need for proactive patching, robust supply chain security, and continuous monitoring. Organizations must stay ahead of these evolving threats.</p>
             <p>The scale of this attack wave is alarming. Thousands of servers have been compromised, with attackers deploying everything from ransomware to cryptocurrency miners. The speed and automation of these attacks highlight the importance of Zero Trust principles and strict access controls. Teams must prioritize patching, log analysis, and credential rotation to mitigate risks. AI security and governance are more critical than ever in this environment.</p>
+          </article>
+          <article class="archive-item" id="post-37295">
+            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Malicious PyPI Packages Now Stay Hidden Until a Common Library Is Loaded</h3>
+            <p>Malicious PyPI packages evade detection by hiding until a common library is loaded triggering their payload.</p>
+            <p>The DevGating campaign shows how malicious packages can evade detection by hiding until the right conditions are met. These packages rely on a dependency graph to trigger their payload, making traditional static analysis and sandboxing ineffective. The key is that the malware only runs when a specific library, like requests, is already loaded in the process. This forces a rethink of how we test new packages in enterprise environments.</p>
+            <p>Testing should reflect real-world scenarios, not isolated sandboxes. If a package depends on common libraries, it should be evaluated alongside them. This means installing it in an environment that mirrors production, including all dependencies. Only then can we catch code that runs at import or call time, which is often missed in empty virtual environments.</p>
+            <p>The behavior of these packages is subtle. They may read files, contact external hosts, or write .pth files without obvious cause. These actions alone aren&#x27;t suspicious, but together they form a clear attack chain. Dynamic analysis must capture these interactions and flag them for further review. The more a package is exercised during testing, the stronger the evidence becomes.</p>
+            <p>Behavioral analysis is critical, but it must be part of a layered approach. Signatures and hashes alone can&#x27;t catch this kind of stealthy malware. We need to combine static checks, dependency analysis, and real-time monitoring. The goal is to detect payloads that wait for the right conditions to activate.</p>
+          </article>
+          <article class="archive-item" id="post-37101">
+            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Motherjones</p>
+            <h3>A US cybersecurity firm sold the secret to hacking your phone to a notorious spyware empire</h3>
+            <p>A US cybersecurity firm sold zero-day exploits to a spyware group enabling global surveillance of governments journalists and activists.</p>
+            <p>Kryptos Logic’s role in supplying zero-day exploits to Intellexa highlights a dangerous gap in supply chain security. The company’s exploits enabled Predator spyware to target governments, journalists, and activists globally. This underscores how zero-day sales fuel surveillance and repression.</p>
+            <p>The exploit market thrives on secrecy and scarcity. High prices reflect the risk of exposure. Yet, without strong oversight, these vulnerabilities can be weaponized. We need better controls to prevent exploitation by bad actors.</p>
+            <p>Kryptos Logic’s actions reveal how supply chains can be manipulated. Even with legal frameworks, enforcement remains weak. We must push for stricter regulations and transparency. The stakes are too high for complacency.</p>
+          </article>
+          <article class="archive-item" id="post-37091">
+            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Checkpoint</p>
+            <h3>Cybersecurity Predictions 2027: 10 Trends Shaping AI Security</h3>
+            <p>AI agents are becoming a significant insider threat due to their trusted access and potential for unintended risks.</p>
+            <p>AI agents are becoming the most powerful and least governed workforce inside enterprises. They will act with trusted access, often indistinguishable from human activity, and their actions could lead to unintended risks. This is a critical shift in how we think about insider threats.</p>
+            <p>Agentic steering is emerging as a new security control. It involves an independent check that monitors agent actions in real time, ensuring they align with their intended tasks. This approach stops hijacked agents and steers them back on course without halting legitimate work.</p>
+            <p>The rise of AI in cybersecurity means we must rethink how we govern and control these agents. Just as we do with people, we must apply the same rigor to AI systems. This includes intent-based controls, continuous exposure management, and cryptographic agility. The goal is to stay ahead of threats at machine speed.</p>
           </article>
           <article class="archive-item" id="post-37056">
             <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Guard</p>
@@ -223,6 +284,15 @@
             <p>Balancing safety and usability remains a challenge. The interventions are designed to address specific risks, not general discussions about violence. This nuance is essential in ensuring that AI systems support users while minimizing potential harm. It&#x27;s a clear step toward more responsible model governance.</p>
             <p>As AI continues to evolve, so must our strategies for managing its impact. OpenAI&#x27;s approach underscores the need for continuous evaluation and refinement. It&#x27;s a reminder that technology should serve as a tool for protection, not control.</p>
           </article>
+          <article class="archive-item" id="post-37381">
+            <p class="archive-meta"><time datetime="2026-12-07">7 December 2026</time> &middot; on Risky</p>
+            <h3>Srsly Risky Biz: Brace For Impact</h3>
+            <p>The article discusses the increasing sophistication of cyberattacks using advanced models and emphasizes the need for proactive cybersecurity measures to mitigate risks and ensure resilience.</p>
+            <p>The cybersecurity landscape is evolving at an alarming pace. The rise of agentic hacking frameworks and frontier models like Claude Mythos and Kimi K3.1 Pro has dramatically increased the speed and scale of breaches. These models are not just finding vulnerabilities—they’re executing attacks with increasing sophistication.</p>
+            <p>Urgent action is needed to build resilience. Traditional defenses are no longer sufficient. We must focus on proactive strategies that anticipate and mitigate risks before they escalate. This includes robust governance frameworks, continuous monitoring, and rapid response mechanisms.</p>
+            <p>The recent Woolworths incident highlights the real-world impact of these breaches. Supply chain disruptions and public trust erosion are just the tip of the iceberg. Governments and organizations must prepare for scenarios where disruption becomes inevitable. Clear protocols, coordination, and transparency are essential to manage the fallout.</p>
+            <p>We need to rethink how we approach cybersecurity in this new era. The stakes are high, and the time to act is now. Let’s collaborate to build a more resilient and secure digital future.</p>
+          </article>
           <article class="archive-item" id="post-36421">
             <p class="archive-meta"><time datetime="2026-11-27">27 November 2026</time> &middot; on Americanintelligence</p>
             <h3>Air Force’s Platform One Uses Code from Chinese Military Companies</h3>
@@ -230,6 +300,14 @@
             <p>The supply chain is the new attack surface. Platform One’s Iron Bank, a cornerstone of the Department of War’s cloud infrastructure, embeds code from Chinese military companies into hardened containers. These dependencies, often hidden in open-source projects, pose a silent risk. Iron Bank pulls images from public repositories, and those images include modules from Alibaba, Tencent, Huawei, and Baidu—companies on the Section 1260H list. The code is baked into the final image, and even if the manifest doesn’t name the source, it’s there.</p>
             <p>The problem isn’t just about who is involved—it’s about how easily these dependencies can be exploited. Sixteen images use versions with actively exploited flaws, and forty rely on software past its end-of-life. A malicious update from any of these vendors could slip through a routine dependency upgrade. Vulnerability scans won’t catch it, because the code has no CVE. The risk isn’t in use—it’s in execution. Every package compiled into a binary runs on startup, whether or not it’s called.</p>
             <p>This isn’t a theoretical threat. The code is already in the infrastructure. Platforms like Big Bang ship binaries with these modules, and the next release could introduce new risks. The supply chain is a complex web of dependencies, and we need rigorous auditing at every layer. We must ask: who is building what, and how do those components interact? The answer isn’t in a single tool—it’s in a culture of continuous scrutiny and transparency.</p>
+          </article>
+          <article class="archive-item" id="post-37400">
+            <p class="archive-meta"><time datetime="2026-04-07">7 April 2026</time> &middot; on Anthropic</p>
+            <h3>Claude Mythos Preview&#x27;s cybersecurity capabilities</h3>
+            <p>Claude Mythos Preview&#x27;s advanced capabilities in identifying and exploiting zero-day vulnerabilities highlight the urgent need for proactive governance in AI-driven security threats.</p>
+            <p>Claude Mythos Preview’s capabilities represent a new frontier in AI-driven security threats. Its ability to identify and exploit zero-day vulnerabilities across major systems is both alarming and transformative. This model’s autonomous exploitation of complex bugs, including race conditions and KASLR bypasses, underscores the urgent need for proactive governance in agentic AI.</p>
+            <p>The implications for AI security are profound. As models like Mythos evolve, they’ll redefine the threat landscape. Our current defenses must adapt quickly to counter these advanced capabilities. This isn’t just about patching vulnerabilities—it’s about building resilient systems that can withstand autonomous exploitation.</p>
+            <p>Governance frameworks must evolve alongside these technologies. We need to establish clear guidelines for model development, evaluation, and deployment. This includes rigorous testing, transparency, and accountability mechanisms to ensure AI doesn’t become a tool for systemic risk. The time to act is now.</p>
           </article>
         </div>
       </section>
