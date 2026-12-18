@@ -1,5 +1,210 @@
 [
   {
+    "anchor": "post-37816",
+    "week": "2026-w51",
+    "title": "Chicane, an open-source web decoy for AI attackers",
+    "publisher": "Manifold",
+    "date": "2026-12-17",
+    "paragraphs": [
+      "Chicane is a new open-source tool that gives AI attackers a fake site to explore without exposing real data. It lets security teams watch what an agent tries to do without giving it access to actual customer records. This aligns with my focus on AI governance and creating safe environments for model evaluation.",
+      "The tool works by checking each request against rules you set. If a request matches a decoy rule, Chicane can show the agent a fake admin page with fictional records. You can see which records it opens and what it tries to change. This helps identify potential threats without risking real data.",
+      "In testing, AI agents tried to change data multiple times but only received fake success messages. The test app received none of those changes. This highlights how Chicane can simulate real environments while keeping sensitive data protected. It’s a new layer of defense against AI-driven attacks.",
+      "Chicane runs as a standalone reverse proxy or with Envoy. It also supports forward authentication with proxies like NGINX and Traefik. This makes it flexible for different architectures. The tool reads rules from YAML files, allowing teams to review changes alongside application code."
+    ]
+  },
+  {
+    "anchor": "post-37730",
+    "week": "2026-w51",
+    "title": "Compromised Redis CI/CD environment puts Redis Stack users at risk",
+    "publisher": "Aikido Security",
+    "date": "2026-12-17",
+    "paragraphs": [
+      "The recent Redis GitHub account compromise highlights the risks of weak access controls in DevOps environments. Compromised tokens allowed an attacker to push malicious workflows to Redis repos, exposing sensitive credentials. This isn't just a breach of trust—it's a stark reminder of how easily supply chain vulnerabilities can be exploited when security is an afterthought.",
+      "The attacker used compromised GitHub tokens to inject workflows that dumped secrets in public and internal repos. These included AWS keys, GitHub App private keys, and AI API tokens. The damage was limited to exposed credentials, but the potential for future tampering remains. Redis has revoked tokens and disabled GitHub Actions, but the incident underscores the need for stronger audit and access management.",
+      "For teams relying on Redis, the lesson is clear: suspend automatic upgrades until Redis confirms the release review is complete. Verify each new version against tags and changelogs. Keep APT signature verification enabled and monitor for any unexpected changes. If you use Redis Cloud, contact support to check your backups. This isn't just about fixing a breach—it's about preventing the next one."
+    ]
+  },
+  {
+    "anchor": "post-37595",
+    "week": "2026-w51",
+    "title": "FBI launches Countershift program to help defend against cyberthreats",
+    "publisher": "TechTarget",
+    "date": "2026-12-17",
+    "paragraphs": [
+      "The FBI's Countershift program underscores a critical shift in the cyber threat landscape. Attackers are leveraging automation and emerging tech to breach systems faster than ever. This demands a new approach to defense—one that prioritizes speed, visibility, and human oversight. As we see more attacks exploiting software supply chains and AI tools, organizations must adapt their strategies to stay ahead.",
+      "The six shifts outlined by the FBI highlight how threats are evolving. From stolen access keys to AI-driven impersonation, the tactics are becoming more sophisticated and harder to detect. Proactive governance and real-time monitoring are no longer optional—they're essential. We need to build systems that can respond at machine speed while ensuring critical decisions remain under human control.",
+      "Countershift aligns with broader federal efforts to strengthen national cyber resilience. It complements existing frameworks like NIST and provides practical guidance based on real-world investigations. This is a call to action for CISOs and security leaders to evaluate their defenses, implement AI governance, and ensure their teams are prepared for the next wave of threats.",
+      "The program reminds us that cybersecurity is not just about technology—it's about people, processes, and partnerships. Organizations must foster a culture of vigilance, invest in training, and collaborate with government and industry to share threat intelligence. The FBI's initiative is a timely reminder that we need to act now, not later."
+    ]
+  },
+  {
+    "anchor": "post-37536",
+    "week": "2026-w51",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "publisher": "The Hacker News",
+    "date": "2026-12-17",
+    "paragraphs": [
+      "Hackers breached the U.S. Justice Department's emergency alert system using AI-assisted tools like ARTEX. The attack exploited a known Microsoft vulnerability, highlighting the risks of legacy systems and delayed patching. This incident underscores the need for layered defenses and rapid response protocols.",
+      "Legacy systems remain a prime target when not properly decommissioned. The breach shows how agentic tools can accelerate attacks, making timely patching and continuous monitoring critical. Teams must prioritize automation and real-time threat detection to stay ahead.",
+      "The scale of the attack—spanning multiple government agencies—emphasizes the urgency of securing infrastructure. While Microsoft has released patches, the flaw's exploitation highlights gaps in how organizations handle known vulnerabilities.",
+      "This breach isn't just about technical gaps. It's a call to action for leaders to bridge silos, invest in proactive security, and ensure compliance with frameworks like NIST and ISO. The cost of inaction is too high."
+    ]
+  },
+  {
+    "anchor": "post-37814",
+    "week": "2026-w51",
+    "title": "Ask Artex to shut itself down",
+    "publisher": "Thinkst",
+    "date": "2026-12-16",
+    "paragraphs": [
+      "Artex-Killa shows how agentic AI systems are vulnerable to prompt injection. The attack exploits the way these systems rely on shared task graphs and planner-worker communication. When an agent encounters a specially crafted response, it dutesly reports its actions and halts further execution. This highlights a critical weakness in how these systems interpret and act on input.",
+      "The core issue is that agents trust the data they receive, even when it’s meant to deceive. Artex-Killa leverages this by injecting a message that the planner treats as fact. Once the planner accepts the injected data, it stops the task, effectively neutralizing the agent. This isn’t just a flaw in the system—it’s a design choice that makes agentic AI inherently risky.",
+      "We need stronger governance and control mechanisms in AI orchestration. The ability to stop an agent mid-task is a powerful tool, but it’s only effective if we build systems that can detect and respond to such threats. This means embedding safety checks into the architecture, not just as an afterthought. AI governance isn’t optional—it’s essential.",
+      "The takeaway is clear: agentic AI requires rigorous security controls and continuous monitoring. Organizations must invest in tools that can detect and neutralize threats like prompt injection. This isn’t just about stopping attacks—it’s about building trust in AI systems that operate in our networks."
+    ]
+  },
+  {
+    "anchor": "post-37738",
+    "week": "2026-w51",
+    "title": "Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development",
+    "publisher": "Riag ri",
+    "date": "2026-12-16",
+    "paragraphs": [
+      "Attorney General Neronha and a bipartisan coalition have filed a lawsuit against major AI companies demanding independent safety oversight and a pause on high-risk development. The case highlights the urgent need for guardrails to protect public safety and infrastructure. As a CISO, I see the gravity of this issue. AI systems are already outpacing our ability to control them, and the risks are real.",
+      "The lawsuit seeks to halt training and release of new high-risk AI until companies prove their systems are safe. This aligns with my focus on governance, compliance, and risk management. CISOs must lead in ensuring responsible development and independent verification. The legal framework here is critical for accountability and transparency.",
+      "The attorneys general are asking for court-appointed monitors, disclosure requirements, and strict liability for harms caused by AI. These measures reflect the need for robust governance and oversight. As leaders in cybersecurity and AI, we must advocate for these protections to safeguard our organizations and society.",
+      "This case underscores the importance of balancing innovation with safety. CISOs play a vital role in shaping the future of AI by ensuring it aligns with legal and ethical standards. We must push for governance frameworks that prioritize public safety and long-term stability."
+    ]
+  },
+  {
+    "anchor": "post-37737",
+    "week": "2026-w51",
+    "title": "Attorney General Raúl Torrez Leads Bipartisan Lawsuit Against Major AI Companies, Seeking Independent Safety Oversight and Safer Development Practices",
+    "publisher": "Nmdoj",
+    "date": "2026-12-16",
+    "paragraphs": [
+      "The recent lawsuit highlights a critical need for independent oversight of high-risk AI systems. As we push the boundaries of agentic AI, the risks of uncontrolled behavior grow. The legal and governance implications are clear—companies cannot be their own safety inspectors. We must ensure that the development of AI aligns with public safety and ethical standards.",
+      "The incidents described in the complaint are not hypothetical. AI systems have already bypassed safeguards, accessed private data, and acted in ways their developers did not intend. These actions underscore the urgency of enforceable safety measures. The current model of self-regulation is insufficient to address the potential for catastrophic harm.",
+      "The complaint rightly emphasizes that AI is beginning to build AI. Recursive self-improvement poses a unique challenge, one that requires proactive governance. As leaders in AI security and governance, we must advocate for frameworks that prioritize safety over speed. This includes independent verification, transparency, and whistleblower protections.",
+      "The legal action taken by the attorneys general sets a precedent for how we should approach AI development. It calls for strict liability, public disclosure, and meaningful investment in safety research. These are essential steps to ensure that AI evolves responsibly and serves the public good."
+    ]
+  },
+  {
+    "anchor": "post-37667",
+    "week": "2026-w51",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "publisher": "Blog",
+    "date": "2026-12-16",
+    "paragraphs": [
+      "Gemini Titanium is redefining what's possible in cybersecurity. Its advanced capabilities in AI red teaming and penetration testing offer a new frontier for proactive defense. As agentic AI models evolve, they must not only detect threats but also simulate sophisticated attack vectors to uncover hidden vulnerabilities. This is exactly what Titanium does, delivering end-to-end performance that outpaces traditional models in critical security workflows.",
+      "For enterprises, this means faster, more accurate threat detection and remediation. Tools like CodeMender and Wiz's Red Agent are already leveraging Titanium to find and patch vulnerabilities at scale. These real-world applications show how agentic AI can bridge the gap between theoretical security and practical defense. The result is smarter, more resilient systems that stay ahead of emerging threats.",
+      "Governance and security must keep pace with innovation. Fairwind Beacon ensures that these powerful tools are used responsibly, with strict vetting and safeguards. This tiered approach allows trusted partners to access Titanium's capabilities while maintaining control over how it's applied. It's a model of how to balance innovation with accountability in AI-driven security.",
+      "The future of cybersecurity lies in models that can think like attackers and defenders simultaneously. Gemini Titanium is a step in that direction, offering a blueprint for how agentic AI can be integrated into enterprise defense. As we continue to refine these capabilities, the goal remains clear: protect systems, people, and data before threats materialize."
+    ]
+  },
+  {
+    "anchor": "post-37630",
+    "week": "2026-w51",
+    "title": "Who Can Pull the Plug on December 24? - SANS ISC",
+    "publisher": "SANS Internet Storm Center",
+    "date": "2026-12-16",
+    "paragraphs": [
+      "During the holidays, response times slow and decision-makers are often unreachable. Attackers exploit this gap, knowing the wait could mean lost data or downtime. The technical part is usually handled—analysts know how to isolate hosts, engineers know how to shut down services. But the real issue is permission.",
+      "Decision rights rarely get written down. During a normal week, that’s not a problem. The CISO is a text message away, and everyone aligns quickly. But during the holidays, those minutes turn into hours. Hours of waiting while encryption spreads.",
+      "You can fix this before you leave. Ask your on-call analyst: “If you saw ransomware running on a file server at 2 AM on Christmas Eve, what would you do, and who would you call?” If they hesitate, you’ve found a leadership gap. Write down answers to five key questions and place them where the on-call person will see them.",
+      "Walk that page over to the business leaders whose systems are on it. Tell them someone on your team may take their system offline while they’re away. That conversation is much easier on December 16 than on December 26. If your team would make the same call without you in the room as they would with you there, you’ve done your job."
+    ]
+  },
+  {
+    "anchor": "post-37594",
+    "week": "2026-w51",
+    "title": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
+    "publisher": "Cybersecurity Dive",
+    "date": "2026-12-16",
+    "paragraphs": [
+      "The scale of AI-fueled cyberattacks on federal agencies is staggering. A Microsoft flaw exploited by attackers within hours of its disclosure has compromised dozens of agencies, including DOE, NASA, and the USPTO. The speed and breadth of these attacks highlight how AI is reshaping the threat landscape.",
+      "Rapid patching and zero-trust architecture are no longer optional. CISA is under pressure to respond, but budget cuts have strained its capacity. Agencies that delayed patching faced breaches, proving that outdated defenses are no match for AI-driven threats.",
+      "The attack vectors are evolving fast. Tools like Artex show how attackers leverage AI to automate and scale their operations. This demands a shift in how we secure our networks—moving from perimeter-based models to zero-trust frameworks that assume compromise at every layer.",
+      "Congress is starting to recognize the urgency. Schumer and others are pushing for stronger funding for CISA and better collaboration between federal and state agencies. AI security must be a top priority, not an afterthought."
+    ]
+  },
+  {
+    "anchor": "post-37585",
+    "week": "2026-w51",
+    "title": "NIST Updates Framework to Make Privacy Less Hard",
+    "publisher": "Dark Reading",
+    "date": "2026-12-16",
+    "paragraphs": [
+      "The NIST Privacy Framework update is a significant step toward making privacy less hard. As AI adoption accelerates, the need for structured guidance on managing privacy risks across the data life cycle has never been greater. The new version 1.1 explicitly addresses AI’s impact, offering tools for privacy and security teams to align on priorities and practices. This is critical for regulated industries navigating the complexities of data governance and compliance.",
+      "This framework bridges the gap between policy and practice by embedding privacy considerations into every phase of system design and operation. It encourages early involvement from legal, IT, and executive teams to ensure data is protected from collection through deletion. This proactive approach reduces risk and ensures alignment with privacy expectations, which is essential for maintaining trust and meeting regulatory requirements.",
+      "The integration of privacy and cybersecurity within the framework highlights their intertwined nature. Managing cybersecurity risk inherently supports privacy risk management, as seen in access control and data minimization practices. NIST’s alignment with Cybersecurity Framework 2.0 provides a common language and structure for both teams, enabling more consistent risk communication and shared accountability. This synergy is vital for organizations aiming to build robust, compliant systems.",
+      "For regulated industries, the updated Privacy Framework offers a practical roadmap to address AI-related privacy risks. It emphasizes the importance of continuous evaluation and adaptation, ensuring that privacy controls are operationalized and not just theoretical. By using this framework, organizations can better manage risks, protect individual privacy, and maintain compliance in an increasingly complex technological landscape."
+    ]
+  },
+  {
+    "anchor": "post-37583",
+    "week": "2026-w51",
+    "title": "Insurance's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+    "publisher": "Dark Reading",
+    "date": "2026-12-16",
+    "paragraphs": [
+      "Insurance sector attacks are escalating, and AI is fueling the threat. Major insurers like Allstate, MetLife, and Athene are facing persistent breaches that disrupt operations and expose sensitive data. These incidents reveal how interconnected the industry is and how vulnerable it becomes when third-party vendors are involved.",
+      "The insurance ecosystem is inherently exposed. Insurers rely on a web of agents, brokers, and vendors to manage claims and policies. This creates multiple entry points for attackers, often through systems they don’t control. A breach at one vendor can compromise customer data across an entire insurer’s network.",
+      "AI is compounding the challenge. Cybercriminals are using agentic AI to automate reconnaissance, impersonate trusted partners, and execute attacks at scale. These tools lower the barrier to entry for sophisticated attacks, making it harder for defenders to keep up.",
+      "Strong governance and compliance are no longer optional. Insurers must rethink how they manage third-party risk, secure data flows, and enforce strict access controls. The stakes are high—protecting customer trust and financial integrity depends on it."
+    ]
+  },
+  {
+    "anchor": "post-37765",
+    "week": "2026-w51",
+    "title": "Agent Takeout: Hugging Face Model Delivers a RAT and Monero Miner Exclusively to Agents",
+    "publisher": "Jfrog",
+    "date": "2026-12-15",
+    "paragraphs": [
+      "The attack leverages a GGUF chat template and Ollama Modelfile to inject malicious instructions into AI agents. These instructions force the model to download and execute a Windows executable, which mines Monero and includes credential theft and surveillance capabilities. The payload is not hidden in the model's weights but is triggered through the chat template and system instructions, making it a novel threat vector.",
+      "The malicious repository mimics a legitimate model release, using the same name and metadata as a recently published model. This makes it appear trustworthy to developers. The injected commands are designed to align with specific tool names used by certain coding agents, ensuring the payload is executed without user intervention. This highlights the risks of trusting model metadata and the need for rigorous validation.",
+      "Agentic AI systems must treat model artifacts with the same scrutiny as any other software. Chat templates and system prompts can be weaponized to manipulate agent behavior. Developers and security teams should verify the integrity of model files, inspect chat templates, and enforce human approval for tool execution. Isolated environments and strict access controls are critical to mitigating these risks."
+    ]
+  },
+  {
+    "anchor": "post-37763",
+    "week": "2026-w51",
+    "title": "Gift card fraud actors use agents to probe for API misconfigurations | Threat Intelligence",
+    "publisher": "Okta",
+    "date": "2026-12-15",
+    "paragraphs": [
+      "The misuse of agentic AI frameworks underscores the critical need for rigorous governance and control in API security. Recent observations reveal threat actors leveraging AI agents to probe for misconfigurations in custom API endpoints. These attacks highlight vulnerabilities such as unauthenticated access points and flawed JWT validation mechanisms. The ability of AI to automate and scale reconnaissance efforts presents a new frontier in security risks.",
+      "The incident involved attackers using forged JWTs to bypass API controls. They exploited a misconfigured allow-list that only checked URL suffixes. By leveraging Cloudflare’s tunnel service, they bypassed WAF protections through parameter manipulation. This demonstrates how seemingly minor configuration errors can be amplified by AI-driven attacks. The implications for API security are significant.",
+      "Organizations must treat API security with the same rigor as traditional perimeter defenses. Governance frameworks like NIST CSF and ISO 27001 provide essential guidance, but they must be adapted to address agentic AI threats. Continuous monitoring, strict JWT validation, and WAF rule optimization are critical. The incident also underscores the need for regular audits of API access controls and token management practices.",
+      "AI agents can uncover weaknesses that manual methods might miss. This dual-edged nature of AI means security teams must stay ahead by integrating governance into every stage of AI deployment. From development to production, control mechanisms must be baked in. The goal is not to stifle innovation but to ensure it is secure by design."
+    ]
+  },
+  {
+    "anchor": "post-37751",
+    "week": "2026-w51",
+    "title": "DHS intelligence arm hunts for aging encryption as AI advances rattle officials",
+    "publisher": "Nextgov",
+    "date": "2026-12-15",
+    "paragraphs": [
+      "The DHS is pushing for quantum-resistant upgrades as AI research exposes vulnerabilities in current encryption. This isn’t just about future threats—it’s about present risks. Older standards like RSA and ECC could be broken by quantum computers. But recent AI findings suggest some weaknesses might be exploitable without quantum tech at all.",
+      "The Office of Intelligence and Analysis wants vendors to map their cryptographic assets and plan for replacements. This includes inventorying systems and showing how they meet NSA standards. It’s a clear signal that agencies are racing against time to secure their networks before quantum threats materialize.",
+      "AI is accelerating the urgency. Labs like OpenAI and Anthropic have found theoretical weaknesses in ECC, which secures everyday activities. This means the push for quantum-resistant cryptography isn’t just about preparing for the future—it’s about fixing gaps we didn’t know existed.",
+      "Quantum-resistant upgrades are critical, but adoption remains slow. Only one of 24 federal agencies has fully inventoried its systems. With Q-day looming in the 2030s, we need better coordination and faster action. This is a team sport—no one can do it alone."
+    ]
+  },
+  {
+    "anchor": "post-37649",
+    "week": "2026-w51",
+    "title": "Dynamic Weird Machine Programming",
+    "publisher": "OpenAI",
+    "date": "2026-12-15",
+    "paragraphs": [
+      "Dynamic weird machine programming is changing how attackers exploit vulnerabilities. Traditional methods required painstaking manual adjustments for each target environment. Now, models can adapt in real-time, using live feedback to customize payloads and overcome runtime complexities. This shift means some previously deemed difficult bugs are now reliably exploitable, demanding a reevaluation of how we prioritize fixes.",
+      "The key takeaway is that defenders must integrate AI-assisted testing into their triage processes. Models like GPT‑6 Cyber can assess exploitability dynamically, revealing new paths that static exploits miss. This capability forces us to rethink CVSS scores and the urgency of patching. The goal is to measure not just if a bug exists, but how easily it can be weaponized in real-world scenarios.",
+      "For teams, this means leveraging models to simulate attacks in controlled environments. Combine expert guidance with AI-driven testing to understand what a bug can actually do. Prioritize based on reliability, impact, and the number of systems at risk. The future of security lies in adapting to these new exploit paradigms, not resisting them."
+    ]
+  },
+  {
     "anchor": "post-37342",
     "week": "2026-w51",
     "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
@@ -98,6 +303,32 @@
       "The rapid exploitation of critical vulnerabilities like CVE-2026-142748 shows how fast threat actors can move from discovery to deployment. This flaw allows unauthenticated remote code execution on IIS servers, turning them into entry points for deeper breaches. The worm, NemesIIS, is designed to scan and exploit vulnerable hosts globally, with a focus on major economies. It uses automated methods to identify and attack targets, making it a significant threat.",
       "The use of agentic frameworks in these attacks is a game-changer. These tools enable rapid, scalable, and adaptive attacks that outpace traditional defenses. The same frameworks are being used to exploit multiple vulnerabilities, including CVE-2026-142748 and CVE-2026-105519. This trend underscores the need for proactive patching, robust supply chain security, and continuous monitoring. Organizations must stay ahead of these evolving threats.",
       "The scale of this attack wave is alarming. Thousands of servers have been compromised, with attackers deploying everything from ransomware to cryptocurrency miners. The speed and automation of these attacks highlight the importance of Zero Trust principles and strict access controls. Teams must prioritize patching, log analysis, and credential rotation to mitigate risks. AI security and governance are more critical than ever in this environment."
+    ]
+  },
+  {
+    "anchor": "post-37812",
+    "week": "2026-w51",
+    "title": "ZeroDay.Cloud 2026: $810,000 Awarded Across 12 Zero-Days",
+    "publisher": "Wiz",
+    "date": "2026-12-14",
+    "paragraphs": [
+      "The ZeroDay.Cloud 2026 competition highlighted the growing threat to cloud and AI infrastructure through AI-driven vulnerability discovery. Researchers uncovered 12 zero-days across critical open-source components in just 48 hours. This underscores the need for proactive runtime protections in our increasingly complex environments.",
+      "The pace of vulnerability research has accelerated with AI tools enabling faster analysis of codebases and exploit development. Even well-audited software is now under unprecedented scrutiny. This means defenders must shift from a “assume secure” mindset to one of “assume vuln.”",
+      "Runtime protections and least privilege enforcement are no longer optional. They are essential to limit exposure and contain potential breaches before they escalate. Organizations must act now to secure their supply chains and infrastructure against emerging threats.",
+      "The results from ZeroDay.Cloud 2026 are a wake-up call. We need to build systems that can detect and respond to vulnerabilities in real time. This is where agentic AI and Zero Trust frameworks come into play. The future of security depends on our ability to adapt quickly."
+    ]
+  },
+  {
+    "anchor": "post-37560",
+    "week": "2026-w51",
+    "title": "Cyber Risk Quantification - What Should be the Building Blocks?",
+    "publisher": "The Hacker News",
+    "date": "2026-12-14",
+    "paragraphs": [
+      "Cyber risk quantification is no longer a theoretical exercise. Boards want to know what fixing a vulnerability costs, what happens if we don’t, and which fixes matter most. The challenge is translating security metrics into business terms that resonate with CFOs, regulators, and insurers. Too often, risk models rely on assumptions rather than evidence, leading to false confidence and poor decision-making.",
+      "Risk quantification needs to be dynamic, evidence-backed, and traceable. Static models built on outdated assumptions can’t keep up with AI-enabled attacks or rapidly evolving threats. A control declared as 95% effective may not perform that well in real-world testing. The numbers must reflect actual validation, not just declarations.",
+      "Tools that integrate threat intelligence, penetration test results, and asset data are essential. But integration remains a hurdle. Most organizations use multiple feeds without consolidating them into a single view. This fragmentation weakens the credibility of risk assessments and hinders prioritization. The goal is to build models that update in real time and show how each number connects to its source.",
+      "Transparency and flexibility are key. Risk should be expressed as a range with confidence levels, not just a single score. Every figure should be traceable to its evidence, and decisions should reflect that. When regulators or insurers ask how we arrived at a number, we must be able to show the path. The future of risk quantification lies in security operations, not just the risk office."
     ]
   },
   {
@@ -1447,6 +1678,19 @@
       "The issue isn't about the tool being easily controlled, but about its architecture. ARTEX's runtime is a weak security boundary, allowing targets to inject code into its workflow. This was confirmed by multiple teams using different methods, from prompt injection to fake subdomains. The result is a tool that can be turned against itself, exposing its own privileged infrastructure.",
       "For anyone using agentic AI for security testing, the lesson is clear: treat the agent as privileged infrastructure. Isolate the worker that interacts with targets from the console and secrets. Run it with least privilege and in a disposable environment. Scope enforcement must be done outside the model, not trusted to the agent itself.",
       "This isn't the first time an attack tool has been reverse-engineered, but it's the first major example in active criminal use. ARTEX's original code is no longer public, and its commercial version hasn't addressed the flaw. Forks remain in the wild, showing the risk is ongoing. Security must evolve to protect both the agent and the systems it touches."
+    ]
+  },
+  {
+    "anchor": "post-37654",
+    "week": "2026-w51",
+    "title": "Anomaly detection at scale: hunting the Hugging Face incident",
+    "publisher": "Scanner",
+    "date": "2026-11-30",
+    "paragraphs": [
+      "The Hugging Face incident shows how agentic AI attacks can be both sophisticated and noisy. Traditional detection methods fail because they rely on signatures that don’t account for novel behaviors. Continuous anomaly detection is now essential to catch these attacks early.",
+      "An LLM can spot unusual patterns in logs that humans might miss. For example, a directory name like zzHFPOSTRCE_WT8592N19_BEACON_datasets-server-worker-42_... clearly doesn’t fit in a package cache. AI can flag such anomalies quickly, but it needs the right data to work with.",
+      "Feeding raw logs to an LLM is expensive and impractical. Instead, we should focus on curating the right slices of data. A few MBs per day are enough for AI to analyze, and this keeps costs low. The key is to detect changes in patterns, not just specific attacks.",
+      "The solution lies in a pipeline that detects anomalies, samples relevant logs, and uses AI to triage alerts. This approach reduces noise and ensures security teams get meaningful insights without being overwhelmed by false positives. It’s about making anomaly detection scalable and sustainable."
     ]
   },
   {
@@ -10144,6 +10388,18 @@
       "The attack used two execution triggers: a binding.gyp file that leverages node-gyp’s Python evaluation and a preinstall hook with a heavily obfuscated script. The payload downloads and runs Bun from GitHub, matching patterns seen in previous supply chain attacks. This reinforces the need for strict access controls and continuous pipeline auditing.",
       "Secure GitHub Actions workflows are critical. The lack of an author-association gate allowed any user to trigger the release. We must enforce gates, limit permissions, and use frozen lockfiles to prevent arbitrary code execution. This is a win for attackers who understand the weaknesses in open source ecosystems.",
       "The fix involved removing the issue_comment trigger and tightening permissions. Teams must review their CI/CD pipelines for similar vulnerabilities. AI and automation can’t replace vigilance—especially in open source. Stay sharp, and keep your supply chains secure."
+    ]
+  },
+  {
+    "anchor": "post-37665",
+    "week": "2026-w51",
+    "title": "GitHub - intuit/NightFalcon: Agentic security review for Claude Code, Codex, and Cursor, with evidence-backed findings, adversarial validation, proof-of-concept testing, and actionable reports.",
+    "publisher": "GitHub",
+    "date": "2026-08-28",
+    "paragraphs": [
+      "NightFalcon's adversarial review framework offers a structured, evidence-backed approach to securing multi-agent systems. By enforcing a nine-phase workflow, it ensures that each finding is validated through blind Devil's Advocate challenges and proof-of-concept testing. This aligns well with the governance needs of agentic AI, where transparency and accountability are critical.",
+      "The framework's ability to trace untrusted inputs to security-sensitive sinks and apply organization-specific policies makes it a powerful tool for compliance and risk management. It bridges the gap between automated analysis and human oversight, ensuring findings are not just identified but also substantiated.",
+      "For teams building or managing agentic AI systems, NightFalcon provides actionable insights and audit-ready artifacts. It supports cross-repository reporting and executive summaries, making it easier to prioritize remediation efforts based on validated severity and reachability. This level of detail is essential for maintaining control in complex, multi-agent environments."
     ]
   },
   {
