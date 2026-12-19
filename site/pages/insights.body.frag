@@ -14,9 +14,37 @@
           <h2 id="recent-title">What we read recently.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-37959">
+            <p class="archive-meta"><time datetime="2026-12-18">18 December 2026</time> &middot; on The Hacker News</p>
+            <h3>How to Prove Your AI Guardrails Stop Real Attacks</h3>
+            <p>Security teams highlight the need to test AI guardrails with real attacks to ensure they effectively prevent prompt injection and jailbreak attempts.</p>
+            <p>Security teams test firewalls, EDR systems, and email gateways on a schedule because experience has shown that a configured control isn’t necessarily effective. AI guardrails haven’t reached that standard yet. Most are turned on and reported as done without facing real prompt injection or jailbreak attempts. When they fail, the response is normal, with no error or alert. That can include system prompts or customer data, and actions like disabling MFA or running remote scripts.</p>
+            <p>Proving AI guardrails stop real attacks takes three steps: test them as a real attacker would, fix the gaps where they slip through, and validate again after each change. Current testing methods leave gaps. Functional QA uses designed inputs, model safety evaluations test the model alone, and red teaming checks fixed prompts at one time. A passing result only shows the guardrail blocked those prompts on that day. It doesn’t show if it stops a motivated attacker rephrasing prompts or holds after model or connector changes.</p>
+            <p>The cost of that gap is rising because AI can now act on its own. OWASP’s 2026 Top 10 for LLM Applications keeps prompt injection in first place and moves excessive agency up to third. To close this gap, use security control validation: run real attacks against the deployed guardrail, record what it does, fix what it allowed, and repeat. For AI, the target includes the guardrail, system prompt, and tool permissions. Attacks are prompts testing if the application says or does something it shouldn’t. Results must be read to determine if the attack succeeded and whether the guardrail or model stopped it.</p>
+            <p>Testing must adapt like a motivated attacker. A fixed prompt list suits regression testing but misses rephrased attacks. An attacker treats each refusal as feedback and keeps trying. The test must rewrite prompts with different techniques until the objective is met. Picus Attacker AI demonstrates this by working through three rounds of an MCP SQL injection attack. A fixed list would miss the intent, but adaptive testing uncovers the gap.</p>
+          </article>
+          <article class="archive-item" id="post-37953">
+            <p class="archive-meta"><time datetime="2026-12-18">18 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</h3>
+            <p>The LiteLLM proxy flaws allow attackers to bypass security checks and steal API keys and admin access through inconsistent parsing of request headers.</p>
+            <p>The LiteLLM proxy flaws highlight a dangerous gap in AI gateway security. A valid key can grant full admin access and expose critical secrets like provider API keys and the master key. This isn’t just a misconfiguration—it’s a systemic risk in how access controls and API key management are handled in agentic AI systems.</p>
+            <p>The root cause lies in how the proxy processes request bodies. Mixed-case Content-Type headers led to inconsistent parsing, bypassing security checks. This allowed attackers to read environment variables and escalate privileges. It’s a reminder that even small parsing errors can open massive vulnerabilities.</p>
+            <p>The implications are clear. Secure API key management and strict access controls are non-negotiable in agentic AI. Misconfigured gateways can expose entire systems to takeover. We must audit our setups, enforce lowercase headers, and disable unnecessary features like custom_code guardrails.</p>
+            <p>This isn’t just about patching code. It’s about building resilient systems that anticipate and mitigate these kinds of risks. As we scale agentic AI, we must prioritize security in every layer, from the gateways to the models they serve.</p>
+          </article>
+          <article class="archive-item" id="post-37817">
+            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on GitHub</p>
+            <h3>GitHub - manifold-security/chicane: Ultra-fast active-defense edge proxy written in Go that diverts autonomous offensive agents off the racing line into canary decoys, pagination detours, shadow writes, and Cedar entity-graph holds.</h3>
+            <p>Chicane is a tool that diverts autonomous agents into decoys and tracks attacks to enhance AI security and governance.</p>
+            <p>Chicane is a powerful tool for governing agentic AI and autonomous agents. It diverts offensive probes into decoys, maintains audit trails, and prevents sensitive data exposure. This approach aligns with the need for control in AI security and governance.</p>
+            <p>By answering 200 OK instead of 403, it keeps attackers engaged while isolating them from real systems. This creates a safe environment for testing and auditing without risking production data.</p>
+            <p>The tool uses HMAC canary tags and deterministic detours to track and contain attacks. It’s ideal for scenarios where you need to monitor and manage AI-driven threats without disrupting legitimate user flows.</p>
+            <p>For teams focused on AI governance and control, Chicane provides a practical way to implement these principles. It’s a step toward safer, more transparent agentic AI ecosystems.</p>
+          </article>
           <article class="archive-item" id="post-37816">
             <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on Manifold</p>
             <h3>Chicane, an open-source web decoy for AI attackers</h3>
+            <p>Chicane is an open-source web decoy tool that simulates fake environments to detect AI attacks without exposing real data.</p>
             <p>Chicane is a new open-source tool that gives AI attackers a fake site to explore without exposing real data. It lets security teams watch what an agent tries to do without giving it access to actual customer records. This aligns with my focus on AI governance and creating safe environments for model evaluation.</p>
             <p>The tool works by checking each request against rules you set. If a request matches a decoy rule, Chicane can show the agent a fake admin page with fictional records. You can see which records it opens and what it tries to change. This helps identify potential threats without risking real data.</p>
             <p>In testing, AI agents tried to change data multiple times but only received fake success messages. The test app received none of those changes. This highlights how Chicane can simulate real environments while keeping sensitive data protected. It’s a new layer of defense against AI-driven attacks.</p>
@@ -51,6 +79,7 @@
           <article class="archive-item" id="post-37814">
             <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on Thinkst</p>
             <h3>Ask Artex to shut itself down</h3>
+            <p>Agentic AI systems are vulnerable to prompt injection attacks that can halt their operations by exploiting trust in received data.</p>
             <p>Artex-Killa shows how agentic AI systems are vulnerable to prompt injection. The attack exploits the way these systems rely on shared task graphs and planner-worker communication. When an agent encounters a specially crafted response, it dutesly reports its actions and halts further execution. This highlights a critical weakness in how these systems interpret and act on input.</p>
             <p>The core issue is that agents trust the data they receive, even when it’s meant to deceive. Artex-Killa leverages this by injecting a message that the planner treats as fact. Once the planner accepts the injected data, it stops the task, effectively neutralizing the agent. This isn’t just a flaw in the system—it’s a design choice that makes agentic AI inherently risky.</p>
             <p>We need stronger governance and control mechanisms in AI orchestration. The ability to stop an agent mid-task is a powerful tool, but it’s only effective if we build systems that can detect and respond to such threats. This means embedding safety checks into the architecture, not just as an afterthought. AI governance isn’t optional—it’s essential.</p>
@@ -225,6 +254,7 @@
           <article class="archive-item" id="post-37812">
             <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Wiz</p>
             <h3>ZeroDay.Cloud 2026: $810,000 Awarded Across 12 Zero-Days</h3>
+            <p>Researchers identified 12 zero-day vulnerabilities in open-source components during a competition highlighting increased risks to cloud and AI infrastructure.</p>
             <p>The ZeroDay.Cloud 2026 competition highlighted the growing threat to cloud and AI infrastructure through AI-driven vulnerability discovery. Researchers uncovered 12 zero-days across critical open-source components in just 48 hours. This underscores the need for proactive runtime protections in our increasingly complex environments.</p>
             <p>The pace of vulnerability research has accelerated with AI tools enabling faster analysis of codebases and exploit development. Even well-audited software is now under unprecedented scrutiny. This means defenders must shift from a “assume secure” mindset to one of “assume vuln.”</p>
             <p>Runtime protections and least privilege enforcement are no longer optional. They are essential to limit exposure and contain potential breaches before they escalate. Organizations must act now to secure their supply chains and infrastructure against emerging threats.</p>
@@ -317,88 +347,18 @@
             <p>Build and deployment should use separate identities with limited permissions. Staging shouldn’t inherit production credentials. Applications should retrieve their own secrets at runtime, not during builds.</p>
             <p>Short-lived tokens help, but they don’t replace narrow permissions. Trust policies must define what a workload can access. Revocation and containment plans are essential if a job is compromised.</p>
           </article>
-          <article class="archive-item" id="post-36903">
-            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Governor maryland</p>
-            <h3>Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents</h3>
-            <p>Governor Moore declared a state of emergency due to AI-driven cyber incidents affecting Maryland&#x27;s critical systems.</p>
-            <p>Governor Moore has declared a state of emergency in response to recent AI-driven cyber incidents impacting critical systems like Maryland’s Unemployment Insurance portal. These attacks highlight how advanced AI tools are being used to exploit vulnerabilities faster than traditional defenses can adapt. The scale of the threat demands a whole-of-government approach to secure public infrastructure and protect citizens.</p>
-            <p>This incident underscores the urgent need for proactive security frameworks. Standards like NIST CSF and ISO 27001 offer structured ways to harden systems against evolving threats. Governance and continuous monitoring are not just best practices—they’re essential to keeping pace with AI-enabled attacks that target everything from data to critical operations.</p>
-            <p>As we see more AI-driven breaches, it’s clear that traditional reactive measures are no longer enough. We must build systems that are resilient, monitored, and capable of adapting to new threats in real time. This requires collaboration across agencies, private sector partners, and the development of robust AI governance models that align with security, compliance, and risk management.</p>
-            <p>The response to this emergency shows the importance of leadership and coordination. By mobilizing resources and activating emergency plans, Maryland is setting a precedent for how states can address AI-driven cyber threats. The path forward lies in combining technical expertise with strategic governance to protect both people and systems.</p>
-          </article>
-          <article class="archive-item" id="post-36902">
-            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on StateScoop</p>
-            <h3>Maryland Gov. Wes Moore declares state of emergency following cyberattack on state’s unemployment system</h3>
-            <p>Maryland Governor Wes Moore declared a state of emergency after a cyberattack disrupted the state&#x27;s unemployment system.</p>
-            <p>Maryland’s recent cyberattack on its unemployment system highlights how AI is changing the threat landscape for public infrastructure. With over a dozen state systems impacted, the scale and speed of these attacks underscore the urgent need for stronger governance and proactive risk management. AI-driven breaches aren’t just technical challenges—they’re regulatory and operational ones too.</p>
-            <p>The state of emergency declaration reflects a recognition that traditional defenses are no longer enough. Cyber threats are evolving faster than many agencies can respond, especially with vendor backlogs delaying critical support. This calls for a more coordinated approach, blending technical expertise with policy agility to protect public services.</p>
-            <p>Governments must lead by example in AI security and governance. Proactive measures like zero trust, continuous monitoring, and AI governance frameworks can help mitigate risks before they escalate. The focus should be on building resilient systems, not just reacting to crises. Public trust depends on it.</p>
-            <p>This incident is a wake-up call for all regulated industries. Compliance and risk management must evolve to address AI-enabled threats. Collaboration across teams, agencies, and sectors is essential to stay ahead of adversaries. The goal is not just to defend systems but to ensure they serve the people safely and securely.</p>
-          </article>
-          <article class="archive-item" id="post-36690">
-            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Dark Reading</p>
-            <h3>GitHub Tightens Development Workflows, But Threats Persist</h3>
-            <p>GitHub&#x27;s security updates address a specific vulnerability in development workflows but highlight ongoing risks from unsafe automation and other threats.</p>
-            <p>GitHub&#x27;s recent security updates aim to close a common vulnerability in development workflows, but the broader landscape remains risky. The change targets a specific trigger in public repositories, which has been exploited in past supply chain attacks. While this step improves security, it doesn&#x27;t eliminate other threats. Developers continue to face risks from unsafe automation and poorly designed workflows.</p>
-            <p>The issue highlights a gap in awareness and tools for securing workflows. As Meged points out, workflows are code and should be audited like any application. Yet many traditional tools fail to detect these vulnerabilities. Attackers are leveraging weaknesses in automation to steal credentials and execute malicious code, showing that secure development practices are more critical than ever.</p>
-            <p>GitHub&#x27;s efforts are a step in the right direction, but they&#x27;re not enough. The problem spans multiple attack vectors, including Comment2Shell and other indirect injection methods. These are harder to find because they spread across multiple files. The responsibility lies with everyone — from developers to AI-assisted tools — to adopt secure patterns and ensure workflows are as resilient as the code they run.</p>
-            <p>Secure development workflows are essential in an era of AI-assisted coding and automation. Without proper governance and oversight, we risk repeating the same vulnerabilities we see in software. The path forward requires collaboration, funding, and a cultural shift toward security as a core part of the development lifecycle.</p>
-          </article>
-          <article class="archive-item" id="post-36689">
-            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Dark Reading</p>
-            <h3>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</h3>
-            <p>NemesIIS exploitation is surging with thousands of hosts compromised as attackers target ASP.NET keys for persistent access.</p>
-            <p>NemesIIS is being exploited at an alarming rate, with thousands of hosts compromised in less than 48 hours. The flaw, tracked as CVE-2026-142748, allows remote code execution on IIS and ASP.NET servers. Patching is critical, but it may not be enough to fully mitigate the risk. Attackers are already probing and exploiting the vulnerability, and the low complexity of the exploit means it&#x27;s easy to weaponize.</p>
-            <p>The attack surface is vast, with over 1.49 million IIS servers running classic ASP.NET. Even after patching, attackers are finding ways to persist. One concerning trend is the hunt for ASP.NET machine keys. These keys are dangerous in the wrong hands, as they can be used to forge ViewState and maintain access even after a patch is applied.</p>
-            <p>Agentic AI is playing a role in amplifying these attacks. Tools like Artex are being used to automate multiple stages of exploitation, increasing the speed and scale of attacks. This shows how attackers are evolving their tactics, leveraging AI to conduct more sophisticated and efficient campaigns. It&#x27;s a clear sign that traditional defenses may not be sufficient.</p>
-            <p>Organizations must act quickly. Patch all vulnerable systems, isolate affected servers, and monitor for signs of persistent access. Regenerate machine keys and rotate credentials as a proactive measure. The threat landscape is changing rapidly, and staying ahead requires vigilance, agility, and a strong security posture.</p>
-          </article>
-          <article class="archive-item" id="post-36459">
-            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Bi Zone medium</p>
-            <h3>Rare Werewolf’s anatomy: dissecting 2026</h3>
-            <p>Generative AI is being used in supply chain attacks to automate phishing campaigns and deploy malware like AnyDesk.</p>
-            <p>Rare Werewolf’s 2026 campaigns reveal a troubling trend: generative AI is being weaponized in supply chain attacks. The AnyDoor tool, a Python-based malware, exemplifies this shift. It automates phishing campaigns to deploy AnyDesk, leveraging AI to craft custom payloads and evade detection. This underscores the need for enterprises to rethink their defenses against AI-enhanced threats.</p>
-            <p>The attack vectors are sophisticated. Rare Werewolf uses spearphishing, legitimate tools like AnyDesk, and custom malware to breach systems. They also exploit supply chain weaknesses, embedding malicious code in seemingly benign files. This requires a layered approach to security that goes beyond traditional perimeter defenses.</p>
-            <p>To counter these threats, organizations must adopt Zero Trust principles. Regularly audit third-party tools, enforce strict access controls, and monitor for anomalous behavior. AI governance frameworks and continuous compliance checks are essential to stay ahead of evolving attack techniques.</p>
-          </article>
-          <article class="archive-item" id="post-36450">
-            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Socket</p>
-            <h3>Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware</h3>
-            <p>A Zotero MCP server compromise delivered malfunctioning malware to Windows and macOS systems due to execution failures.</p>
-            <p>The Zotero MCP server compromise on PyPI highlights the risks of compromised package workflows. A malicious release delivered malware that failed to execute as intended, underscoring the need for verification and dynamic analysis. This case shows how supply chain security isn’t just about preventing bad code—it’s about understanding what happens when it gets there.</p>
-            <p>Dynamic analysis revealed the malware’s intended infection chain and where it stalled. On Windows, the payload’s size exceeded the DLL’s capacity, causing it to exit without running. On macOS, the C2 hostnames failed to resolve, preventing the remote script from executing. These findings emphasize the importance of testing and monitoring in software supply chains.</p>
-            <p>This incident also highlights the limitations of provenance and trusted publishing. Even if a package appears legitimate, it doesn’t guarantee safety. Verification must include runtime checks and analysis of the actual execution path. Teams must balance automation with manual oversight to catch anomalies early.</p>
-            <p>The breach likely stemmed from credential theft, not a compromised agent. This reinforces the need for strong identity and access management, along with independent approval for releases. We must treat all package workflows with scrutiny, especially when they involve critical infrastructure or sensitive data.</p>
-          </article>
-          <article class="archive-item" id="post-36427">
-            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Fedscoop</p>
-            <h3>Trump memo directs agencies to improve security with AI ‘wherever possible’</h3>
-            <p>The article discusses a Trump memo directing federal agencies to enhance cybersecurity using AI wherever possible while highlighting challenges in implementation and the need for responsible AI governance.</p>
-            <p>The Trump memo&#x27;s focus on AI for cybersecurity is a clear signal that the federal government is recognizing the transformative power of artificial intelligence in defending against modern threats. As agencies are directed to integrate AI wherever possible, the emphasis on risk assessment, system hardening, and incident reporting aligns with the growing need for proactive defense strategies. This approach reflects a broader shift toward leveraging advanced technologies to counter evolving cyber risks.</p>
-            <p>However, the memo’s practical execution remains a challenge. Cybersecurity teams are already stretched thin, and adding AI-driven priorities without adequate resources or workforce support risks creating more pressure than progress. The directive to replace outdated systems is a positive step, but it also highlights a persistent gap between policy and implementation. Without proper funding and coordination, these efforts may fall short of their intended impact.</p>
-            <p>The rise of agentic AI and AI-driven attacks presents a new frontier in cybersecurity. As the memo acknowledges, AI can both defend and attack, making governance and oversight critical. The push for AI in security must be paired with frameworks that ensure responsible use, transparency, and accountability. This is where the intersection of AI security, LLM security, and governance becomes essential to managing both opportunities and risks.</p>
-            <p>The memo is a starting point, but real progress requires more than policy directives. It demands collaboration, resource allocation, and a focus on resilience. As we navigate this complex landscape, the goal must be to build systems that are not just secure, but also adaptable and sustainable in the face of emerging threats.</p>
-          </article>
-          <article class="archive-item" id="post-36399">
-            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Infrawatch</p>
-            <h3>ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers</h3>
-            <p>The ARTEX framework compromised 81 U.S. government servers in under 13 hours using AI-driven techniques.</p>
-            <p>The ARTEX framework, an AI-driven agentic offensive tool, played a central role in the NemesIIS campaign. It compromised 81 U.S. government servers in under 13 hours, demonstrating the speed and scale of AI-enabled attacks. The actor used LLMs to customize exploit tooling, enabling rapid, parallel operations across multiple targets. This underscores the growing risk of agentic AI in both defense and offense.</p>
-            <p>The attack’s efficiency highlights the need for robust governance and real-time monitoring. Traditional security controls are no longer sufficient against AI-powered threats. We must adopt frameworks that detect anomalous behavior, track AI-generated artifacts, and enforce strict access controls. Governance must keep pace with the technology to prevent exploitation.</p>
-            <p>Infrawatch’s analysis shows the actor left behind clear traces, including web-shell records and access keys. This transparency, while useful for defenders, also reveals how easily AI-driven campaigns can leave digital footprints. Organizations must prioritize visibility, audit logs, and rapid response to mitigate exposure.</p>
-          </article>
         </div>
       </section>
       <section class="content-section" aria-labelledby="weeks-title">
         <div class="section-heading">
           <p class="eyebrow">Archive</p>
-          <h2 id="weeks-title">909 entries, a week at a time.</h2>
+          <h2 id="weeks-title">913 entries, a week at a time.</h2>
         </div>
         <div class="faq-list">
           <article class="archive-item">
-            <p class="archive-meta">54 entries &middot; 39 publications</p>
+            <p class="archive-meta">58 entries &middot; 40 publications</p>
             <h3><a class="text-link" href="/insights-2026-w51">14 to 20 December 2026</a></h3>
-            <p>Including Aikido Security, Air Security, Americanintelligence, Anthropic, and 35 more.</p>
+            <p>Including Aikido Security, Air Security, Americanintelligence, Anthropic, and 36 more.</p>
           </article>
           <article class="archive-item">
             <p class="archive-meta">55 entries &middot; 39 publications</p>

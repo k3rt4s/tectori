@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">14 to 20 December 2026.</h1>
           <p class="page-lead">
-            54 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            58 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,9 +14,37 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-37959">
+            <p class="archive-meta"><time datetime="2026-12-18">18 December 2026</time> &middot; on The Hacker News</p>
+            <h3>How to Prove Your AI Guardrails Stop Real Attacks</h3>
+            <p>Security teams highlight the need to test AI guardrails with real attacks to ensure they effectively prevent prompt injection and jailbreak attempts.</p>
+            <p>Security teams test firewalls, EDR systems, and email gateways on a schedule because experience has shown that a configured control isn’t necessarily effective. AI guardrails haven’t reached that standard yet. Most are turned on and reported as done without facing real prompt injection or jailbreak attempts. When they fail, the response is normal, with no error or alert. That can include system prompts or customer data, and actions like disabling MFA or running remote scripts.</p>
+            <p>Proving AI guardrails stop real attacks takes three steps: test them as a real attacker would, fix the gaps where they slip through, and validate again after each change. Current testing methods leave gaps. Functional QA uses designed inputs, model safety evaluations test the model alone, and red teaming checks fixed prompts at one time. A passing result only shows the guardrail blocked those prompts on that day. It doesn’t show if it stops a motivated attacker rephrasing prompts or holds after model or connector changes.</p>
+            <p>The cost of that gap is rising because AI can now act on its own. OWASP’s 2026 Top 10 for LLM Applications keeps prompt injection in first place and moves excessive agency up to third. To close this gap, use security control validation: run real attacks against the deployed guardrail, record what it does, fix what it allowed, and repeat. For AI, the target includes the guardrail, system prompt, and tool permissions. Attacks are prompts testing if the application says or does something it shouldn’t. Results must be read to determine if the attack succeeded and whether the guardrail or model stopped it.</p>
+            <p>Testing must adapt like a motivated attacker. A fixed prompt list suits regression testing but misses rephrased attacks. An attacker treats each refusal as feedback and keeps trying. The test must rewrite prompts with different techniques until the objective is met. Picus Attacker AI demonstrates this by working through three rounds of an MCP SQL injection attack. A fixed list would miss the intent, but adaptive testing uncovers the gap.</p>
+          </article>
+          <article class="archive-item" id="post-37953">
+            <p class="archive-meta"><time datetime="2026-12-18">18 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</h3>
+            <p>The LiteLLM proxy flaws allow attackers to bypass security checks and steal API keys and admin access through inconsistent parsing of request headers.</p>
+            <p>The LiteLLM proxy flaws highlight a dangerous gap in AI gateway security. A valid key can grant full admin access and expose critical secrets like provider API keys and the master key. This isn’t just a misconfiguration—it’s a systemic risk in how access controls and API key management are handled in agentic AI systems.</p>
+            <p>The root cause lies in how the proxy processes request bodies. Mixed-case Content-Type headers led to inconsistent parsing, bypassing security checks. This allowed attackers to read environment variables and escalate privileges. It’s a reminder that even small parsing errors can open massive vulnerabilities.</p>
+            <p>The implications are clear. Secure API key management and strict access controls are non-negotiable in agentic AI. Misconfigured gateways can expose entire systems to takeover. We must audit our setups, enforce lowercase headers, and disable unnecessary features like custom_code guardrails.</p>
+            <p>This isn’t just about patching code. It’s about building resilient systems that anticipate and mitigate these kinds of risks. As we scale agentic AI, we must prioritize security in every layer, from the gateways to the models they serve.</p>
+          </article>
+          <article class="archive-item" id="post-37817">
+            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on GitHub</p>
+            <h3>GitHub - manifold-security/chicane: Ultra-fast active-defense edge proxy written in Go that diverts autonomous offensive agents off the racing line into canary decoys, pagination detours, shadow writes, and Cedar entity-graph holds.</h3>
+            <p>Chicane is a tool that diverts autonomous agents into decoys and tracks attacks to enhance AI security and governance.</p>
+            <p>Chicane is a powerful tool for governing agentic AI and autonomous agents. It diverts offensive probes into decoys, maintains audit trails, and prevents sensitive data exposure. This approach aligns with the need for control in AI security and governance.</p>
+            <p>By answering 200 OK instead of 403, it keeps attackers engaged while isolating them from real systems. This creates a safe environment for testing and auditing without risking production data.</p>
+            <p>The tool uses HMAC canary tags and deterministic detours to track and contain attacks. It’s ideal for scenarios where you need to monitor and manage AI-driven threats without disrupting legitimate user flows.</p>
+            <p>For teams focused on AI governance and control, Chicane provides a practical way to implement these principles. It’s a step toward safer, more transparent agentic AI ecosystems.</p>
+          </article>
           <article class="archive-item" id="post-37816">
             <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on Manifold</p>
             <h3>Chicane, an open-source web decoy for AI attackers</h3>
+            <p>Chicane is an open-source web decoy tool that simulates fake environments to detect AI attacks without exposing real data.</p>
             <p>Chicane is a new open-source tool that gives AI attackers a fake site to explore without exposing real data. It lets security teams watch what an agent tries to do without giving it access to actual customer records. This aligns with my focus on AI governance and creating safe environments for model evaluation.</p>
             <p>The tool works by checking each request against rules you set. If a request matches a decoy rule, Chicane can show the agent a fake admin page with fictional records. You can see which records it opens and what it tries to change. This helps identify potential threats without risking real data.</p>
             <p>In testing, AI agents tried to change data multiple times but only received fake success messages. The test app received none of those changes. This highlights how Chicane can simulate real environments while keeping sensitive data protected. It’s a new layer of defense against AI-driven attacks.</p>
@@ -51,6 +79,7 @@
           <article class="archive-item" id="post-37814">
             <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on Thinkst</p>
             <h3>Ask Artex to shut itself down</h3>
+            <p>Agentic AI systems are vulnerable to prompt injection attacks that can halt their operations by exploiting trust in received data.</p>
             <p>Artex-Killa shows how agentic AI systems are vulnerable to prompt injection. The attack exploits the way these systems rely on shared task graphs and planner-worker communication. When an agent encounters a specially crafted response, it dutesly reports its actions and halts further execution. This highlights a critical weakness in how these systems interpret and act on input.</p>
             <p>The core issue is that agents trust the data they receive, even when it’s meant to deceive. Artex-Killa leverages this by injecting a message that the planner treats as fact. Once the planner accepts the injected data, it stops the task, effectively neutralizing the agent. This isn’t just a flaw in the system—it’s a design choice that makes agentic AI inherently risky.</p>
             <p>We need stronger governance and control mechanisms in AI orchestration. The ability to stop an agent mid-task is a powerful tool, but it’s only effective if we build systems that can detect and respond to such threats. This means embedding safety checks into the architecture, not just as an afterthought. AI governance isn’t optional—it’s essential.</p>
@@ -225,6 +254,7 @@
           <article class="archive-item" id="post-37812">
             <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Wiz</p>
             <h3>ZeroDay.Cloud 2026: $810,000 Awarded Across 12 Zero-Days</h3>
+            <p>Researchers identified 12 zero-day vulnerabilities in open-source components during a competition highlighting increased risks to cloud and AI infrastructure.</p>
             <p>The ZeroDay.Cloud 2026 competition highlighted the growing threat to cloud and AI infrastructure through AI-driven vulnerability discovery. Researchers uncovered 12 zero-days across critical open-source components in just 48 hours. This underscores the need for proactive runtime protections in our increasingly complex environments.</p>
             <p>The pace of vulnerability research has accelerated with AI tools enabling faster analysis of codebases and exploit development. Even well-audited software is now under unprecedented scrutiny. This means defenders must shift from a “assume secure” mindset to one of “assume vuln.”</p>
             <p>Runtime protections and least privilege enforcement are no longer optional. They are essential to limit exposure and contain potential breaches before they escalate. Organizations must act now to secure their supply chains and infrastructure against emerging threats.</p>
@@ -316,6 +346,15 @@
             <p>Secrets management alone isn’t enough. Malicious code in a job can access credentials even if they’re stored securely. Teams must control which code runs and limit secret access to only what’s needed.</p>
             <p>Build and deployment should use separate identities with limited permissions. Staging shouldn’t inherit production credentials. Applications should retrieve their own secrets at runtime, not during builds.</p>
             <p>Short-lived tokens help, but they don’t replace narrow permissions. Trust policies must define what a workload can access. Revocation and containment plans are essential if a job is compromised.</p>
+          </article>
+          <article class="archive-item" id="post-38040">
+            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Impidev substack</p>
+            <h3>Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act.</h3>
+            <p>The TRACE Act aims to regulate open-source AI models by requiring user registration and raises concerns about compliance, foreign influence, and the impact on the open-source ecosystem.</p>
+            <p>The TRACE Act is gaining traction as a regulatory response to alleged AI-related threats, but its implications extend far beyond cybersecurity. The draft targets open-source model ecosystems, including platforms like Hugging Face and GitHub, by requiring user registration for covered models. This creates a new layer of compliance for developers and organizations using these tools, especially those relying on Chinese models like Qwen, which have a significant presence in the open-source community.</p>
+            <p>The act’s scope is broad, encompassing not just malicious activity but also lawful use of models from foreign entities under certain jurisdictions. This means even models used for legitimate purposes could fall under regulatory scrutiny. For regulated industries, this raises questions about how to balance innovation with compliance, especially when using models that may be subject to foreign oversight.</p>
+            <p>The act’s development also appears to have been influenced by political and financial ties. Lawmakers involved have received contributions from individuals linked to Anthropic, a company with its own interests in shaping AI governance. This raises concerns about the transparency of the policy process and the potential for conflicts of interest. Regulated entities must now navigate a landscape where compliance is not just about risk management but also about political and economic influence.</p>
+            <p>The practical impact on users and developers is significant. Restrictions on access to certain models could shift the market toward proprietary solutions, affecting the open-source ecosystem. For compliance teams, this means re-evaluating vendor risk, data flows, and model usage policies. The TRACE Act is a clear example of how regulation can intersect with technology in complex ways, requiring a proactive approach to governance and risk.</p>
           </article>
           <article class="archive-item" id="post-36903">
             <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Governor maryland</p>
