@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">14 to 20 December 2026.</h1>
           <p class="page-lead">
-            58 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            61 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,6 +14,15 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-38306">
+            <p class="archive-meta"><time datetime="2026-12-19">19 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Five Fake Meta Muse Apps on Apple&#x27;s App Store Hijack Facebook Accounts Despite 2FA</h3>
+            <p>Fake apps impersonating Meta Muse on the App Store hijack Facebook accounts by mimicking Meta&#x27;s login and capturing session data despite 2FA.</p>
+            <p>Fake apps impersonating Meta Muse on the App Store are hijacking Facebook accounts despite 2FA. These apps pass Apple&#x27;s review as harmless AI tools but switch to a Meta login in real-time, capturing session data without requiring a password. This bypasses security measures and allows attackers to access Pages, ad accounts, and linked social media. The threat highlights the need for stronger supply chain security and user awareness.</p>
+            <p>The attack leverages a remote configuration to mimic Meta&#x27;s login, tricking users into entering credentials through a browser window within the app. Once logged in, session data is sent to the attacker&#x27;s server, granting full access to account controls. Two-factor authentication does not stop this, as the session is created after the genuine login. This underscores the limitations of current security practices and the importance of continuous monitoring.</p>
+            <p>User education is critical. Many fall for these scams because they assume apps with Meta&#x27;s logo are legitimate. We must emphasize the importance of verifying app sources and recognizing phishing attempts. Organizations should also strengthen their app review processes and invest in AI-driven threat detection to identify and block malicious apps before they reach users.</p>
+            <p>This incident reinforces the need for a layered approach to security. From supply chain integrity to user training, every step matters. As we embrace AI and automation, we must ensure these tools are secure by design. Let&#x27;s push for better visibility, transparency, and accountability across the entire ecosystem.</p>
+          </article>
           <article class="archive-item" id="post-37959">
             <p class="archive-meta"><time datetime="2026-12-18">18 December 2026</time> &middot; on The Hacker News</p>
             <h3>How to Prove Your AI Guardrails Stop Real Attacks</h3>
@@ -75,6 +84,15 @@
             <p>Legacy systems remain a prime target when not properly decommissioned. The breach shows how agentic tools can accelerate attacks, making timely patching and continuous monitoring critical. Teams must prioritize automation and real-time threat detection to stay ahead.</p>
             <p>The scale of the attack—spanning multiple government agencies—emphasizes the urgency of securing infrastructure. While Microsoft has released patches, the flaw&#x27;s exploitation highlights gaps in how organizations handle known vulnerabilities.</p>
             <p>This breach isn&#x27;t just about technical gaps. It&#x27;s a call to action for leaders to bridge silos, invest in proactive security, and ensure compliance with frameworks like NIST and ISO. The cost of inaction is too high.</p>
+          </article>
+          <article class="archive-item" id="post-38199">
+            <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on SecurityWeek</p>
+            <h3>Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</h3>
+            <p>A critical VMware vCenter flaw was exploited in an AI-assisted attack allowing unauthorized access and data extraction.</p>
+            <p>A critical VMware vCenter flaw was exploited in an AI-assisted attack just days after it was disclosed. The vulnerability, CVE-2026-123903, allows an authentication bypass in the VMware Directory Service. It’s a high-severity issue with a CVSS score of 9.8. VMware patched it in several versions but didn’t share details on the flaw or its exploitation.</p>
+            <p>A proof-of-concept exploit was published shortly after the patch. Within days, an unattributed threat actor used it to target an unpatched vCenter appliance. They created a new admin account and gained persistent access. The attack leveraged an LDAP session to bypass authentication and extract sensitive data like user credentials and certificates.</p>
+            <p>This incident highlights the urgency of proactive patch management and supply chain security. AI-assisted attacks are becoming more sophisticated and can exploit known vulnerabilities quickly. Organizations must prioritize updating critical infrastructure and monitoring for unusual activity.</p>
+            <p>We also need to strengthen our identity and access management practices. Rogue admin accounts can provide long-term access even if the vulnerability is patched. Regular audits and credential resets are essential to mitigate risk.</p>
           </article>
           <article class="archive-item" id="post-37814">
             <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on Thinkst</p>
@@ -346,6 +364,14 @@
             <p>Secrets management alone isn’t enough. Malicious code in a job can access credentials even if they’re stored securely. Teams must control which code runs and limit secret access to only what’s needed.</p>
             <p>Build and deployment should use separate identities with limited permissions. Staging shouldn’t inherit production credentials. Applications should retrieve their own secrets at runtime, not during builds.</p>
             <p>Short-lived tokens help, but they don’t replace narrow permissions. Trust policies must define what a workload can access. Revocation and containment plans are essential if a job is compromised.</p>
+          </article>
+          <article class="archive-item" id="post-38181">
+            <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Microsoft</p>
+            <h3>Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance</h3>
+            <p>A self-propagating worm exploiting NemesIIS targets IIS servers running ASP.NET on .NET Framework by establishing persistence and spreading through vulnerable systems.</p>
+            <p>A self-propagating worm exploiting NemesIIS has been observed targeting IIS servers running ASP.NET on .NET Framework. The worm establishes persistence, scans for additional vulnerable servers, and exploits them to continue spreading. This represents a significant escalation in threat posture, leveraging automated propagation to accelerate exploit campaigns.</p>
+            <p>Agentic offensive frameworks like ARTEX are playing a growing role in these attacks. They combine scanning, exploitation, and post-breach activity into fast, repeatable workflows that adapt to environment changes. This makes them a critical concern for defenders looking to stay ahead of evolving threats.</p>
+            <p>Proactive defense must include patching both CVE-2026-142748 and CVE-2026-105519, rebooting affected servers, and verifying successful deployment. For compromised systems, replacing exposed machine keys is essential. These steps, combined with advanced hunting and behavioral detection, form a layered approach to mitigate risk.</p>
           </article>
           <article class="archive-item" id="post-38040">
             <p class="archive-meta"><time datetime="2026-12-11">11 December 2026</time> &middot; on Impidev substack</p>

@@ -1,5 +1,18 @@
 [
   {
+    "anchor": "post-38306",
+    "week": "2026-w51",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "publisher": "The Hacker News",
+    "date": "2026-12-19",
+    "paragraphs": [
+      "Fake apps impersonating Meta Muse on the App Store are hijacking Facebook accounts despite 2FA. These apps pass Apple's review as harmless AI tools but switch to a Meta login in real-time, capturing session data without requiring a password. This bypasses security measures and allows attackers to access Pages, ad accounts, and linked social media. The threat highlights the need for stronger supply chain security and user awareness.",
+      "The attack leverages a remote configuration to mimic Meta's login, tricking users into entering credentials through a browser window within the app. Once logged in, session data is sent to the attacker's server, granting full access to account controls. Two-factor authentication does not stop this, as the session is created after the genuine login. This underscores the limitations of current security practices and the importance of continuous monitoring.",
+      "User education is critical. Many fall for these scams because they assume apps with Meta's logo are legitimate. We must emphasize the importance of verifying app sources and recognizing phishing attempts. Organizations should also strengthen their app review processes and invest in AI-driven threat detection to identify and block malicious apps before they reach users.",
+      "This incident reinforces the need for a layered approach to security. From supply chain integrity to user training, every step matters. As we embrace AI and automation, we must ensure these tools are secure by design. Let's push for better visibility, transparency, and accountability across the entire ecosystem."
+    ]
+  },
+  {
     "anchor": "post-37959",
     "week": "2026-w51",
     "title": "How to Prove Your AI Guardrails Stop Real Attacks",
@@ -87,6 +100,19 @@
       "Legacy systems remain a prime target when not properly decommissioned. The breach shows how agentic tools can accelerate attacks, making timely patching and continuous monitoring critical. Teams must prioritize automation and real-time threat detection to stay ahead.",
       "The scale of the attack—spanning multiple government agencies—emphasizes the urgency of securing infrastructure. While Microsoft has released patches, the flaw's exploitation highlights gaps in how organizations handle known vulnerabilities.",
       "This breach isn't just about technical gaps. It's a call to action for leaders to bridge silos, invest in proactive security, and ensure compliance with frameworks like NIST and ISO. The cost of inaction is too high."
+    ]
+  },
+  {
+    "anchor": "post-38199",
+    "week": "2026-w51",
+    "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+    "publisher": "SecurityWeek",
+    "date": "2026-12-16",
+    "paragraphs": [
+      "A critical VMware vCenter flaw was exploited in an AI-assisted attack just days after it was disclosed. The vulnerability, CVE-2026-123903, allows an authentication bypass in the VMware Directory Service. It’s a high-severity issue with a CVSS score of 9.8. VMware patched it in several versions but didn’t share details on the flaw or its exploitation.",
+      "A proof-of-concept exploit was published shortly after the patch. Within days, an unattributed threat actor used it to target an unpatched vCenter appliance. They created a new admin account and gained persistent access. The attack leveraged an LDAP session to bypass authentication and extract sensitive data like user credentials and certificates.",
+      "This incident highlights the urgency of proactive patch management and supply chain security. AI-assisted attacks are becoming more sophisticated and can exploit known vulnerabilities quickly. Organizations must prioritize updating critical infrastructure and monitoring for unusual activity.",
+      "We also need to strengthen our identity and access management practices. Rogue admin accounts can provide long-term access even if the vulnerability is patched. Regular audits and credential resets are essential to mitigate risk."
     ]
   },
   {
@@ -482,6 +508,18 @@
       "Secrets management alone isn’t enough. Malicious code in a job can access credentials even if they’re stored securely. Teams must control which code runs and limit secret access to only what’s needed.",
       "Build and deployment should use separate identities with limited permissions. Staging shouldn’t inherit production credentials. Applications should retrieve their own secrets at runtime, not during builds.",
       "Short-lived tokens help, but they don’t replace narrow permissions. Trust policies must define what a workload can access. Revocation and containment plans are essential if a job is compromised."
+    ]
+  },
+  {
+    "anchor": "post-38181",
+    "week": "2026-w51",
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "publisher": "Microsoft",
+    "date": "2026-12-11",
+    "paragraphs": [
+      "A self-propagating worm exploiting NemesIIS has been observed targeting IIS servers running ASP.NET on .NET Framework. The worm establishes persistence, scans for additional vulnerable servers, and exploits them to continue spreading. This represents a significant escalation in threat posture, leveraging automated propagation to accelerate exploit campaigns.",
+      "Agentic offensive frameworks like ARTEX are playing a growing role in these attacks. They combine scanning, exploitation, and post-breach activity into fast, repeatable workflows that adapt to environment changes. This makes them a critical concern for defenders looking to stay ahead of evolving threats.",
+      "Proactive defense must include patching both CVE-2026-142748 and CVE-2026-105519, rebooting affected servers, and verifying successful deployment. For compromised systems, replacing exposed machine keys is essential. These steps, combined with advanced hunting and behavioral detection, form a layered approach to mitigate risk."
     ]
   },
   {
