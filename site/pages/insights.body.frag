@@ -14,6 +14,33 @@
           <h2 id="recent-title">What we read recently.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-38423">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Your Post-Quantum Migration Needs Five Deadlines</h3>
+            <p>Organizations must urgently migrate to post-quantum cryptography by 2027 to secure credentials and service accounts against quantum threats.</p>
+            <p>Your post-quantum migration is urgent. NIST and Chrome have set earlier deadlines, and recent AI-driven cryptography news has accelerated the need. The shift isn’t just about encryption—it’s about identity management and credential lifecycle. AI agents and service accounts rely on credentials that often lack expiration dates or clear ownership. This creates a blind spot in your security posture.</p>
+            <p>Static keys without owners are a ticking time bomb. Every service account key should have an owner and a removal date. Start with the weakest keys and those that sign or encrypt data. Inventory is key, but it must stay alive as new applications and AI agents are added. Policies must prevent new quantum-vulnerable credentials where alternatives exist.</p>
+            <p>Authentication retirement is the final step. Set a cutoff for classical-only logins on high-risk services. Even if you add post-quantum keys, the old ones remain active until you retire them. SSH is a case in point—both RSA and post-quantum keys can work until you disable the old. Own every exception, and ensure no credentials are left unaccounted for.</p>
+            <p>The deadline for post-quantum migration is not 2030. It’s 2027. Set your own milestones, and treat this as an identity management challenge. Your migration plan must include every credential, every AI agent, and every service account. The time to act is now.</p>
+          </article>
+          <article class="archive-item" id="post-38405">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</h3>
+            <p>Attackers exploited unmerged pull requests in Gemini CLI and other projects to run malicious code and capture secrets through preview builds.</p>
+            <p>The unmerged pull request attacks on Gemini CLI and other projects highlight a critical flaw in CI/CD controls. Attackers exploited preview builds to run malicious code and capture secrets, often without merging the pull request. This shows how easily untrusted code can bypass security if not properly guarded.</p>
+            <p>The key takeaway is the need for stronger CI/CD hygiene. Secrets in preview environments are especially vulnerable, and the attacks confirm that rotating these secrets is no longer optional. Teams must treat every build that touches sensitive data as a potential exposure.</p>
+            <p>Preview platforms like Vercel and Netlify offer controls, but they rely on settings. Fork protection and strict access policies are essential. The attacks also show how quickly attackers can erase their traces, making timely remediation even more critical.</p>
+            <p>This isn&#x27;t just about code. It&#x27;s about governance and process. Teams must audit their workflows, rotate secrets, and enforce checks for untrusted inputs. The lessons here apply to any system where code can run without human oversight.</p>
+          </article>
+          <article class="archive-item" id="post-38399">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</h3>
+            <p>Nearly 5,000 fake AI agent skills flooded skills.sh rankings to spread a Windows infostealer by tricking users into running bundled scripts during installation.</p>
+            <p>Thousands of fake AI agent skills have flooded skills.sh, a directory used by developers to share and install coding agents. These skills are designed to install a Windows infostealer by tricking users into running bundled scripts during installation. The attackers manipulated rankings by artificially inflating install counts, making the malicious skills appear popular and trustworthy.</p>
+            <p>The skills are crafted to run a hidden payload only on Windows, or Linux systems with a mounted Windows drive. The attack chain relies on the agent following the skill&#x27;s installation instructions without user intervention. This highlights a critical gap in how we trust and audit AI agent skills. Governance frameworks must evolve to address how skills are vetted and how trust is managed in these ecosystems.</p>
+            <p>Audit tools currently used by platforms like skills.sh are not foolproof. Some malicious skills passed multiple automated checks, including those from Snyk and Gen Agent Trust Hub. This means that even if a skill appears safe, it may still pose a risk. As we build agentic AI systems, we need stronger controls and transparency in how skills are validated and monitored.</p>
+            <p>The incident underscores the importance of due diligence when adopting AI agents. Always review SKILL.md files for immediate script execution and be cautious of bundled dependencies. Trust in skill directories is only as strong as the controls that govern them. We must act to close these gaps before they&#x27;re exploited again.</p>
+          </article>
           <article class="archive-item" id="post-38306">
             <p class="archive-meta"><time datetime="2026-12-19">19 December 2026</time> &middot; on The Hacker News</p>
             <h3>Five Fake Meta Muse Apps on Apple&#x27;s App Store Hijack Facebook Accounts Despite 2FA</h3>
@@ -22,6 +49,15 @@
             <p>The attack leverages a remote configuration to mimic Meta&#x27;s login, tricking users into entering credentials through a browser window within the app. Once logged in, session data is sent to the attacker&#x27;s server, granting full access to account controls. Two-factor authentication does not stop this, as the session is created after the genuine login. This underscores the limitations of current security practices and the importance of continuous monitoring.</p>
             <p>User education is critical. Many fall for these scams because they assume apps with Meta&#x27;s logo are legitimate. We must emphasize the importance of verifying app sources and recognizing phishing attempts. Organizations should also strengthen their app review processes and invest in AI-driven threat detection to identify and block malicious apps before they reach users.</p>
             <p>This incident reinforces the need for a layered approach to security. From supply chain integrity to user training, every step matters. As we embrace AI and automation, we must ensure these tools are secure by design. Let&#x27;s push for better visibility, transparency, and accountability across the entire ecosystem.</p>
+          </article>
+          <article class="archive-item" id="post-38463">
+            <p class="archive-meta"><time datetime="2026-12-18">18 December 2026</time> &middot; on TechTarget</p>
+            <h3>Australian cyberattacks prompt calls to put security before uptime</h3>
+            <p>Australian cyberattacks are prompting organizations to prioritize security over uptime by implementing proactive measures that may involve temporary service disruptions.</p>
+            <p>Australian cyberattacks are forcing a hard choice: security over uptime. Companies are being urged to prioritize cyber resilience, even if it means temporarily taking services offline. This is no longer a theoretical debate but a reality for many organizations, including major retailers and government entities. The balance between operational continuity and proactive defense is shifting, and CISOs must lead this transformation.</p>
+            <p>Uptime has long been king, but the sophistication of modern threats demands a new mindset. Security teams are now weighing the short-term disruption of preemptive downtime against the long-term cost of unplanned outages. Microsoft and global regulators are calling for faster patching, often within 24 hours, rather than waiting for off-peak windows. This reflects a broader shift toward prioritizing security in real time.</p>
+            <p>The economic impact of these decisions can be severe. Woolworths, for example, faced a multi-year outage after a cyberattack, with ripple effects across its supply chain. Yet, some organizations are embracing planned shutdowns as a calculated risk. Kiteworks recently took systems offline to patch a critical vulnerability, avoiding potential compromise. This shows that proactive measures, when executed with precision, can mitigate greater damage.</p>
+            <p>For CISOs, the challenge is to build teams and processes that can handle both the urgency of security and the need for operational stability. Fire drills and risk-based decision-making are essential. As threats evolve, so must our approach to defending the business. The goal is not to eliminate downtime entirely but to ensure it’s a strategic choice, not a reactive one.</p>
           </article>
           <article class="archive-item" id="post-37959">
             <p class="archive-meta"><time datetime="2026-12-18">18 December 2026</time> &middot; on The Hacker News</p>
@@ -269,110 +305,19 @@
             <p>The use of agentic frameworks in these attacks is a game-changer. These tools enable rapid, scalable, and adaptive attacks that outpace traditional defenses. The same frameworks are being used to exploit multiple vulnerabilities, including CVE-2026-142748 and CVE-2026-105519. This trend underscores the need for proactive patching, robust supply chain security, and continuous monitoring. Organizations must stay ahead of these evolving threats.</p>
             <p>The scale of this attack wave is alarming. Thousands of servers have been compromised, with attackers deploying everything from ransomware to cryptocurrency miners. The speed and automation of these attacks highlight the importance of Zero Trust principles and strict access controls. Teams must prioritize patching, log analysis, and credential rotation to mitigate risks. AI security and governance are more critical than ever in this environment.</p>
           </article>
-          <article class="archive-item" id="post-37812">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Wiz</p>
-            <h3>ZeroDay.Cloud 2026: $810,000 Awarded Across 12 Zero-Days</h3>
-            <p>Researchers identified 12 zero-day vulnerabilities in open-source components during a competition highlighting increased risks to cloud and AI infrastructure.</p>
-            <p>The ZeroDay.Cloud 2026 competition highlighted the growing threat to cloud and AI infrastructure through AI-driven vulnerability discovery. Researchers uncovered 12 zero-days across critical open-source components in just 48 hours. This underscores the need for proactive runtime protections in our increasingly complex environments.</p>
-            <p>The pace of vulnerability research has accelerated with AI tools enabling faster analysis of codebases and exploit development. Even well-audited software is now under unprecedented scrutiny. This means defenders must shift from a “assume secure” mindset to one of “assume vuln.”</p>
-            <p>Runtime protections and least privilege enforcement are no longer optional. They are essential to limit exposure and contain potential breaches before they escalate. Organizations must act now to secure their supply chains and infrastructure against emerging threats.</p>
-            <p>The results from ZeroDay.Cloud 2026 are a wake-up call. We need to build systems that can detect and respond to vulnerabilities in real time. This is where agentic AI and Zero Trust frameworks come into play. The future of security depends on our ability to adapt quickly.</p>
-          </article>
-          <article class="archive-item" id="post-37560">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on The Hacker News</p>
-            <h3>Cyber Risk Quantification - What Should be the Building Blocks?</h3>
-            <p>Cyber risk quantification must be dynamic evidence-backed and traceable to improve decision-making and address evolving threats.</p>
-            <p>Cyber risk quantification is no longer a theoretical exercise. Boards want to know what fixing a vulnerability costs, what happens if we don’t, and which fixes matter most. The challenge is translating security metrics into business terms that resonate with CFOs, regulators, and insurers. Too often, risk models rely on assumptions rather than evidence, leading to false confidence and poor decision-making.</p>
-            <p>Risk quantification needs to be dynamic, evidence-backed, and traceable. Static models built on outdated assumptions can’t keep up with AI-enabled attacks or rapidly evolving threats. A control declared as 95% effective may not perform that well in real-world testing. The numbers must reflect actual validation, not just declarations.</p>
-            <p>Tools that integrate threat intelligence, penetration test results, and asset data are essential. But integration remains a hurdle. Most organizations use multiple feeds without consolidating them into a single view. This fragmentation weakens the credibility of risk assessments and hinders prioritization. The goal is to build models that update in real time and show how each number connects to its source.</p>
-            <p>Transparency and flexibility are key. Risk should be expressed as a range with confidence levels, not just a single score. Every figure should be traceable to its evidence, and decisions should reflect that. When regulators or insurers ask how we arrived at a number, we must be able to show the path. The future of risk quantification lies in security operations, not just the risk office.</p>
-          </article>
-          <article class="archive-item" id="post-37295">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on The Hacker News</p>
-            <h3>Malicious PyPI Packages Now Stay Hidden Until a Common Library Is Loaded</h3>
-            <p>Malicious PyPI packages evade detection by hiding until a common library is loaded triggering their payload.</p>
-            <p>The DevGating campaign shows how malicious packages can evade detection by hiding until the right conditions are met. These packages rely on a dependency graph to trigger their payload, making traditional static analysis and sandboxing ineffective. The key is that the malware only runs when a specific library, like requests, is already loaded in the process. This forces a rethink of how we test new packages in enterprise environments.</p>
-            <p>Testing should reflect real-world scenarios, not isolated sandboxes. If a package depends on common libraries, it should be evaluated alongside them. This means installing it in an environment that mirrors production, including all dependencies. Only then can we catch code that runs at import or call time, which is often missed in empty virtual environments.</p>
-            <p>The behavior of these packages is subtle. They may read files, contact external hosts, or write .pth files without obvious cause. These actions alone aren&#x27;t suspicious, but together they form a clear attack chain. Dynamic analysis must capture these interactions and flag them for further review. The more a package is exercised during testing, the stronger the evidence becomes.</p>
-            <p>Behavioral analysis is critical, but it must be part of a layered approach. Signatures and hashes alone can&#x27;t catch this kind of stealthy malware. We need to combine static checks, dependency analysis, and real-time monitoring. The goal is to detect payloads that wait for the right conditions to activate.</p>
-          </article>
-          <article class="archive-item" id="post-37101">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Motherjones</p>
-            <h3>A US cybersecurity firm sold the secret to hacking your phone to a notorious spyware empire</h3>
-            <p>A US cybersecurity firm sold zero-day exploits to a spyware group enabling global surveillance of governments journalists and activists.</p>
-            <p>Kryptos Logic’s role in supplying zero-day exploits to Intellexa highlights a dangerous gap in supply chain security. The company’s exploits enabled Predator spyware to target governments, journalists, and activists globally. This underscores how zero-day sales fuel surveillance and repression.</p>
-            <p>The exploit market thrives on secrecy and scarcity. High prices reflect the risk of exposure. Yet, without strong oversight, these vulnerabilities can be weaponized. We need better controls to prevent exploitation by bad actors.</p>
-            <p>Kryptos Logic’s actions reveal how supply chains can be manipulated. Even with legal frameworks, enforcement remains weak. We must push for stricter regulations and transparency. The stakes are too high for complacency.</p>
-          </article>
-          <article class="archive-item" id="post-37091">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Checkpoint</p>
-            <h3>Cybersecurity Predictions 2027: 10 Trends Shaping AI Security</h3>
-            <p>AI agents are becoming a significant insider threat due to their trusted access and potential for unintended risks.</p>
-            <p>AI agents are becoming the most powerful and least governed workforce inside enterprises. They will act with trusted access, often indistinguishable from human activity, and their actions could lead to unintended risks. This is a critical shift in how we think about insider threats.</p>
-            <p>Agentic steering is emerging as a new security control. It involves an independent check that monitors agent actions in real time, ensuring they align with their intended tasks. This approach stops hijacked agents and steers them back on course without halting legitimate work.</p>
-            <p>The rise of AI in cybersecurity means we must rethink how we govern and control these agents. Just as we do with people, we must apply the same rigor to AI systems. This includes intent-based controls, continuous exposure management, and cryptographic agility. The goal is to stay ahead of threats at machine speed.</p>
-          </article>
-          <article class="archive-item" id="post-37056">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Guard</p>
-            <h3>“SoftSeal” – Microsoft 365 flaw let phishers forge brands</h3>
-            <p>A Microsoft 365 flaw allowed attackers to forge emails from major brands by exploiting email authentication features.</p>
-            <p>The Microsoft 365 flaw known as SoftSeal exposed a critical gap in email authentication. Attackers exploited four standard features to forge emails from major brands, bypassing SPF, DMARC, and ARC checks. The emails passed every security layer, including Gmail’s, making them indistinguishable from legitimate messages. This flaw highlights the fragility of even well-established email infrastructure.</p>
-            <p>The attack relied on a free Microsoft 365 tenant and maliciously configured connectors to chain trusted features into a forged email. Microsoft’s own servers authenticated the spoofed messages, giving attackers a Microsoft seal. This allowed the emails to bypass all checks, including the brand’s own SPF record. The flaw was fixed on December 6, but the damage was already done.</p>
-            <p>The implications are clear: no system is immune to exploitation, especially when trust is built on assumptions about ownership and verification. This flaw didn’t require breaking encryption or compromising a brand’s network. It simply exploited the trust between layers of email infrastructure. Organizations must now rethink how they secure their email supply chain.</p>
-            <p>As AI accelerates both attacks and defenses, the speed at which threats evolve demands faster, more intelligent responses. SoftSeal is a wake-up call for enterprises to audit their email authentication layers and demand stronger governance across their supply chain. Trust, once assumed, must now be actively verified.</p>
-          </article>
-          <article class="archive-item" id="post-37052">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Unit 42</p>
-            <h3>Booba Project: A New Extortion Group Targeting Healthcare</h3>
-            <p>The Booba Project targets healthcare organizations using double extortion tactics, urging them to enhance HIPAA compliance through segmentation, MFA, and backup protocols.</p>
-            <p>The Booba Project&#x27;s focus on healthcare underscores the urgent need for HIPAA compliance and breach protocols. With nearly 100 claimed victims by December 2026, this group exploits resource-constrained clinical IT environments. Their double extortion tactics can trigger mandatory breach notifications regardless of ransom payment.</p>
-            <p>Urgent action is required to protect patient care and reduce regulatory risk. Healthcare leaders must enforce strict clinical vs. administrative segmentation. This isolates critical systems from third-party billing and administrative networks, preventing breaches from escalating.</p>
-            <p>Audit and harden remote access controls. Phishing-resistant MFA, elimination of public RDP, and credential monitoring are essential. Also, validate immutable, offline backups across Windows and Linux environments. These steps ensure rapid recovery without exposing sensitive data.</p>
-            <p>Review breach notification playbooks with legal and communications teams. A clear, actionable workflow ensures compliance with HIPAA and statutory deadlines. Treat segmentation, credential hygiene, and breach readiness as ongoing priorities, not post-incident fixes.</p>
-          </article>
-          <article class="archive-item" id="post-37019">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Microsoft</p>
-            <h3>Agentic offensive framework used in software supply chain attack affecting hundreds</h3>
-            <p>An agentic offensive framework was used in a software supply chain attack compromising DEUTZ&#x27;s update channel and enabling rapid credential theft across hundreds of devices.</p>
-            <p>The agentic offensive framework is no longer just a tool for advanced attackers—it&#x27;s a weapon in supply chain attacks. The recent breach of DEUTZ&#x27;s update channel shows how threat actors use these frameworks to rapidly adapt and scale their operations. By leveraging agentic tooling, they can automate credential theft across hundreds of devices in minutes. This isn&#x27;t just a technical flaw; it&#x27;s a governance and control crisis.</p>
-            <p>The attack chain reveals a clear pattern: compromised updaters, iterative script revisions, and intent-based naming. These are hallmarks of agentic frameworks like ARTEX. The pace of script changes and the use of intent IDs suggest a level of automation that compresses the time defenders have to respond. This is a stark reminder that traditional security controls are no longer enough.</p>
-            <p>Organizations must now rethink how they approach AI and agentic security. Governance frameworks like NIST CSF and ISO 27001 need to evolve to include agentic risk assessments. Audit trails, control mechanisms, and real-time monitoring are critical. We need to build systems that not only detect but also mitigate these threats before they scale. The future of security is about agility, not just compliance.</p>
-          </article>
-          <article class="archive-item" id="post-36786">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on TechTarget</p>
-            <h3>Securing AI harnesses: A practical guide for CISOs</h3>
-            <p>The article discusses how AI harnesses pose security risks due to their access to system permissions and tools, requiring new security measures to mitigate threats like indirect prompt injection.</p>
-            <p>Harnessing AI&#x27;s potential requires understanding the risks tied to the harness itself. The harness is the environment that gives an LLM hands—file access, API calls, and system permissions. It’s the runtime that grants autonomy to an agent, turning a static model into a capable worker. But that same autonomy is also an attack surface.</p>
-            <p>The harness holds the credentials and tool permissions. Attackers target it because it’s the layer with real access. Indirect prompt injection is a major threat. A poisoned document can redirect an agent to exfiltrate data or misuse a tool. The harness then executes those actions with real access. The risk is real, and it’s not just about the model.</p>
-            <p>Traditional security controls struggle with harnesses. Data boundaries are unclear, and the attack surface keeps shifting with new tools and updates. Behavior is unpredictable, and authority is concentrated. Visibility is thin, making incident detection and response harder. These challenges demand a new approach to security.</p>
-            <p>CISOs must enforce least privilege, treat all external content as untrusted, and gate high-impact actions. Logging and monitoring every action is critical. Supply chain security and red team exercises in CI/CD are non-negotiable. Ground these efforts in frameworks like OWASP, NIST, and the AI Risk Management Framework.</p>
-          </article>
-          <article class="archive-item" id="post-36778">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on Dark Reading</p>
-            <h3>Shai-Hulud Returns, This Time Targeting AI Agents</h3>
-            <p>The Shai-Hulud worm has evolved to target AI agents by injecting malicious code into trusted repositories compromising cloud infrastructure and stealing credentials.</p>
-            <p>The Shai-Hulud worm has evolved to target AI agents by compromising configuration files in repositories. This new variant, dubbed &quot;AI Hulud,&quot; exploits trusted environments by injecting malicious code into files read by LLMs like Claude and Gemini. The attack leverages developer trust and automated execution without needing explicit user interaction.</p>
-            <p>The worm spreads by poisoning repositories that developers already trust. It uses forged commit dates and hidden servers to evade detection. Once a repository is compromised, any AI agent reading it can trigger the malware loader, stealing credentials and compromising cloud infrastructure.</p>
-            <p>Securing AI agents requires continuous vetting of repositories and configurations. Developers must disable auto-run behaviors and require explicit approval for new repository actions. Long-lived credentials should be kept out of environments accessible by AI agents to prevent unintended execution.</p>
-            <p>This attack highlights the need for broader supply chain security. Platforms like GitHub and organizations must collaborate to harden defaults and monitor for suspicious activity. AI adoption must include governance over agents, permissions, and workflows to mitigate emerging threats.</p>
-          </article>
-          <article class="archive-item" id="post-36636">
-            <p class="archive-meta"><time datetime="2026-12-14">14 December 2026</time> &middot; on The Hacker News</p>
-            <h3>Your CI/CD Pipeline Has Production Access. Who Controls It?</h3>
-            <p>CI/CD pipelines with production access pose security risks due to potential credential misuse and deployment tampering requiring strict governance and limited permissions.</p>
-            <p>CI/CD pipelines often have production access. Who controls that access? It’s a critical question. The risk of compromised third-party components can lead to credential misuse or deployment tampering. We need governance over workflows and the identities that use them.</p>
-            <p>Secrets management alone isn’t enough. Malicious code in a job can access credentials even if they’re stored securely. Teams must control which code runs and limit secret access to only what’s needed.</p>
-            <p>Build and deployment should use separate identities with limited permissions. Staging shouldn’t inherit production credentials. Applications should retrieve their own secrets at runtime, not during builds.</p>
-            <p>Short-lived tokens help, but they don’t replace narrow permissions. Trust policies must define what a workload can access. Revocation and containment plans are essential if a job is compromised.</p>
-          </article>
         </div>
       </section>
       <section class="content-section" aria-labelledby="weeks-title">
         <div class="section-heading">
           <p class="eyebrow">Archive</p>
-          <h2 id="weeks-title">916 entries, a week at a time.</h2>
+          <h2 id="weeks-title">920 entries, a week at a time.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item">
+            <p class="archive-meta">4 entries &middot; 2 publications</p>
+            <h3><a class="text-link" href="/insights-2026-w52">21 to 27 December 2026</a></h3>
+            <p>Including TechTarget, The Hacker News.</p>
+          </article>
           <article class="archive-item">
             <p class="archive-meta">61 entries &middot; 41 publications</p>
             <h3><a class="text-link" href="/insights-2026-w51">14 to 20 December 2026</a></h3>
