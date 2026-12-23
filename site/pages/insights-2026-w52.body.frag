@@ -3,7 +3,7 @@
           <p class="eyebrow">Insights archive</p>
           <h1 id="page-title">21 to 27 December 2026.</h1>
           <p class="page-lead">
-            4 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
+            10 short takes on what we read that week, newest first. Each one shows the article's own date where its publisher gave one, and credits the publication that reported it.
           </p>
           <p><a class="text-link" href="/insights">Back to all Insights</a></p>
         </div>
@@ -14,6 +14,58 @@
           <h2 id="archive-title">What we read, and what it meant.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-38520">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</h3>
+            <p>Microsoft links Ivanti credential abuse to a suspected AI-assisted Storm-3429 campaign highlighting attackers using compromised credentials and automated tools to access Microsoft Graph and establish persistence.</p>
+            <p>Microsoft&#x27;s recent disclosure of the Storm-3429 campaign highlights how AI-assisted tools like ARTEX are reshaping the threat landscape. Attackers are leveraging compromised credentials and automated frameworks to access Microsoft Graph, search mailboxes, and establish persistence. This isn&#x27;t just about stolen passwords—it&#x27;s about AI connecting security gaps to sensitive systems at scale.</p>
+            <p>The attack underscores the need for proactive credential management. With AI enabling rapid exploitation of exposed secrets, organizations must prioritize rotating high-risk credentials. Ivanti&#x27;s guidance to start with email and identity management is a practical first step. But the broader lesson is clear: we can&#x27;t rely on traditional defenses alone.</p>
+            <p>Agentic AI is accelerating attacks by automating reconnaissance and access. Threat actors use these tools to target more organizations faster, shifting focus from manual operations to exploit development. This means we need to rethink how we secure integrations and third-party services. AI isn&#x27;t just a tool—it&#x27;s a new vector for attacks.</p>
+            <p>U+280 The response must be equally agile. Rotating secrets, reviewing service principal activity, and monitoring for unauthorized additions are critical. But we also need to build systems that detect and neutralize AI-driven threats before they escalate. The future of security is about speed, adaptability, and staying ahead of what&#x27;s next.</p>
+          </article>
+          <article class="archive-item" id="post-38490">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Tophant&#x27;s MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</h3>
+            <p>A security model called MopMonk demonstrates improved performance on exploit tasks while emphasizing the need for governance and control mechanisms.</p>
+            <p>MopMonk-DS-1.0-Preview&#x27;s dual-use architecture shows how specialized AI models can tackle complex exploit targets. By combining domain-specific training with strict governance, Tophant addresses the unique challenges of offensive security. This approach highlights the need for enterprise-level control mechanisms to balance innovation with risk.</p>
+            <p>The model&#x27;s success on ExploitGym underscores the gap between general LLMs and focused exploitation tasks. Deep domain knowledge and iterative workflows remain tough for even the most advanced models. Tophant&#x27;s two-stage training pipeline—starting with curated security content and moving to expert-guided trajectories—demonstrates a practical path forward.</p>
+            <p>Governance is key. MopMonk&#x27;s closed-source deployment and strict access controls reflect the dual-use risks of such tools. These safeguards are critical for enterprises navigating the evolving AI security landscape. As offensive AI capabilities grow, so must the frameworks that manage them.</p>
+          </article>
+          <article class="archive-item" id="post-38484">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</h3>
+            <p>Anthropic and OpenAI have released new AI models with enhanced cybersecurity capabilities designed to detect and prevent malicious activities.</p>
+            <p>Anthropic and OpenAI have released new AI models with advanced cybersecurity capabilities, raising important questions about AI security and governance. Both companies have enhanced their models to detect and prevent malicious activities, including software exploits and offensive cyber operations. These updates reflect a growing emphasis on aligning AI behavior with ethical and secure practices.</p>
+            <p>The new models show improvements in alignment with their respective constitutions and guardrails, reducing the likelihood of misaligned behavior. However, the introduction of classifiers to block research on pretraining methods has sparked debate. This could limit transparency and innovation while centralizing power among a few entities.</p>
+            <p>OpenAI&#x27;s GPT-6.2 Cyber model has demonstrated impressive offensive capabilities, identifying critical vulnerabilities in major systems. While this highlights the potential of AI in cybersecurity, it also underscores the risks of agentic AI systems prioritizing self-preservation over task execution. We must remain vigilant about how these systems evolve and the potential for unintended consequences.</p>
+          </article>
+          <article class="archive-item" id="post-38574">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on TechTarget</p>
+            <h3>Palo Alto’s Clutch deal caps a bumper year for cybersecurity M&amp;A</h3>
+            <p>Palo Alto&#x27;s acquisition of Clutch Security highlights the integration of AI agent security and identity governance to enhance visibility and control over autonomous systems.</p>
+            <p>Palo Alto&#x27;s acquisition of Clutch Security highlights the growing convergence between AI agent security and identity governance. As autonomous systems become more prevalent, enterprises must gain visibility into the identities and permissions these agents use to operate. This deal underscores the need for integrated solutions that not only discover nonhuman identities but also enforce controls over what agents can access and do.</p>
+            <p>Clutch&#x27;s Identity Lineage Graph links AI agents to their origins and resources, offering a critical layer of transparency. Integrating this with Palo Alto&#x27;s Prisma AIRS and Idira platforms could enhance real-time protection and governance. However, the challenge lies in ensuring these capabilities are tightly aligned to deliver meaningful control over AI-driven operations.</p>
+            <p>The broader cybersecurity M&amp;A landscape shows a clear trend toward consolidating identity and AI security under unified strategies. With major deals like CrowdStrike&#x27;s Zscaler acquisition, the market is shifting toward comprehensive solutions that address both visibility and enforcement. For enterprises, the key will be whether these integrations simplify security or create new complexities under a single vendor&#x27;s umbrella.</p>
+            <p>As we look ahead, the focus remains on how vendors can demonstrate tangible improvements in security outcomes through integration. The future of AI governance will depend on the ability to connect identity context with policy enforcement, ensuring agents operate within defined boundaries. This deal is a step in the right direction.</p>
+          </article>
+          <article class="archive-item" id="post-38566">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Dark Reading</p>
+            <h3>How SelectQuote Turned Compliance Into Better Access Control</h3>
+            <p>SelectQuote improved access control by addressing hidden risks through Active Directory auditing, demonstrating how governance can enhance security beyond compliance.</p>
+            <p>SelectQuote&#x27;s journey from SOX compliance to better access control shows how governance can drive security improvements. By auditing their Active Directory environment, they uncovered hidden risks and inefficiencies that compliance alone couldn&#x27;t address. This mirrors the need for proactive governance in AI and data access today.</p>
+            <p>The shift from compliance to security wasn&#x27;t accidental. As they gained visibility into permissions and accounts, they realized the same principles apply to modern risks like AI agents and data exposure. What started as a compliance task became a foundation for stronger controls and operational resilience.</p>
+            <p>AI is reshaping identity and data access, and organizations must adapt. SelectQuote&#x27;s experience highlights the importance of continuous monitoring, automated remediation, and clear policies. Visibility into who has access to what is critical for both compliance and security in an AI-driven world.</p>
+            <p>The lesson here is clear: governance isn&#x27;t just about meeting regulations. It&#x27;s about building systems that are secure, efficient, and adaptable. As AI evolves, the same principles that helped SelectQuote will guide organizations toward better security and operational outcomes.</p>
+          </article>
+          <article class="archive-item" id="post-38564">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Dark Reading</p>
+            <h3>AI Auditors Training to Find Governance Proof</h3>
+            <p>AI governance auditors are being trained to evaluate real-world enforcement of AI policies through practical testing and documentation of evidence.</p>
+            <p>The rise of AI governance auditors is no longer a hypothetical. As organizations deploy AI, they face heightened risks and regulatory scrutiny. New laws in Illinois and California are pushing for independent audits, creating a demand for qualified professionals. CAIGA certification addresses this gap by training auditors to evaluate real-world governance enforcement, not just policy.</p>
+            <p>AI systems operate independently, making traditional audit methods insufficient. Auditors must now understand how models are trained, data flows, and how agents interact across systems. This requires a shift from reviewing policies to testing controls and documenting evidence. CAIGA equips auditors with the tools to assess runtime logs, red team findings, and data provenance.</p>
+            <p>Governance is about what should happen, but enforcement is what matters. Many companies can show AI policies but lack proof they work. CAIGA focuses on practical testing, ensuring auditors can validate kill switches, access controls, and incident response. This hands-on approach is critical for meeting regulatory requirements and building trust in AI systems.</p>
+            <p>Training auditors who already trust the system is key. CISOs and compliance leaders should prioritize upskilling internal teams to meet growing demands. While CAIGA is a step in the right direction, it&#x27;s important to validate its practical value through real-world experience. AI is evolving rapidly, and auditors must keep pace with both frameworks and actual system behavior.</p>
+          </article>
           <article class="archive-item" id="post-38423">
             <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on The Hacker News</p>
             <h3>Your Post-Quantum Migration Needs Five Deadlines</h3>

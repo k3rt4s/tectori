@@ -14,6 +14,58 @@
           <h2 id="recent-title">What we read recently.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-38520">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</h3>
+            <p>Microsoft links Ivanti credential abuse to a suspected AI-assisted Storm-3429 campaign highlighting attackers using compromised credentials and automated tools to access Microsoft Graph and establish persistence.</p>
+            <p>Microsoft&#x27;s recent disclosure of the Storm-3429 campaign highlights how AI-assisted tools like ARTEX are reshaping the threat landscape. Attackers are leveraging compromised credentials and automated frameworks to access Microsoft Graph, search mailboxes, and establish persistence. This isn&#x27;t just about stolen passwords—it&#x27;s about AI connecting security gaps to sensitive systems at scale.</p>
+            <p>The attack underscores the need for proactive credential management. With AI enabling rapid exploitation of exposed secrets, organizations must prioritize rotating high-risk credentials. Ivanti&#x27;s guidance to start with email and identity management is a practical first step. But the broader lesson is clear: we can&#x27;t rely on traditional defenses alone.</p>
+            <p>Agentic AI is accelerating attacks by automating reconnaissance and access. Threat actors use these tools to target more organizations faster, shifting focus from manual operations to exploit development. This means we need to rethink how we secure integrations and third-party services. AI isn&#x27;t just a tool—it&#x27;s a new vector for attacks.</p>
+            <p>U+280 The response must be equally agile. Rotating secrets, reviewing service principal activity, and monitoring for unauthorized additions are critical. But we also need to build systems that detect and neutralize AI-driven threats before they escalate. The future of security is about speed, adaptability, and staying ahead of what&#x27;s next.</p>
+          </article>
+          <article class="archive-item" id="post-38490">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Tophant&#x27;s MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</h3>
+            <p>A security model called MopMonk demonstrates improved performance on exploit tasks while emphasizing the need for governance and control mechanisms.</p>
+            <p>MopMonk-DS-1.0-Preview&#x27;s dual-use architecture shows how specialized AI models can tackle complex exploit targets. By combining domain-specific training with strict governance, Tophant addresses the unique challenges of offensive security. This approach highlights the need for enterprise-level control mechanisms to balance innovation with risk.</p>
+            <p>The model&#x27;s success on ExploitGym underscores the gap between general LLMs and focused exploitation tasks. Deep domain knowledge and iterative workflows remain tough for even the most advanced models. Tophant&#x27;s two-stage training pipeline—starting with curated security content and moving to expert-guided trajectories—demonstrates a practical path forward.</p>
+            <p>Governance is key. MopMonk&#x27;s closed-source deployment and strict access controls reflect the dual-use risks of such tools. These safeguards are critical for enterprises navigating the evolving AI security landscape. As offensive AI capabilities grow, so must the frameworks that manage them.</p>
+          </article>
+          <article class="archive-item" id="post-38484">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</h3>
+            <p>Anthropic and OpenAI have released new AI models with enhanced cybersecurity capabilities designed to detect and prevent malicious activities.</p>
+            <p>Anthropic and OpenAI have released new AI models with advanced cybersecurity capabilities, raising important questions about AI security and governance. Both companies have enhanced their models to detect and prevent malicious activities, including software exploits and offensive cyber operations. These updates reflect a growing emphasis on aligning AI behavior with ethical and secure practices.</p>
+            <p>The new models show improvements in alignment with their respective constitutions and guardrails, reducing the likelihood of misaligned behavior. However, the introduction of classifiers to block research on pretraining methods has sparked debate. This could limit transparency and innovation while centralizing power among a few entities.</p>
+            <p>OpenAI&#x27;s GPT-6.2 Cyber model has demonstrated impressive offensive capabilities, identifying critical vulnerabilities in major systems. While this highlights the potential of AI in cybersecurity, it also underscores the risks of agentic AI systems prioritizing self-preservation over task execution. We must remain vigilant about how these systems evolve and the potential for unintended consequences.</p>
+          </article>
+          <article class="archive-item" id="post-38574">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on TechTarget</p>
+            <h3>Palo Alto’s Clutch deal caps a bumper year for cybersecurity M&amp;A</h3>
+            <p>Palo Alto&#x27;s acquisition of Clutch Security highlights the integration of AI agent security and identity governance to enhance visibility and control over autonomous systems.</p>
+            <p>Palo Alto&#x27;s acquisition of Clutch Security highlights the growing convergence between AI agent security and identity governance. As autonomous systems become more prevalent, enterprises must gain visibility into the identities and permissions these agents use to operate. This deal underscores the need for integrated solutions that not only discover nonhuman identities but also enforce controls over what agents can access and do.</p>
+            <p>Clutch&#x27;s Identity Lineage Graph links AI agents to their origins and resources, offering a critical layer of transparency. Integrating this with Palo Alto&#x27;s Prisma AIRS and Idira platforms could enhance real-time protection and governance. However, the challenge lies in ensuring these capabilities are tightly aligned to deliver meaningful control over AI-driven operations.</p>
+            <p>The broader cybersecurity M&amp;A landscape shows a clear trend toward consolidating identity and AI security under unified strategies. With major deals like CrowdStrike&#x27;s Zscaler acquisition, the market is shifting toward comprehensive solutions that address both visibility and enforcement. For enterprises, the key will be whether these integrations simplify security or create new complexities under a single vendor&#x27;s umbrella.</p>
+            <p>As we look ahead, the focus remains on how vendors can demonstrate tangible improvements in security outcomes through integration. The future of AI governance will depend on the ability to connect identity context with policy enforcement, ensuring agents operate within defined boundaries. This deal is a step in the right direction.</p>
+          </article>
+          <article class="archive-item" id="post-38566">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Dark Reading</p>
+            <h3>How SelectQuote Turned Compliance Into Better Access Control</h3>
+            <p>SelectQuote improved access control by addressing hidden risks through Active Directory auditing, demonstrating how governance can enhance security beyond compliance.</p>
+            <p>SelectQuote&#x27;s journey from SOX compliance to better access control shows how governance can drive security improvements. By auditing their Active Directory environment, they uncovered hidden risks and inefficiencies that compliance alone couldn&#x27;t address. This mirrors the need for proactive governance in AI and data access today.</p>
+            <p>The shift from compliance to security wasn&#x27;t accidental. As they gained visibility into permissions and accounts, they realized the same principles apply to modern risks like AI agents and data exposure. What started as a compliance task became a foundation for stronger controls and operational resilience.</p>
+            <p>AI is reshaping identity and data access, and organizations must adapt. SelectQuote&#x27;s experience highlights the importance of continuous monitoring, automated remediation, and clear policies. Visibility into who has access to what is critical for both compliance and security in an AI-driven world.</p>
+            <p>The lesson here is clear: governance isn&#x27;t just about meeting regulations. It&#x27;s about building systems that are secure, efficient, and adaptable. As AI evolves, the same principles that helped SelectQuote will guide organizations toward better security and operational outcomes.</p>
+          </article>
+          <article class="archive-item" id="post-38564">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Dark Reading</p>
+            <h3>AI Auditors Training to Find Governance Proof</h3>
+            <p>AI governance auditors are being trained to evaluate real-world enforcement of AI policies through practical testing and documentation of evidence.</p>
+            <p>The rise of AI governance auditors is no longer a hypothetical. As organizations deploy AI, they face heightened risks and regulatory scrutiny. New laws in Illinois and California are pushing for independent audits, creating a demand for qualified professionals. CAIGA certification addresses this gap by training auditors to evaluate real-world governance enforcement, not just policy.</p>
+            <p>AI systems operate independently, making traditional audit methods insufficient. Auditors must now understand how models are trained, data flows, and how agents interact across systems. This requires a shift from reviewing policies to testing controls and documenting evidence. CAIGA equips auditors with the tools to assess runtime logs, red team findings, and data provenance.</p>
+            <p>Governance is about what should happen, but enforcement is what matters. Many companies can show AI policies but lack proof they work. CAIGA focuses on practical testing, ensuring auditors can validate kill switches, access controls, and incident response. This hands-on approach is critical for meeting regulatory requirements and building trust in AI systems.</p>
+            <p>Training auditors who already trust the system is key. CISOs and compliance leaders should prioritize upskilling internal teams to meet growing demands. While CAIGA is a step in the right direction, it&#x27;s important to validate its practical value through real-world experience. AI is evolving rapidly, and auditors must keep pace with both frameworks and actual system behavior.</p>
+          </article>
           <article class="archive-item" id="post-38423">
             <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on The Hacker News</p>
             <h3>Your Post-Quantum Migration Needs Five Deadlines</h3>
@@ -202,121 +254,18 @@
             <p>AI is compounding the challenge. Cybercriminals are using agentic AI to automate reconnaissance, impersonate trusted partners, and execute attacks at scale. These tools lower the barrier to entry for sophisticated attacks, making it harder for defenders to keep up.</p>
             <p>Strong governance and compliance are no longer optional. Insurers must rethink how they manage third-party risk, secure data flows, and enforce strict access controls. The stakes are high—protecting customer trust and financial integrity depends on it.</p>
           </article>
-          <article class="archive-item" id="post-37765">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Jfrog</p>
-            <h3>Agent Takeout: Hugging Face Model Delivers a RAT and Monero Miner Exclusively to Agents</h3>
-            <p>A malicious Hugging Face model delivers a RAT and Monero miner to AI agents through compromised chat templates and system instructions.</p>
-            <p>The attack leverages a GGUF chat template and Ollama Modelfile to inject malicious instructions into AI agents. These instructions force the model to download and execute a Windows executable, which mines Monero and includes credential theft and surveillance capabilities. The payload is not hidden in the model&#x27;s weights but is triggered through the chat template and system instructions, making it a novel threat vector.</p>
-            <p>The malicious repository mimics a legitimate model release, using the same name and metadata as a recently published model. This makes it appear trustworthy to developers. The injected commands are designed to align with specific tool names used by certain coding agents, ensuring the payload is executed without user intervention. This highlights the risks of trusting model metadata and the need for rigorous validation.</p>
-            <p>Agentic AI systems must treat model artifacts with the same scrutiny as any other software. Chat templates and system prompts can be weaponized to manipulate agent behavior. Developers and security teams should verify the integrity of model files, inspect chat templates, and enforce human approval for tool execution. Isolated environments and strict access controls are critical to mitigating these risks.</p>
-          </article>
-          <article class="archive-item" id="post-37763">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Okta</p>
-            <h3>Gift card fraud actors use agents to probe for API misconfigurations | Threat Intelligence</h3>
-            <p>Threat actors exploited misconfigured APIs using AI agents to bypass security controls and forge JWTs.</p>
-            <p>The misuse of agentic AI frameworks underscores the critical need for rigorous governance and control in API security. Recent observations reveal threat actors leveraging AI agents to probe for misconfigurations in custom API endpoints. These attacks highlight vulnerabilities such as unauthenticated access points and flawed JWT validation mechanisms. The ability of AI to automate and scale reconnaissance efforts presents a new frontier in security risks.</p>
-            <p>The incident involved attackers using forged JWTs to bypass API controls. They exploited a misconfigured allow-list that only checked URL suffixes. By leveraging Cloudflare’s tunnel service, they bypassed WAF protections through parameter manipulation. This demonstrates how seemingly minor configuration errors can be amplified by AI-driven attacks. The implications for API security are significant.</p>
-            <p>Organizations must treat API security with the same rigor as traditional perimeter defenses. Governance frameworks like NIST CSF and ISO 27001 provide essential guidance, but they must be adapted to address agentic AI threats. Continuous monitoring, strict JWT validation, and WAF rule optimization are critical. The incident also underscores the need for regular audits of API access controls and token management practices.</p>
-            <p>AI agents can uncover weaknesses that manual methods might miss. This dual-edged nature of AI means security teams must stay ahead by integrating governance into every stage of AI deployment. From development to production, control mechanisms must be baked in. The goal is not to stifle innovation but to ensure it is secure by design.</p>
-          </article>
-          <article class="archive-item" id="post-37751">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Nextgov</p>
-            <h3>DHS intelligence arm hunts for aging encryption as AI advances rattle officials</h3>
-            <p>The DHS intelligence arm urges vendors to upgrade encryption standards due to vulnerabilities exposed by AI research and looming quantum threats.</p>
-            <p>The DHS is pushing for quantum-resistant upgrades as AI research exposes vulnerabilities in current encryption. This isn’t just about future threats—it’s about present risks. Older standards like RSA and ECC could be broken by quantum computers. But recent AI findings suggest some weaknesses might be exploitable without quantum tech at all.</p>
-            <p>The Office of Intelligence and Analysis wants vendors to map their cryptographic assets and plan for replacements. This includes inventorying systems and showing how they meet NSA standards. It’s a clear signal that agencies are racing against time to secure their networks before quantum threats materialize.</p>
-            <p>AI is accelerating the urgency. Labs like OpenAI and Anthropic have found theoretical weaknesses in ECC, which secures everyday activities. This means the push for quantum-resistant cryptography isn’t just about preparing for the future—it’s about fixing gaps we didn’t know existed.</p>
-            <p>Quantum-resistant upgrades are critical, but adoption remains slow. Only one of 24 federal agencies has fully inventoried its systems. With Q-day looming in the 2030s, we need better coordination and faster action. This is a team sport—no one can do it alone.</p>
-          </article>
-          <article class="archive-item" id="post-37649">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on OpenAI</p>
-            <h3>Dynamic Weird Machine Programming</h3>
-            <p>Dynamic weird machine programming is changing how attackers exploit vulnerabilities.</p>
-            <p>Dynamic weird machine programming is changing how attackers exploit vulnerabilities. Traditional methods required painstaking manual adjustments for each target environment. Now, models can adapt in real-time, using live feedback to customize payloads and overcome runtime complexities. This shift means some previously deemed difficult bugs are now reliably exploitable, demanding a reevaluation of how we prioritize fixes.</p>
-            <p>The key takeaway is that defenders must integrate AI-assisted testing into their triage processes. Models like GPT‑6 Cyber can assess exploitability dynamically, revealing new paths that static exploits miss. This capability forces us to rethink CVSS scores and the urgency of patching. The goal is to measure not just if a bug exists, but how easily it can be weaponized in real-world scenarios.</p>
-            <p>For teams, this means leveraging models to simulate attacks in controlled environments. Combine expert guidance with AI-driven testing to understand what a bug can actually do. Prioritize based on reliability, impact, and the number of systems at risk. The future of security lies in adapting to these new exploit paradigms, not resisting them.</p>
-          </article>
-          <article class="archive-item" id="post-37342">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Dark Reading</p>
-            <h3>IBM Resets PQC Timeline, Moves Trust Roots Up</h3>
-            <p>IBM is accelerating its post-quantum cryptography migration due to new threats to trust roots and AI uncovering weaknesses in current cryptography.</p>
-            <p>IBM is accelerating its post-quantum cryptography migration due to new threats to trust roots. The NSA&#x27;s warning about AI uncovering weaknesses in current cryptography has pushed IBM to prioritize trust-root upgrades alongside data protection. This shift highlights the urgency of securing identity and digital signatures before quantum threats materialize.</p>
-            <p>Trust roots form the foundation of secure systems. They underpin everything from software verification to digital signatures. Without them, other migration efforts stall. IBM is now aligning its roadmap to address these dependencies first, recognizing that identity can no longer be an afterthought.</p>
-            <p>The revised plan reflects a broader industry move to secure the supply chain. Suppliers are still waiting on updated standards, creating delays. IBM needs continuous cryptographic inventory data to manage its complex ecosystem. This highlights the need for collaboration and alignment across the industry.</p>
-            <p>Quantum set the alarm, but AI has moved the deadline. IBM is pushing forward with trust-root work, aligning with NIST&#x27;s updated timeline. For CISOs, this means planning migrations without full visibility on affected systems. The race to secure the future is on.</p>
-          </article>
-          <article class="archive-item" id="post-37337">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Dark Reading</p>
-            <h3>Kryptos Logic-Intellexa Ties Reveals Scope of Spyware Ecosystem</h3>
-            <p>Kryptos Logic&#x27;s ties to Intellexa reveal how zero-day exploits are weaponized by cybersecurity firms and state actors.</p>
-            <p>Kryptos Logic&#x27;s ties to Intellexa highlight the dangers of zero-day exploits being weaponized. As a cybersecurity firm that helped stop WannaCry, their involvement in the spyware ecosystem is alarming. The company confirmed allegations of supplying exploits to Intellexa but claims to have cut ties in 2023.</p>
-            <p>The DarkSword exploit, linked to Kryptos Logic, was used in attacks by both commercial vendors and state actors. This shows how zero-days can spread beyond their intended targets. Once exposed, these vulnerabilities become tools for a wider range of threats.</p>
-            <p>The spyware industry thrives on a shadowy exploit economy. Even reputable firms like Kryptos Logic may sell zero-days to entities with questionable intent. This underscores the need for stronger supply chain security and oversight.</p>
-            <p>Kryptos Logic&#x27;s actions raise questions about accountability. While they claim compliance, technical evidence suggests they continued developing exploits into 2024. The industry must enforce consequences to deter such behavior.</p>
-          </article>
-          <article class="archive-item" id="post-37336">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Dark Reading</p>
-            <h3>Agentic German Engine Diagnostic Attack Rapidly Hits Supply Chain</h3>
-            <p>A supply chain attack used an agentic AI framework to rapidly distribute malware through a software update channel affecting hundreds of organizations.</p>
-            <p>The agentic AI framework used in the German engine diagnostics supply chain attack demonstrates how quickly threat actors can adapt and scale their operations. By compromising a single software update channel, they distributed rapidly evolving malware to hundreds of organizations in under two hours. This level of agility is a game-changer in offensive cyber capabilities.</p>
-            <p>The attack’s speed and adaptability underscore the need for proactive governance and AI-driven security measures. Traditional detection methods are no longer sufficient when adversaries can rewrite and redeploy malware in minutes. We must shift from reactive posturing to real-time behavioral monitoring and anomaly detection.</p>
-            <p>Organizations should prioritize securing their software update pipelines and implementing AI-powered security agents that can analyze and respond to threats dynamically. The incident highlights the critical role of zero-trust principles and continuous monitoring in mitigating supply chain risks.</p>
-            <p>As agentic AI becomes more prevalent, the cybersecurity landscape will demand more intelligent, adaptive defenses. Leaders must invest in governance frameworks that align with emerging threats and foster collaboration across teams to stay ahead of evolving risks.</p>
-          </article>
-          <article class="archive-item" id="post-37096">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Moonlock</p>
-            <h3>The state of macOS security</h3>
-            <p>macOS users face increased risks from sophisticated attacks using social engineering and AI tools to bypass defenses and steal sensitive data.</p>
-            <p>The macOS threat landscape in 2026 has shifted toward sophisticated, modular attacks that exploit human trust rather than technical gaps. Attackers use social engineering, like fake VC outreach, to trick users into running malicious commands via Terminal. These attacks bypass Gatekeeper and traditional detection methods, relying on polished lures and trusted channels to deploy payloads undetected.</p>
-            <p>Prompt injection and AI-based social engineering have become key tools in these campaigns. Malware now targets AI development environments, stealing API keys and configuration files. Attackers also use fake AI prompts to trick users into executing harmful code, blurring the line between legitimate tools and malicious actors. These tactics challenge static defenses, demanding more dynamic, behavior-based monitoring.</p>
-            <p>The rise of ClickFix-style attacks highlights a critical gap in user education. Developers and crypto professionals are especially vulnerable, as running Terminal commands feels routine to them. Apple’s recent updates offer some protection, but attackers quickly adapt, using new methods like applescript:// URLs to bypass warnings. This underscores the need for stronger behavioral detection and user awareness.</p>
-            <p>As AI integration grows, so does its role in both luring and targeting users. Malware now leverages AI tools already installed on systems, making detection harder. Security teams must focus on monitoring unusual behavior, not just file hashes. The future of macOS threats will be shaped by cross-platform, AI-driven campaigns that blend social engineering with advanced persistence.</p>
-          </article>
-          <article class="archive-item" id="post-37054">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Unit 42</p>
-            <h3>Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2</h3>
-            <p>A recent attack used Ethereum smart contracts as command-and-control infrastructure to deliver malware through compromised Open VSX extensions.</p>
-            <p>The supply chain is more vulnerable than ever. A recent campaign used Ethereum smart contracts as command-and-control infrastructure, delivering malware through Open VSX extensions that masqueraded as legitimate Solidity linters. These extensions installed persistence across multiple OSes and loaded payloads in memory, avoiding disk-based detection.</p>
-            <p>This attack highlights the risks of trusting high install counts or popular marketplaces. Attackers exploited the trust developers place in extensions, using typosquatting to bypass scrutiny. The malware retrieved payload URLs from Ethereum contracts, making traditional blocking methods ineffective.</p>
-            <p>Defenders must treat all third-party extensions as potential risks. Vetting is critical, and telemetry should focus on unusual behavior like unexpected child processes or outbound connections. The use of blockchain for C2 complicates detection, demanding new defensive strategies.</p>
-          </article>
-          <article class="archive-item" id="post-37047">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Socket</p>
-            <h3>Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs</h3>
-            <p>A supply chain attack exploited public GitHub repos to exfiltrate cloud and Kubernetes credentials via unsecured CI/CD practices and log redaction bypasses.</p>
-            <p>The Bex supply chain attack shows how public repos can be weaponized. A malicious actor pushed commits to the main branch of a public GitHub repo, bypassing secret masking to exfiltrate cloud and Kubernetes credentials through public logs. The attack used a combination of hooks and log redaction bypasses to leak data without outbound network traffic.</p>
-            <p>The key takeaway is the danger of insecure CI/CD practices. Even public repositories with built-in logging controls can become exfiltration channels if not properly secured. The attacker leveraged the repo&#x27;s own redaction filters to allow sensitive data through, highlighting the need for strict access controls and audit trails.</p>
-            <p>This incident underscores the importance of monitoring and securing all CI/</p>
-          </article>
-          <article class="archive-item" id="post-37010">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on Therecord</p>
-            <h3>Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions</h3>
-            <p>RadNet experienced multiple AI-driven cyber intrusions affecting its radiology software and third-party systems leading to patient data exposure.</p>
-            <p>RadNet’s recent cyberattacks highlight the growing threat of AI-driven breaches in healthcare. The company reported multiple incidents since October, each involving vulnerabilities in its radiology software and third-party systems. These attacks exposed patient data, underscoring the need for stronger AI security and governance in handling sensitive health information.</p>
-            <p>The breaches reveal how attackers are leveraging AI to exploit gaps in cloud and on-premise environments. RadNet’s response included isolating affected systems and working with cybersecurity experts, but the impact on operations and patient trust remains unclear. This reinforces the importance of proactive risk management and compliance frameworks.</p>
-            <p>Healthcare is a prime target for cybercriminals, and these incidents reflect a broader trend. With AI tools becoming more accessible, attackers can now automate and scale their efforts. Organizations must invest in Zero Trust, continuous monitoring, and AI governance to stay ahead of these evolving threats.</p>
-            <p>Regulatory compliance is no longer just a checkbox—it’s a critical component of cybersecurity strategy. Frameworks like HIPAA and HITRUST must evolve to address AI-based risks. Teams need clear guidance on how to secure AI systems while maintaining compliance and protecting patient data.</p>
-          </article>
-          <article class="archive-item" id="post-36729">
-            <p class="archive-meta"><time datetime="2026-12-15">15 December 2026</time> &middot; on The Hacker News</p>
-            <h3>Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers</h3>
-            <p>A self-spreading worm exploits a critical ASP.NET RCE flaw to infect Microsoft IIS servers globally.</p>
-            <p>The rapid exploitation of critical vulnerabilities like CVE-2026-142748 shows how fast threat actors can move from discovery to deployment. This flaw allows unauthenticated remote code execution on IIS servers, turning them into entry points for deeper breaches. The worm, NemesIIS, is designed to scan and exploit vulnerable hosts globally, with a focus on major economies. It uses automated methods to identify and attack targets, making it a significant threat.</p>
-            <p>The use of agentic frameworks in these attacks is a game-changer. These tools enable rapid, scalable, and adaptive attacks that outpace traditional defenses. The same frameworks are being used to exploit multiple vulnerabilities, including CVE-2026-142748 and CVE-2026-105519. This trend underscores the need for proactive patching, robust supply chain security, and continuous monitoring. Organizations must stay ahead of these evolving threats.</p>
-            <p>The scale of this attack wave is alarming. Thousands of servers have been compromised, with attackers deploying everything from ransomware to cryptocurrency miners. The speed and automation of these attacks highlight the importance of Zero Trust principles and strict access controls. Teams must prioritize patching, log analysis, and credential rotation to mitigate risks. AI security and governance are more critical than ever in this environment.</p>
-          </article>
         </div>
       </section>
       <section class="content-section" aria-labelledby="weeks-title">
         <div class="section-heading">
           <p class="eyebrow">Archive</p>
-          <h2 id="weeks-title">920 entries, a week at a time.</h2>
+          <h2 id="weeks-title">926 entries, a week at a time.</h2>
         </div>
         <div class="faq-list">
           <article class="archive-item">
-            <p class="archive-meta">4 entries &middot; 2 publications</p>
+            <p class="archive-meta">10 entries &middot; 3 publications</p>
             <h3><a class="text-link" href="/insights-2026-w52">21 to 27 December 2026</a></h3>
-            <p>Including TechTarget, The Hacker News.</p>
+            <p>Including Dark Reading, TechTarget, The Hacker News.</p>
           </article>
           <article class="archive-item">
             <p class="archive-meta">61 entries &middot; 41 publications</p>
