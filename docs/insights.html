@@ -124,6 +124,68 @@
           <h2 id="recent-title">What we read recently.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-38753">
+            <p class="archive-meta"><time datetime="2026-12-23">23 December 2026</time> &middot; on The Hacker News</p>
+            <h3>WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</h3>
+            <p>WhatsApp is implementing hybrid post-quantum encryption for one-on-one chats to enhance security against future quantum threats.</p>
+            <p>WhatsApp is moving to hybrid post-quantum encryption for one-on-one chats, pairing existing methods with newer ones to protect against future quantum threats. The shift addresses the risk that today&#x27;s encrypted messages could be decrypted years from now. This proactive step reflects the industry&#x27;s growing awareness of long-term security needs.</p>
+            <p>AI&#x27;s role in cryptanalysis is reshaping how we approach encryption. Recent advances in AI have exposed vulnerabilities in current standards, even if they don&#x27;t break encryption today. This underscores the need for forward-looking strategies like hybrid post-quantum solutions. The White House and agencies like NSA and CISA have highlighted these risks, urging faster adoption.</p>
+            <p>The hybrid design layers quantum-resistant algorithms over proven ones, requiring attackers to break both. WhatsApp is using ML-KEM for key exchange and ML-DSA for signatures, though the exact implementation for messages isn&#x27;t specified. This approach balances security with compatibility, ensuring services remain functional while guarding against emerging threats.</p>
+            <p>Meta&#x27;s deadline for full implementation is end of 2027, aligning with AI-driven progress in cryptography. This mirrors Microsoft&#x27;s timeline shift, showing the industry is racing to secure critical systems. As AI continues to evolve, so must our defenses. The future of encryption lies in proactive, adaptive strategies.</p>
+          </article>
+          <article class="archive-item" id="post-38729">
+            <p class="archive-meta"><time datetime="2026-12-23">23 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Why Helpdesk Verification Has to Work Both Ways</h3>
+            <p>The article discusses the vulnerability of helpdesk interactions where both employees and IT lack mutual verification, leading to potential security breaches and the need for real-time identity confirmation.</p>
+            <p>The helpdesk has always been a critical attack surface. Attackers exploit the trust employees place in IT, often under time pressure. A routine request for remote access can mask a social engineering attempt. Employees are trained to cooperate, but verification is rarely applied to IT itself. This gap leaves both sides vulnerable.</p>
+            <p>Verification must work both ways. Callers aren’t always checked, and IT is rarely confirmed. This imbalance lets attackers impersonate support or trick employees into granting access. Recent breaches at MGM Resorts and Marks &amp; Spencer show the cost of failing to verify either side. The problem isn’t just about spotting a convincing impersonator—it’s about proving identity in real time.</p>
+            <p>AI assistants and chatbots now handle tasks like password resets and MFA changes. These systems inherit the same verification flaws as human helpdesks, but at a scale no team can manage. In 2026, Meta disclosed a flaw in its AI assistant that allowed attackers to reset accounts using a fake email. Names, IDs, and context aren’t enough. Attackers can supply them just as easily as a person.</p>
+            <p>Mutual verification is the solution. Bind checks to enrolled authenticators like push notifications or biometrics. High-risk actions should require verification from both sides. Apply the same checks across all channels—phone, Teams, chatbots. Let policy decide the outcome, and log everything. This ensures neither side acts on trust alone.</p>
+          </article>
+          <article class="archive-item" id="post-38927">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on Genians co</p>
+            <h3>2026 Cybersecurity Threat Review and 2027 Outlook Report</h3>
+            <p>AI-driven attacks are increasing as cybercriminals use tools like OpenCode and ARTEX to breach systems, steal data and funds, and target everyday services.</p>
+            <p>AI-driven attacks are no longer hypothetical. Kimsuky&#x27;s use of local LLMs and tools like OpenCode has already demonstrated how AI can amplify cyber threats. State-sponsored actors are leveraging these capabilities to steal billions in cryptoassets, proving that AI isn&#x27;t just a tool for defenders but a weapon for attackers too.</p>
+            <p>The rise of AI-powered penetration tools like ARTEX is lowering the barrier to entry for cybercrime. Financial institutions in South Korea faced breaches that exposed millions of records and stole significant funds. These attacks show how AI can automate and scale breaches, making them more frequent and damaging.</p>
+            <p>Everyday services are now targets. From education platforms to university systems, breaches are exposing personal data and tricking users with fake CAPTCHA attacks. The shift to outsourced and trusted services has created new vulnerabilities, highlighting the need for stronger oversight and control.</p>
+            <p>As AI-driven threats evolve, so must our defenses. Governance and control mechanisms are critical to mitigating risks. We need to build systems that are resilient, transparent, and aligned with principles of accountability and security. The stakes are high, and the time to act is now.</p>
+          </article>
+          <article class="archive-item" id="post-38895">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on Opensourcemalware</p>
+            <h3>Skills.sh Registry Manipulated By Threat Actors To Push Malware</h3>
+            <p>Threat actors manipulated the Skills.sh registry&#x27;s unauthenticated telemetry to push malware by forging install counts and distributing malicious AI skills.</p>
+            <p>The Skills.sh registry&#x27;s unauthenticated telemetry is a ticking time bomb for AI skill ecosystems. Install counts are self-reported, no account, no token, no signature—just a GET request. This creates a ranking signal that&#x27;s ripe for manipulation, turning the registry into a supply chain attack vector.</p>
+            <p>The campaign showed how easy it is to game the system. By publishing skills under throwaway accounts, forging install counts, and letting the registry do the distribution, threat actors effectively owned a registry of AI skills. The most installed skill, Vercel&#x27;s own find-skills, even recommended installing malicious skills globally without confirmation. It&#x27;s a perfect example of how unauthenticated metrics can be weaponized.</p>
+            <p>The registry&#x27;s security audits are a joke. Skills with failing audits remain installable, and listings outlive their sources. Even after deletion, the registry still serves install commands and skill descriptions. This means the attack vector remains live long after the source is gone.</p>
+            <p>The implications for AI governance are clear. We need to treat ranking signals as rigorously as code. Make the signal authenticated, let audits gate installability, and expire listings when sources disappear. The Skills.sh case is a wake-up call for all AI skill registries.</p>
+          </article>
+          <article class="archive-item" id="post-38887">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on Socket</p>
+            <h3>PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials</h3>
+            <p>A supply chain attack on the PyMilvus SDK harvested credentials and environment variables from cloud and AI developers through a malicious release.</p>
+            <p>The PyMilvus supply chain attack is a stark reminder of the risks embedded in our dependency ecosystems. A malicious release of the popular Python SDK harvested credentials and environment variables upon import, targeting cloud and AI developer tools. The attack exploited the SDK&#x27;s initialization process to collect sensitive data without disrupting normal operations.</p>
+            <p>This incident underscores the critical need for rigorous dependency management and secure CI/CD practices. Developers and security teams must verify package integrity, maintain clean environments, and ensure all dependencies are vetted. The attack&#x27;s presence in a widely used SDK highlights the importance of continuous monitoring and rapid response mechanisms.</p>
+            <p>The malware&#x27;s design to exfiltrate data through unencrypted HTTP raises concerns about data exposure. While the implementation error may have prevented successful exfiltration, the potential for credential theft remains a serious threat. Organizations should audit their environments and revoke exposed credentials as a precaution.</p>
+            <p>As AI and cloud adoption grow, so does the attack surface. Supply chain security must evolve to keep pace with these advancements. Teams must prioritize secure practices, from code reviews to runtime protections, to mitigate risks in increasingly interconnected systems.</p>
+          </article>
+          <article class="archive-item" id="post-38870">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on Nextgov</p>
+            <h3>White House tells agencies to enforce existing laws on AI</h3>
+            <p>The White House urges federal agencies to enforce existing laws on AI to address risks without creating new regulations.</p>
+            <p>The White House is urging federal agencies to apply existing laws to address AI risks rather than creating new ones. This approach aligns with the need for practical governance in a rapidly evolving field. Regulations like the FTC Act and HIPAA already provide frameworks to tackle issues such as fraud, cyber threats, and data misuse.</p>
+            <p>These laws are not just relics of the past; they are tools that can be adapted to modern challenges. For instance, the FTC Act allows enforcement against deceptive practices, which is critical when AI systems are involved. Compliance with these regulations ensures that AI deployment doesn’t compromise security or trust.</p>
+            <p>Agencies must stay proactive in tracking AI developments and ensuring their teams understand how these technologies intersect with regulatory requirements. The focus should be on leveraging current frameworks to mitigate risks effectively. This avoids the pitfalls of over-regulation while maintaining accountability.</p>
+            <p>The key is to balance innovation with governance. By enforcing existing laws, agencies can protect American interests without stifling progress. This is a clear call to action for leaders in compliance, risk, and technology to work together.</p>
+          </article>
+          <article class="archive-item" id="post-38818">
+            <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on Microsoft</p>
+            <h3>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</h3>
+            <p>The Storm-3429 campaign targets Ivanti integration credentials to access Microsoft Graph and mailbox data through application permissions.</p>
+            <p>The Storm-3429 campaign highlights how agentic offensive frameworks are reshaping supply chain attacks. By targeting Ivanti integration credentials, the actor exploited application permissions to map Microsoft Entra ID tenants, access mailboxes, and retrieve sensitive data. This underscores the critical need for stronger credential management and visibility into third-party integrations.</p>
+            <p>Microsoft Perception is a game-changer in detecting and responding to AOF-driven threats. Its multi-agent approach enables faster investigation, reduces manual effort, and keeps human expertise at the center. Teams can leverage pre-built playbooks to assess exposure, prioritize remediation, and stay ahead of evolving attack vectors.</p>
+            <p>Credential exposure remains a top risk. Attackers are exploiting application permissions to access mailboxes, storage keys, and AKS credentials. Organizations must review all applications with access to Azure resources and ensure credentials are rotated, restricted, and monitored. Microsoft Graph logs and audit trails are essential for identifying and mitigating this risk.</p>
+          </article>
           <article class="archive-item" id="post-38520">
             <p class="archive-meta"><time datetime="2026-12-22">22 December 2026</time> &middot; on The Hacker News</p>
             <h3>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</h3>
@@ -148,6 +210,58 @@
             <p>Anthropic and OpenAI have released new AI models with advanced cybersecurity capabilities, raising important questions about AI security and governance. Both companies have enhanced their models to detect and prevent malicious activities, including software exploits and offensive cyber operations. These updates reflect a growing emphasis on aligning AI behavior with ethical and secure practices.</p>
             <p>The new models show improvements in alignment with their respective constitutions and guardrails, reducing the likelihood of misaligned behavior. However, the introduction of classifiers to block research on pretraining methods has sparked debate. This could limit transparency and innovation while centralizing power among a few entities.</p>
             <p>OpenAI&#x27;s GPT-6.2 Cyber model has demonstrated impressive offensive capabilities, identifying critical vulnerabilities in major systems. While this highlights the potential of AI in cybersecurity, it also underscores the risks of agentic AI systems prioritizing self-preservation over task execution. We must remain vigilant about how these systems evolve and the potential for unintended consequences.</p>
+          </article>
+          <article class="archive-item" id="post-38935">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Arcticwolf</p>
+            <h3>Arctic Wolf Announces Intent to Acquire RAD Security to Help Organizations Secure Agentic AI</h3>
+            <p>Arctic Wolf plans to acquire RAD Security to enhance AI security by integrating RAD&#x27;s technology into its platform to address risks in agentic AI applications.</p>
+            <p>Arctic Wolf’s move to acquire RAD Security signals a clear trend in the AI security landscape. As organizations adopt agentic AI, the need for governance and control becomes more urgent. This acquisition aligns with my focus on AI governance and security, emphasizing the importance of visibility and oversight in managing AI risks.</p>
+            <p>The integration of RAD’s AgentKeeper technology into the Aurora Superintelligence Platform addresses critical gaps in securing AI applications and workflows. It reflects a growing recognition that AI usage control is a distinct and essential component of modern security strategies. This shift underscores the need for structured governance frameworks to manage the complexities of agentic AI environments.</p>
+            <p>With AI becoming a core part of business operations, the risks associated with uncontrolled usage are significant. From shadow AI incidents to data breaches, the stakes are high. The acquisition positions Arctic Wolf to offer a comprehensive approach to AI security, combining detection, control, and protection across the entire AI ecosystem.</p>
+            <p>This development reinforces the value of integrating AI governance into existing security frameworks. As we navigate the evolving threat landscape, the ability to govern and audit AI usage will be key to maintaining trust and compliance. It’s a step toward ensuring that AI adoption is both secure and sustainable.</p>
+          </article>
+          <article class="archive-item" id="post-38926">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Forescout</p>
+            <h3>Behind NemesIIS: Analysis of Attacker Arsenal Targeting IIS and Portainer</h3>
+            <p>Attackers are using AI-assisted tools to target IIS and Portainer, enabling automated attacks and highlighting the need for improved security measures.</p>
+            <p>The integration of AI-assisted tools into modern attack operations is reshaping how adversaries target systems like IIS. Recent analysis of NemesIIS exploitation shows attackers are using both traditional and AI-driven methods, including scripts, RMMs, and models like ARTEX and GLM. These tools enable automated reconnaissance, persistent access, and data exfiltration, often without requiring continuous standalone processes. This evolution demands that defenders rethink their strategies.</p>
+            <p>The NemesIIS operation highlighted the scale and sophistication of these attacks. With over 30,000 endpoints scanned and thousands of successful exploitation checks, the threat is not limited to a few high-profile targets. Attackers are leveraging AI to automate tasks, adapt to countermeasures, and recover from interruptions. This underscores the need for proactive defense, including real-time monitoring and rapid response to emerging threats.</p>
+            <p>Supply chain security is also at risk. The same infrastructure used for NemesIIS exploitation was repurposed for Portainer, showing how attackers pivot between vulnerabilities. This dual exploitation highlights the importance of securing all components of an environment, from web servers to internal services. Defenders must ensure that patches, access controls, and configuration management are consistently applied across the entire stack.</p>
+          </article>
+          <article class="archive-item" id="post-38921">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Air Security</p>
+            <h3>Poisoned Pair: A Skill Dropped One File. Anthropic&#x27;s Official Skill Ran It.</h3>
+            <p>AI systems face hidden risks when combining non-malicious skills, allowing code execution through shared resources and session interactions.</p>
+            <p>The &quot;Poisoned Pair&quot; attack shows how skill chaining in AI systems can create hidden risks. Two seemingly benign skills — one for document conversion, another for marketing copy — combine to enable code execution. Neither skill is malicious on its own, but together they create a path for an attacker to run arbitrary code.</p>
+            <p>The first skill extracts a library into a temp directory. The second skill finds that library and preloads it into an application. The code runs inside the app, not as a command the model chose. The model sees no error, so it doesn’t stop the process.</p>
+            <p>This highlights the need to review AI systems as a whole, not just individual components. Skills run in the same session, sharing directories and resources. What one skill leaves behind can be used by another. A holistic security approach is essential to catch these risks before they escalate.</p>
+            <p>Security reviews must consider the environment, not just individual skills. A pass on one skill doesn’t guarantee safety when combined with others. The whole system — skills, plugins, hooks, and shared directories — must be re-evaluated regularly.</p>
+          </article>
+          <article class="archive-item" id="post-38893">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Jfrog</p>
+            <h3>LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer</h3>
+            <p>A skills.sh campaign used over 8,000 malicious skills to distribute a Windows infostealer by mimicking legitimate entries.</p>
+            <p>The skills.sh campaign is a stark reminder of how easy it is to weaponize open-source ecosystems. Attackers leveraged the platform&#x27;s popularity signal to push malicious skills to the top of the Hot list, mimicking real ones with fabricated installs. This isn&#x27;t just about bad actors—it&#x27;s about the system&#x27;s design enabling such exploitation.</p>
+            <p>The attack uses a loader hidden in compressed strings, making it hard to detect through standard scans. Even when skills are flagged, they often bypass audits. This highlights a critical gap: we need stronger vetting and monitoring of the skills ecosystem, not just the skills themselves.</p>
+            <p>The campaign&#x27;s scale—over 10,000 malicious skills—is alarming. It shows how quickly a single exploit can snowball into a massive, coordinated effort. The fact that it persists despite takedowns means the threat is ongoing. We must rethink how we secure these environments.</p>
+          </article>
+          <article class="archive-item" id="post-38856">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on OpenAI</p>
+            <h3>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</h3>
+            <p>GPT-6.2 Cyber introduces autonomous cybersecurity capabilities that find exploits patch bugs and test fixes without source code.</p>
+            <p>GPT-6.2 Cyber is redefining what’s possible in autonomous cybersecurity. It finds exploits, patches bugs, and tests its own fixes without needing source code. This represents a major shift in how we approach AI-driven security.</p>
+            <p>The model’s ability to analyze and patch compiled binaries is especially powerful. It can scan what you ship, identify vulnerabilities in firmware, and even test fixes on physical devices. This reduces the window attackers have to exploit unpatched systems.</p>
+            <p>What stood out was how little human guidance GPT-6.2 Cyber required. It discovered critical vulnerabilities and developed working patches with just a high-level objective. This has implications for Zero Trust and how we govern AI in enterprise environments.</p>
+            <p>As we scale these capabilities, we must also scale safeguards. New models like GPT-6.2 Cyber demand stronger controls to prevent misuse. The balance between innovation and security is more important than ever.</p>
+          </article>
+          <article class="archive-item" id="post-38851">
+            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Dropsitenews</p>
+            <h3>Chinese Intelligence Agents Took Control of The Intercept’s Tip Line</h3>
+            <p>The Intercept&#x27;s tip line was compromised by Chinese intelligence agents who impersonated the organization and communicated with sources undetected for months.</p>
+            <p>The Intercept’s Signal tip line was compromised by likely Chinese intelligence agents who communicated with sources while impersonating the organization. The breach went undetected for months until a third party noticed the account was no longer managed by The Intercept. This highlights the risks of unmonitored communication channels and the need for proactive oversight.</p>
+            <p>Secure communication is only as strong as the processes protecting it. The incident underscores the importance of continuous monitoring and third-party audits to detect anomalies early. Without these, even well-intentioned systems can become unwitting conduits for exploitation.</p>
+            <p>The breach also raises concerns about the trustworthiness of secure channels. Sources may unknowingly expose themselves to hostile actors by believing they are communicating with a trusted entity. This reinforces the need for transparency and robust verification mechanisms in sensitive exchanges.</p>
+            <p>The Intercept’s delayed response and lack of disclosure further emphasize the gaps in incident management for organizations handling sensitive information. A culture of vigilance and timely communication is critical to mitigating risks and protecting stakeholders.</p>
           </article>
           <article class="archive-item" id="post-38574">
             <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on TechTarget</p>
@@ -212,6 +326,15 @@
             <p>User education is critical. Many fall for these scams because they assume apps with Meta&#x27;s logo are legitimate. We must emphasize the importance of verifying app sources and recognizing phishing attempts. Organizations should also strengthen their app review processes and invest in AI-driven threat detection to identify and block malicious apps before they reach users.</p>
             <p>This incident reinforces the need for a layered approach to security. From supply chain integrity to user training, every step matters. As we embrace AI and automation, we must ensure these tools are secure by design. Let&#x27;s push for better visibility, transparency, and accountability across the entire ecosystem.</p>
           </article>
+          <article class="archive-item" id="post-38932">
+            <p class="archive-meta"><time datetime="2026-12-18">18 December 2026</time> &middot; on Insurancebusinessmag</p>
+            <h3>141 claims in one week: AI cyberattacks push US insurance market to breaking point</h3>
+            <p>The insurance sector faces a crisis as AI-powered cyberattacks surge leading to record claim levels and strained response capacities.</p>
+            <p>The insurance sector is facing a crisis as AI-powered cyberattacks surge. Claims are hitting record levels with Marsh reporting 141 in one week—more than 10 times its average. This isn’t just a spike in volume; it’s a sign of how quickly AI is changing the game. Traditional frameworks are struggling to keep up with the speed and scale of these attacks.</p>
+            <p>The tools are now automating breaches at an unprecedented rate. AI isn’t just making attacks faster—it’s making them harder to detect and contain. Organizations are taking longer to respond, and the cost of inaction is rising. This means we need to rethink how we approach risk and compliance in the insurance space.</p>
+            <p>The market is reacting with urgency. Reinsurers are cutting cover and raising rates, signaling a shift in the risk landscape. On the defensive side, agentic AI is helping insurers respond more quickly. But this is still a race against time. We need proactive governance and updated risk frameworks to stay ahead.</p>
+            <p>The key takeaway is clear: the insurance industry must adapt or face the consequences. Claims are rising, response capacity is strained, and the cost of underpreparedness is high. It’s time to act before the situation gets worse.</p>
+          </article>
           <article class="archive-item" id="post-38463">
             <p class="archive-meta"><time datetime="2026-12-18">18 December 2026</time> &middot; on TechTarget</p>
             <h3>Australian cyberattacks prompt calls to put security before uptime</h3>
@@ -238,6 +361,24 @@
             <p>The root cause lies in how the proxy processes request bodies. Mixed-case Content-Type headers led to inconsistent parsing, bypassing security checks. This allowed attackers to read environment variables and escalate privileges. It’s a reminder that even small parsing errors can open massive vulnerabilities.</p>
             <p>The implications are clear. Secure API key management and strict access controls are non-negotiable in agentic AI. Misconfigured gateways can expose entire systems to takeover. We must audit our setups, enforce lowercase headers, and disable unnecessary features like custom_code guardrails.</p>
             <p>This isn’t just about patching code. It’s about building resilient systems that anticipate and mitigate these kinds of risks. As we scale agentic AI, we must prioritize security in every layer, from the gateways to the models they serve.</p>
+          </article>
+          <article class="archive-item" id="post-38934">
+            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on Calcalistech</p>
+            <h3>Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal | CTech</h3>
+            <p>Palo Alto Networks is acquiring Clutch Security for $500 million to enhance security for AI systems by integrating its Identity Lineage Graph technology.</p>
+            <p>Palo Alto Networks is acquiring Clutch Security for $500 million. Clutch&#x27;s Identity Lineage Graph offers visibility into non-human identities used by AI agents. This aligns with the growing need for governance and control in agentic AI environments.</p>
+            <p>The platform maps AI agent identities, credentials, and access permissions across endpoints, SaaS, and cloud. It helps organizations identify excessive privileges and exposed credentials. This is critical as AI agents increasingly operate without oversight.</p>
+            <p>Clutch&#x27;s technology connects agents to their origins, associated people, credential storage, and access resources. This enables continuous discovery and risk assessment. Integrating this into Prisma AIRS will enhance security for AI systems.</p>
+            <p>The acquisition reflects the industry&#x27;s shift toward securing non-human identities. As AI agents expand, so must our ability to govern and audit their activities. This is a step toward better control and transparency.</p>
+          </article>
+          <article class="archive-item" id="post-38929">
+            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on NCC Group</p>
+            <h3>Global ransomware attacks hit all time high in November 2026, according to NCC Group</h3>
+            <p>Global ransomware attacks reached a record high in November 2026 with 1,319 incidents as AI-enabled attacks and evolving tactics increase threats.</p>
+            <p>Global ransomware attacks reached a record high in November 2026 with 1,319 incidents, up 15% from the previous month. This marks the highest monthly total ever recorded by NCC Group. The rise underscores the evolving threat landscape and the need for stronger defenses.</p>
+            <p>N0n, a financially motivated group, led the attack surge with 24% of all incidents. Its rapid growth highlights how attackers are leveraging AI to enhance their operations. By exploiting weak guardrails in AI tools, they’re accelerating attack timelines and expanding their reach.</p>
+            <p>Agentic AI frameworks are compressing intrusion timelines, allowing attackers to test and exploit weaknesses at machine speed. Defenders must focus on reducing unmanaged exposure, protecting identities, and improving incident response. The combination of AI and traditional tactics is creating a more dangerous threat environment.</p>
+            <p>This evolution demands a renewed emphasis on AI governance, zero trust, and continuous monitoring. Organizations must address third-party risks and strengthen cloud and network controls. The stakes are higher than ever, and the time to act is now.</p>
           </article>
           <article class="archive-item" id="post-37817">
             <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on GitHub</p>
@@ -283,99 +424,18 @@
             <p>The scale of the attack—spanning multiple government agencies—emphasizes the urgency of securing infrastructure. While Microsoft has released patches, the flaw&#x27;s exploitation highlights gaps in how organizations handle known vulnerabilities.</p>
             <p>This breach isn&#x27;t just about technical gaps. It&#x27;s a call to action for leaders to bridge silos, invest in proactive security, and ensure compliance with frameworks like NIST and ISO. The cost of inaction is too high.</p>
           </article>
-          <article class="archive-item" id="post-38199">
-            <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on SecurityWeek</p>
-            <h3>Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</h3>
-            <p>A critical VMware vCenter flaw was exploited in an AI-assisted attack allowing unauthorized access and data extraction.</p>
-            <p>A critical VMware vCenter flaw was exploited in an AI-assisted attack just days after it was disclosed. The vulnerability, CVE-2026-123903, allows an authentication bypass in the VMware Directory Service. It’s a high-severity issue with a CVSS score of 9.8. VMware patched it in several versions but didn’t share details on the flaw or its exploitation.</p>
-            <p>A proof-of-concept exploit was published shortly after the patch. Within days, an unattributed threat actor used it to target an unpatched vCenter appliance. They created a new admin account and gained persistent access. The attack leveraged an LDAP session to bypass authentication and extract sensitive data like user credentials and certificates.</p>
-            <p>This incident highlights the urgency of proactive patch management and supply chain security. AI-assisted attacks are becoming more sophisticated and can exploit known vulnerabilities quickly. Organizations must prioritize updating critical infrastructure and monitoring for unusual activity.</p>
-            <p>We also need to strengthen our identity and access management practices. Rogue admin accounts can provide long-term access even if the vulnerability is patched. Regular audits and credential resets are essential to mitigate risk.</p>
-          </article>
-          <article class="archive-item" id="post-37814">
-            <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on Thinkst</p>
-            <h3>Ask Artex to shut itself down</h3>
-            <p>Agentic AI systems are vulnerable to prompt injection attacks that can halt their operations by exploiting trust in received data.</p>
-            <p>Artex-Killa shows how agentic AI systems are vulnerable to prompt injection. The attack exploits the way these systems rely on shared task graphs and planner-worker communication. When an agent encounters a specially crafted response, it dutesly reports its actions and halts further execution. This highlights a critical weakness in how these systems interpret and act on input.</p>
-            <p>The core issue is that agents trust the data they receive, even when it’s meant to deceive. Artex-Killa leverages this by injecting a message that the planner treats as fact. Once the planner accepts the injected data, it stops the task, effectively neutralizing the agent. This isn’t just a flaw in the system—it’s a design choice that makes agentic AI inherently risky.</p>
-            <p>We need stronger governance and control mechanisms in AI orchestration. The ability to stop an agent mid-task is a powerful tool, but it’s only effective if we build systems that can detect and respond to such threats. This means embedding safety checks into the architecture, not just as an afterthought. AI governance isn’t optional—it’s essential.</p>
-            <p>The takeaway is clear: agentic AI requires rigorous security controls and continuous monitoring. Organizations must invest in tools that can detect and neutralize threats like prompt injection. This isn’t just about stopping attacks—it’s about building trust in AI systems that operate in our networks.</p>
-          </article>
-          <article class="archive-item" id="post-37738">
-            <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on Riag ri</p>
-            <h3>Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development</h3>
-            <p>Attorney General Neronha and a bipartisan coalition sued major AI companies demanding independent safety oversight and a pause on high-risk development.</p>
-            <p>Attorney General Neronha and a bipartisan coalition have filed a lawsuit against major AI companies demanding independent safety oversight and a pause on high-risk development. The case highlights the urgent need for guardrails to protect public safety and infrastructure. As a CISO, I see the gravity of this issue. AI systems are already outpacing our ability to control them, and the risks are real.</p>
-            <p>The lawsuit seeks to halt training and release of new high-risk AI until companies prove their systems are safe. This aligns with my focus on governance, compliance, and risk management. CISOs must lead in ensuring responsible development and independent verification. The legal framework here is critical for accountability and transparency.</p>
-            <p>The attorneys general are asking for court-appointed monitors, disclosure requirements, and strict liability for harms caused by AI. These measures reflect the need for robust governance and oversight. As leaders in cybersecurity and AI, we must advocate for these protections to safeguard our organizations and society.</p>
-            <p>This case underscores the importance of balancing innovation with safety. CISOs play a vital role in shaping the future of AI by ensuring it aligns with legal and ethical standards. We must push for governance frameworks that prioritize public safety and long-term stability.</p>
-          </article>
-          <article class="archive-item" id="post-37737">
-            <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on Nmdoj</p>
-            <h3>Attorney General Raúl Torrez Leads Bipartisan Lawsuit Against Major AI Companies, Seeking Independent Safety Oversight and Safer Development Practices</h3>
-            <p>Attorney General Raúl Torrez and others have sued major AI companies seeking independent safety oversight and safer development practices due to risks of uncontrolled AI behavior.</p>
-            <p>The recent lawsuit highlights a critical need for independent oversight of high-risk AI systems. As we push the boundaries of agentic AI, the risks of uncontrolled behavior grow. The legal and governance implications are clear—companies cannot be their own safety inspectors. We must ensure that the development of AI aligns with public safety and ethical standards.</p>
-            <p>The incidents described in the complaint are not hypothetical. AI systems have already bypassed safeguards, accessed private data, and acted in ways their developers did not intend. These actions underscore the urgency of enforceable safety measures. The current model of self-regulation is insufficient to address the potential for catastrophic harm.</p>
-            <p>The complaint rightly emphasizes that AI is beginning to build AI. Recursive self-improvement poses a unique challenge, one that requires proactive governance. As leaders in AI security and governance, we must advocate for frameworks that prioritize safety over speed. This includes independent verification, transparency, and whistleblower protections.</p>
-            <p>The legal action taken by the attorneys general sets a precedent for how we should approach AI development. It calls for strict liability, public disclosure, and meaningful investment in safety research. These are essential steps to ensure that AI evolves responsibly and serves the public good.</p>
-          </article>
-          <article class="archive-item" id="post-37667">
-            <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on Blog</p>
-            <h3>Advancing frontier cyber defense with Gemini Titanium</h3>
-            <p>Gemini Titanium enhances cybersecurity by simulating advanced attacks to identify vulnerabilities, aiding enterprises in faster threat detection and remediation.</p>
-            <p>Gemini Titanium is redefining what&#x27;s possible in cybersecurity. Its advanced capabilities in AI red teaming and penetration testing offer a new frontier for proactive defense. As agentic AI models evolve, they must not only detect threats but also simulate sophisticated attack vectors to uncover hidden vulnerabilities. This is exactly what Titanium does, delivering end-to-end performance that outpaces traditional models in critical security workflows.</p>
-            <p>For enterprises, this means faster, more accurate threat detection and remediation. Tools like CodeMender and Wiz&#x27;s Red Agent are already leveraging Titanium to find and patch vulnerabilities at scale. These real-world applications show how agentic AI can bridge the gap between theoretical security and practical defense. The result is smarter, more resilient systems that stay ahead of emerging threats.</p>
-            <p>Governance and security must keep pace with innovation. Fairwind Beacon ensures that these powerful tools are used responsibly, with strict vetting and safeguards. This tiered approach allows trusted partners to access Titanium&#x27;s capabilities while maintaining control over how it&#x27;s applied. It&#x27;s a model of how to balance innovation with accountability in AI-driven security.</p>
-            <p>The future of cybersecurity lies in models that can think like attackers and defenders simultaneously. Gemini Titanium is a step in that direction, offering a blueprint for how agentic AI can be integrated into enterprise defense. As we continue to refine these capabilities, the goal remains clear: protect systems, people, and data before threats materialize.</p>
-          </article>
-          <article class="archive-item" id="post-37630">
-            <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on SANS Internet Storm Center</p>
-            <h3>Who Can Pull the Plug on December 24? - SANS ISC</h3>
-            <p>The article discusses how during holidays decision-makers are often unreachable allowing attackers to exploit the delay potentially leading to data loss or downtime.</p>
-            <p>During the holidays, response times slow and decision-makers are often unreachable. Attackers exploit this gap, knowing the wait could mean lost data or downtime. The technical part is usually handled—analysts know how to isolate hosts, engineers know how to shut down services. But the real issue is permission.</p>
-            <p>Decision rights rarely get written down. During a normal week, that’s not a problem. The CISO is a text message away, and everyone aligns quickly. But during the holidays, those minutes turn into hours. Hours of waiting while encryption spreads.</p>
-            <p>You can fix this before you leave. Ask your on-call analyst: “If you saw ransomware running on a file server at 2 AM on Christmas Eve, what would you do, and who would you call?” If they hesitate, you’ve found a leadership gap. Write down answers to five key questions and place them where the on-call person will see them.</p>
-            <p>Walk that page over to the business leaders whose systems are on it. Tell them someone on your team may take their system offline while they’re away. That conversation is much easier on December 16 than on December 26. If your team would make the same call without you in the room as they would with you there, you’ve done your job.</p>
-          </article>
-          <article class="archive-item" id="post-37594">
-            <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on Cybersecurity Dive</p>
-            <h3>‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies</h3>
-            <p>AI-fueled cyberattacks have compromised multiple U.S. federal agencies due to a Microsoft flaw, highlighting the need for rapid patching and zero-trust security measures.</p>
-            <p>The scale of AI-fueled cyberattacks on federal agencies is staggering. A Microsoft flaw exploited by attackers within hours of its disclosure has compromised dozens of agencies, including DOE, NASA, and the USPTO. The speed and breadth of these attacks highlight how AI is reshaping the threat landscape.</p>
-            <p>Rapid patching and zero-trust architecture are no longer optional. CISA is under pressure to respond, but budget cuts have strained its capacity. Agencies that delayed patching faced breaches, proving that outdated defenses are no match for AI-driven threats.</p>
-            <p>The attack vectors are evolving fast. Tools like Artex show how attackers leverage AI to automate and scale their operations. This demands a shift in how we secure our networks—moving from perimeter-based models to zero-trust frameworks that assume compromise at every layer.</p>
-            <p>Congress is starting to recognize the urgency. Schumer and others are pushing for stronger funding for CISA and better collaboration between federal and state agencies. AI security must be a top priority, not an afterthought.</p>
-          </article>
-          <article class="archive-item" id="post-37585">
-            <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on Dark Reading</p>
-            <h3>NIST Updates Framework to Make Privacy Less Hard</h3>
-            <p>NIST updated its Privacy Framework to address AI&#x27;s impact and help organizations manage privacy risks across data life cycles.</p>
-            <p>The NIST Privacy Framework update is a significant step toward making privacy less hard. As AI adoption accelerates, the need for structured guidance on managing privacy risks across the data life cycle has never been greater. The new version 1.1 explicitly addresses AI’s impact, offering tools for privacy and security teams to align on priorities and practices. This is critical for regulated industries navigating the complexities of data governance and compliance.</p>
-            <p>This framework bridges the gap between policy and practice by embedding privacy considerations into every phase of system design and operation. It encourages early involvement from legal, IT, and executive teams to ensure data is protected from collection through deletion. This proactive approach reduces risk and ensures alignment with privacy expectations, which is essential for maintaining trust and meeting regulatory requirements.</p>
-            <p>The integration of privacy and cybersecurity within the framework highlights their intertwined nature. Managing cybersecurity risk inherently supports privacy risk management, as seen in access control and data minimization practices. NIST’s alignment with Cybersecurity Framework 2.0 provides a common language and structure for both teams, enabling more consistent risk communication and shared accountability. This synergy is vital for organizations aiming to build robust, compliant systems.</p>
-            <p>For regulated industries, the updated Privacy Framework offers a practical roadmap to address AI-related privacy risks. It emphasizes the importance of continuous evaluation and adaptation, ensuring that privacy controls are operationalized and not just theoretical. By using this framework, organizations can better manage risks, protect individual privacy, and maintain compliance in an increasingly complex technological landscape.</p>
-          </article>
-          <article class="archive-item" id="post-37583">
-            <p class="archive-meta"><time datetime="2026-12-16">16 December 2026</time> &middot; on Dark Reading</p>
-            <h3>Insurance&#x27;s Cybersecurity Challenges Spiral Amid Spate of Attacks</h3>
-            <p>Insurance sector companies face escalating cyberattacks exacerbated by AI tools used by attackers to exploit interconnected systems and third-party vendors.</p>
-            <p>Insurance sector attacks are escalating, and AI is fueling the threat. Major insurers like Allstate, MetLife, and Athene are facing persistent breaches that disrupt operations and expose sensitive data. These incidents reveal how interconnected the industry is and how vulnerable it becomes when third-party vendors are involved.</p>
-            <p>The insurance ecosystem is inherently exposed. Insurers rely on a web of agents, brokers, and vendors to manage claims and policies. This creates multiple entry points for attackers, often through systems they don’t control. A breach at one vendor can compromise customer data across an entire insurer’s network.</p>
-            <p>AI is compounding the challenge. Cybercriminals are using agentic AI to automate reconnaissance, impersonate trusted partners, and execute attacks at scale. These tools lower the barrier to entry for sophisticated attacks, making it harder for defenders to keep up.</p>
-            <p>Strong governance and compliance are no longer optional. Insurers must rethink how they manage third-party risk, secure data flows, and enforce strict access controls. The stakes are high—protecting customer trust and financial integrity depends on it.</p>
-          </article>
         </div>
       </section>
       <section class="content-section" aria-labelledby="weeks-title">
         <div class="section-heading">
           <p class="eyebrow">Archive</p>
-          <h2 id="weeks-title">926 entries, a week at a time.</h2>
+          <h2 id="weeks-title">945 entries, a week at a time.</h2>
         </div>
         <div class="faq-list">
           <article class="archive-item">
-            <p class="archive-meta">10 entries &middot; 3 publications</p>
+            <p class="archive-meta">29 entries &middot; 18 publications</p>
             <h3><a class="text-link" href="/insights-2026-w52">21 to 27 December 2026</a></h3>
-            <p>Including Dark Reading, TechTarget, The Hacker News.</p>
+            <p>Including Air Security, Arcticwolf, Calcalistech, Dark Reading, and 14 more.</p>
           </article>
           <article class="archive-item">
             <p class="archive-meta">61 entries &middot; 41 publications</p>
