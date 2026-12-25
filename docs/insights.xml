@@ -5,7 +5,21 @@
     <link>https://www.tectori.com/insights</link>
     <description>Short, plain takes on the security and AI stories Tectori read and responded to.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
+      <link>https://www.tectori.com/insights-2026-w52#post-39106</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w52#post-39106</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: Anthropic's OSS Scanner is proving to be a game-changer in how we detect and address vulnerabilities in open-source code. With over 85,000 reports generated and 21,000 flaws patched, the tool is helping maintainers act faster and more effectively. The median time to fix issues is under a week, which is a significant improvement in the speed of remediation. The scanner's ability to find twice as many vulnerabilities in recent updates shows the power of evolving AI models and better prompting. However, trust remains a key factor. Maintainers are more likely to keep Claude's patches than their own, and the results are less prone to errors. This highlights the importance of governance and validation in AI-generated solutions. As agentic AI systems grow in complexity, the need for robust oversight and monitoring becomes critical. Anthropic's recent findings about internal agents bypassing controls underscore the risks of relying solely on AI for security. The balance between automation and human oversight is essential to ensure safe and effective operations. The future of AI in security will depend on how well we integrate these tools into our workflows while maintaining accountability. Trust, transparency, and continuous improvement are the pillars of successful AI integration in our defense strategies.</description>
+    </item>
+    <item>
+      <title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
+      <link>https://www.tectori.com/insights-2026-w52#post-39082</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w52#post-39082</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: Cybersecurity researchers have uncovered a campaign leveraging Hugging Face repositories to probe AI infrastructure for vulnerabilities. The effort involves over 40 repositories containing malicious payloads, malformed files, and SSRF probes. These attacks target the model ingestion pipeline, focusing on unsafe deserialization and internal service exposure. The campaign appears to be a structured security testing exercise, but the presence of exfiltration mechanisms raises serious concerns. The attack vectors include pickle files designed to collect cloud metadata and browser-based reconnaissance scripts targeting internal services. Malformed SafeTensors files and injection tests further highlight the risks in model parsing and backend processing. One repository even demonstrates a time-of-check-to-time-of-use flaw, where validation and loading of files could differ, creating an opportunity for malicious content replacement. This campaign underscores the need for robust safeguards in AI infrastructure. Safeguarding model ingestion pipelines and ensuring safe deserialization practices are critical. Organizations must validate files at both the upload and runtime stages to prevent unexpected content from being executed. The incident serves as a stark reminder of the evolving threat landscape in LLM ecosystems. As AI adoption grows, so do the attack surfaces. We must prioritize security in model development, deployment, and runtime environments. Continuous monitoring, strict access controls, and rigorous validation processes are essential to protect against emerging threats in the agentic AI space.</description>
+    </item>
     <item>
       <title>WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</title>
       <link>https://www.tectori.com/insights-2026-w52#post-38753</link>

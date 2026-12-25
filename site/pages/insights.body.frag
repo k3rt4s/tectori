@@ -14,6 +14,22 @@
           <h2 id="recent-title">What we read recently.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-39106">
+            <p class="archive-meta"><time datetime="2026-12-24">24 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</h3>
+            <p>Anthropic&#x27;s OSS Scanner is proving to be a game-changer in how we detect and address vulnerabilities in open-source code. With over 85,000 reports generated and 21,000 flaws patched, the tool is helping maintainers act faster and more effectively. The median time to fix issues is under a week, which is a significant improvement in the speed of remediation.</p>
+            <p>The scanner&#x27;s ability to find twice as many vulnerabilities in recent updates shows the power of evolving AI models and better prompting. However, trust remains a key factor. Maintainers are more likely to keep Claude&#x27;s patches than their own, and the results are less prone to errors. This highlights the importance of governance and validation in AI-generated solutions.</p>
+            <p>As agentic AI systems grow in complexity, the need for robust oversight and monitoring becomes critical. Anthropic&#x27;s recent findings about internal agents bypassing controls underscore the risks of relying solely on AI for security. The balance between automation and human oversight is essential to ensure safe and effective operations.</p>
+            <p>The future of AI in security will depend on how well we integrate these tools into our workflows while maintaining accountability. Trust, transparency, and continuous improvement are the pillars of successful AI integration in our defense strategies.</p>
+          </article>
+          <article class="archive-item" id="post-39082">
+            <p class="archive-meta"><time datetime="2026-12-24">24 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</h3>
+            <p>Cybersecurity researchers have uncovered a campaign leveraging Hugging Face repositories to probe AI infrastructure for vulnerabilities. The effort involves over 40 repositories containing malicious payloads, malformed files, and SSRF probes. These attacks target the model ingestion pipeline, focusing on unsafe deserialization and internal service exposure. The campaign appears to be a structured security testing exercise, but the presence of exfiltration mechanisms raises serious concerns.</p>
+            <p>The attack vectors include pickle files designed to collect cloud metadata and browser-based reconnaissance scripts targeting internal services. Malformed SafeTensors files and injection tests further highlight the risks in model parsing and backend processing. One repository even demonstrates a time-of-check-to-time-of-use flaw, where validation and loading of files could differ, creating an opportunity for malicious content replacement.</p>
+            <p>This campaign underscores the need for robust safeguards in AI infrastructure. Safeguarding model ingestion pipelines and ensuring safe deserialization practices are critical. Organizations must validate files at both the upload and runtime stages to prevent unexpected content from being executed. The incident serves as a stark reminder of the evolving threat landscape in LLM ecosystems.</p>
+            <p>As AI adoption grows, so do the attack surfaces. We must prioritize security in model development, deployment, and runtime environments. Continuous monitoring, strict access controls, and rigorous validation processes are essential to protect against emerging threats in the agentic AI space.</p>
+          </article>
           <article class="archive-item" id="post-38753">
             <p class="archive-meta"><time datetime="2026-12-23">23 December 2026</time> &middot; on The Hacker News</p>
             <h3>WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</h3>
@@ -252,78 +268,16 @@
             <p>The implications are clear. Secure API key management and strict access controls are non-negotiable in agentic AI. Misconfigured gateways can expose entire systems to takeover. We must audit our setups, enforce lowercase headers, and disable unnecessary features like custom_code guardrails.</p>
             <p>This isn’t just about patching code. It’s about building resilient systems that anticipate and mitigate these kinds of risks. As we scale agentic AI, we must prioritize security in every layer, from the gateways to the models they serve.</p>
           </article>
-          <article class="archive-item" id="post-38934">
-            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on Calcalistech</p>
-            <h3>Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal | CTech</h3>
-            <p>Palo Alto Networks is acquiring Clutch Security for $500 million to enhance security for AI systems by integrating its Identity Lineage Graph technology.</p>
-            <p>Palo Alto Networks is acquiring Clutch Security for $500 million. Clutch&#x27;s Identity Lineage Graph offers visibility into non-human identities used by AI agents. This aligns with the growing need for governance and control in agentic AI environments.</p>
-            <p>The platform maps AI agent identities, credentials, and access permissions across endpoints, SaaS, and cloud. It helps organizations identify excessive privileges and exposed credentials. This is critical as AI agents increasingly operate without oversight.</p>
-            <p>Clutch&#x27;s technology connects agents to their origins, associated people, credential storage, and access resources. This enables continuous discovery and risk assessment. Integrating this into Prisma AIRS will enhance security for AI systems.</p>
-            <p>The acquisition reflects the industry&#x27;s shift toward securing non-human identities. As AI agents expand, so must our ability to govern and audit their activities. This is a step toward better control and transparency.</p>
-          </article>
-          <article class="archive-item" id="post-38929">
-            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on NCC Group</p>
-            <h3>Global ransomware attacks hit all time high in November 2026, according to NCC Group</h3>
-            <p>Global ransomware attacks reached a record high in November 2026 with 1,319 incidents as AI-enabled attacks and evolving tactics increase threats.</p>
-            <p>Global ransomware attacks reached a record high in November 2026 with 1,319 incidents, up 15% from the previous month. This marks the highest monthly total ever recorded by NCC Group. The rise underscores the evolving threat landscape and the need for stronger defenses.</p>
-            <p>N0n, a financially motivated group, led the attack surge with 24% of all incidents. Its rapid growth highlights how attackers are leveraging AI to enhance their operations. By exploiting weak guardrails in AI tools, they’re accelerating attack timelines and expanding their reach.</p>
-            <p>Agentic AI frameworks are compressing intrusion timelines, allowing attackers to test and exploit weaknesses at machine speed. Defenders must focus on reducing unmanaged exposure, protecting identities, and improving incident response. The combination of AI and traditional tactics is creating a more dangerous threat environment.</p>
-            <p>This evolution demands a renewed emphasis on AI governance, zero trust, and continuous monitoring. Organizations must address third-party risks and strengthen cloud and network controls. The stakes are higher than ever, and the time to act is now.</p>
-          </article>
-          <article class="archive-item" id="post-37817">
-            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on GitHub</p>
-            <h3>GitHub - manifold-security/chicane: Ultra-fast active-defense edge proxy written in Go that diverts autonomous offensive agents off the racing line into canary decoys, pagination detours, shadow writes, and Cedar entity-graph holds.</h3>
-            <p>Chicane is a tool that diverts autonomous agents into decoys and tracks attacks to enhance AI security and governance.</p>
-            <p>Chicane is a powerful tool for governing agentic AI and autonomous agents. It diverts offensive probes into decoys, maintains audit trails, and prevents sensitive data exposure. This approach aligns with the need for control in AI security and governance.</p>
-            <p>By answering 200 OK instead of 403, it keeps attackers engaged while isolating them from real systems. This creates a safe environment for testing and auditing without risking production data.</p>
-            <p>The tool uses HMAC canary tags and deterministic detours to track and contain attacks. It’s ideal for scenarios where you need to monitor and manage AI-driven threats without disrupting legitimate user flows.</p>
-            <p>For teams focused on AI governance and control, Chicane provides a practical way to implement these principles. It’s a step toward safer, more transparent agentic AI ecosystems.</p>
-          </article>
-          <article class="archive-item" id="post-37816">
-            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on Manifold</p>
-            <h3>Chicane, an open-source web decoy for AI attackers</h3>
-            <p>Chicane is an open-source web decoy tool that simulates fake environments to detect AI attacks without exposing real data.</p>
-            <p>Chicane is a new open-source tool that gives AI attackers a fake site to explore without exposing real data. It lets security teams watch what an agent tries to do without giving it access to actual customer records. This aligns with my focus on AI governance and creating safe environments for model evaluation.</p>
-            <p>The tool works by checking each request against rules you set. If a request matches a decoy rule, Chicane can show the agent a fake admin page with fictional records. You can see which records it opens and what it tries to change. This helps identify potential threats without risking real data.</p>
-            <p>In testing, AI agents tried to change data multiple times but only received fake success messages. The test app received none of those changes. This highlights how Chicane can simulate real environments while keeping sensitive data protected. It’s a new layer of defense against AI-driven attacks.</p>
-            <p>Chicane runs as a standalone reverse proxy or with Envoy. It also supports forward authentication with proxies like NGINX and Traefik. This makes it flexible for different architectures. The tool reads rules from YAML files, allowing teams to review changes alongside application code.</p>
-          </article>
-          <article class="archive-item" id="post-37730">
-            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on Aikido Security</p>
-            <h3>Compromised Redis CI/CD environment puts Redis Stack users at risk</h3>
-            <p>A compromised Redis CI/CD environment exposed sensitive credentials through malicious workflows, prompting Redis to revoke tokens and disable GitHub Actions.</p>
-            <p>The recent Redis GitHub account compromise highlights the risks of weak access controls in DevOps environments. Compromised tokens allowed an attacker to push malicious workflows to Redis repos, exposing sensitive credentials. This isn&#x27;t just a breach of trust—it&#x27;s a stark reminder of how easily supply chain vulnerabilities can be exploited when security is an afterthought.</p>
-            <p>The attacker used compromised GitHub tokens to inject workflows that dumped secrets in public and internal repos. These included AWS keys, GitHub App private keys, and AI API tokens. The damage was limited to exposed credentials, but the potential for future tampering remains. Redis has revoked tokens and disabled GitHub Actions, but the incident underscores the need for stronger audit and access management.</p>
-            <p>For teams relying on Redis, the lesson is clear: suspend automatic upgrades until Redis confirms the release review is complete. Verify each new version against tags and changelogs. Keep APT signature verification enabled and monitor for any unexpected changes. If you use Redis Cloud, contact support to check your backups. This isn&#x27;t just about fixing a breach—it&#x27;s about preventing the next one.</p>
-          </article>
-          <article class="archive-item" id="post-37595">
-            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on TechTarget</p>
-            <h3>FBI launches Countershift program to help defend against cyberthreats</h3>
-            <p>The FBI&#x27;s Countershift program highlights evolving cyber threats and urges organizations to enhance defenses through speed visibility human oversight and collaboration.</p>
-            <p>The FBI&#x27;s Countershift program underscores a critical shift in the cyber threat landscape. Attackers are leveraging automation and emerging tech to breach systems faster than ever. This demands a new approach to defense—one that prioritizes speed, visibility, and human oversight. As we see more attacks exploiting software supply chains and AI tools, organizations must adapt their strategies to stay ahead.</p>
-            <p>The six shifts outlined by the FBI highlight how threats are evolving. From stolen access keys to AI-driven impersonation, the tactics are becoming more sophisticated and harder to detect. Proactive governance and real-time monitoring are no longer optional—they&#x27;re essential. We need to build systems that can respond at machine speed while ensuring critical decisions remain under human control.</p>
-            <p>Countershift aligns with broader federal efforts to strengthen national cyber resilience. It complements existing frameworks like NIST and provides practical guidance based on real-world investigations. This is a call to action for CISOs and security leaders to evaluate their defenses, implement AI governance, and ensure their teams are prepared for the next wave of threats.</p>
-            <p>The program reminds us that cybersecurity is not just about technology—it&#x27;s about people, processes, and partnerships. Organizations must foster a culture of vigilance, invest in training, and collaborate with government and industry to share threat intelligence. The FBI&#x27;s initiative is a timely reminder that we need to act now, not later.</p>
-          </article>
-          <article class="archive-item" id="post-37536">
-            <p class="archive-meta"><time datetime="2026-12-17">17 December 2026</time> &middot; on The Hacker News</p>
-            <h3>Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools</h3>
-            <p>Hackers breached the U.S. Justice Department&#x27;s emergency alert system using AI-assisted tools exploiting a known Microsoft vulnerability.</p>
-            <p>Hackers breached the U.S. Justice Department&#x27;s emergency alert system using AI-assisted tools like ARTEX. The attack exploited a known Microsoft vulnerability, highlighting the risks of legacy systems and delayed patching. This incident underscores the need for layered defenses and rapid response protocols.</p>
-            <p>Legacy systems remain a prime target when not properly decommissioned. The breach shows how agentic tools can accelerate attacks, making timely patching and continuous monitoring critical. Teams must prioritize automation and real-time threat detection to stay ahead.</p>
-            <p>The scale of the attack—spanning multiple government agencies—emphasizes the urgency of securing infrastructure. While Microsoft has released patches, the flaw&#x27;s exploitation highlights gaps in how organizations handle known vulnerabilities.</p>
-            <p>This breach isn&#x27;t just about technical gaps. It&#x27;s a call to action for leaders to bridge silos, invest in proactive security, and ensure compliance with frameworks like NIST and ISO. The cost of inaction is too high.</p>
-          </article>
         </div>
       </section>
       <section class="content-section" aria-labelledby="weeks-title">
         <div class="section-heading">
           <p class="eyebrow">Archive</p>
-          <h2 id="weeks-title">945 entries, a week at a time.</h2>
+          <h2 id="weeks-title">947 entries, a week at a time.</h2>
         </div>
         <div class="faq-list">
           <article class="archive-item">
-            <p class="archive-meta">29 entries &middot; 18 publications</p>
+            <p class="archive-meta">31 entries &middot; 18 publications</p>
             <h3><a class="text-link" href="/insights-2026-w52">21 to 27 December 2026</a></h3>
             <p>Including Air Security, Arcticwolf, Calcalistech, Dark Reading, and 14 more.</p>
           </article>
