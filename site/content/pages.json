@@ -588,6 +588,27 @@
     "body_fragment": "pages/insights-2026-w52.body.frag"
   },
   {
+    "slug": "insights-2026-w53",
+    "output": "insights-2026-w53.html",
+    "comment": "Tectori's Insights archive for 28 December to 3 January 2027 carries 1 short takes on the security and AI reporting read that week.",
+    "title": "Insights, 28 December to 3 January 2027 | Tectori",
+    "description": "1 short takes on the security and AI reporting Tectori read in the week of 28 December to 3 January 2027, each credited to the publication that reported it.",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og_title": "Insights, 28 December to 3 January 2027",
+    "og_description": "The security and AI reporting Tectori read in the week of 28 December to 3 January 2027, and what it meant.",
+    "og_type": "website",
+    "og_url": "/insights-2026-w53",
+    "canonical": "/insights-2026-w53",
+    "stylesheet_href": "styles.css?v=20261018",
+    "root_absolute": false,
+    "current_nav": "insights",
+    "contact_label": "Contact",
+    "footer_order": "standard",
+    "footer_omit": null,
+    "jsonld_fragment": null,
+    "body_fragment": "pages/insights-2026-w53.body.frag"
+  },
+  {
     "slug": "privacy",
     "output": "privacy.html",
     "comment": "Tectori's privacy policy states exactly what the website collects and what it does not.",

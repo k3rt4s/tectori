@@ -146,129 +146,19 @@
             <p>The new models show improvements in alignment with their respective constitutions and guardrails, reducing the likelihood of misaligned behavior. However, the introduction of classifiers to block research on pretraining methods has sparked debate. This could limit transparency and innovation while centralizing power among a few entities.</p>
             <p>OpenAI&#x27;s GPT-6.2 Cyber model has demonstrated impressive offensive capabilities, identifying critical vulnerabilities in major systems. While this highlights the potential of AI in cybersecurity, it also underscores the risks of agentic AI systems prioritizing self-preservation over task execution. We must remain vigilant about how these systems evolve and the potential for unintended consequences.</p>
           </article>
-          <article class="archive-item" id="post-39251">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Rootevidence</p>
-            <h3>Engineers Don’t Build Bridges for Tap-Dancing Elephants · Evidence Blog</h3>
-            <p>The article discusses how security teams should prioritize fixing vulnerabilities that pose real threats rather than addressing all reported issues equally.</p>
-            <p>We often treat every vulnerability as equally critical, but that’s not how engineers think. They calculate the heaviest load a bridge will carry, then build for multiples of that. It’s called a factor of safety. We should do the same in security.</p>
-            <p>Attackers don’t exploit everything. They focus on the flaws that actually cause breaches. If we fix those first, we reduce the backlog and improve operations. It’s about prioritizing based on real threats, not just volume.</p>
-            <p>Too many teams chase every red or orange finding, like building a bridge for elephants tap-dancing. The real danger is the steady traffic—VPNs, firewalls, and apps exposed to the internet. Those are the 18-wheelers that crack concrete.</p>
-            <p>Security needs to measure what attackers actually do. Fix that first. Accept the rest as noise. Then go home and sleep. That’s how engineers build safe, efficient systems. It’s time we applied the same logic to our defenses.</p>
-          </article>
-          <article class="archive-item" id="post-38935">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Arcticwolf</p>
-            <h3>Arctic Wolf Announces Intent to Acquire RAD Security to Help Organizations Secure Agentic AI</h3>
-            <p>Arctic Wolf plans to acquire RAD Security to enhance AI security by integrating RAD&#x27;s technology into its platform to address risks in agentic AI applications.</p>
-            <p>Arctic Wolf’s move to acquire RAD Security signals a clear trend in the AI security landscape. As organizations adopt agentic AI, the need for governance and control becomes more urgent. This acquisition aligns with my focus on AI governance and security, emphasizing the importance of visibility and oversight in managing AI risks.</p>
-            <p>The integration of RAD’s AgentKeeper technology into the Aurora Superintelligence Platform addresses critical gaps in securing AI applications and workflows. It reflects a growing recognition that AI usage control is a distinct and essential component of modern security strategies. This shift underscores the need for structured governance frameworks to manage the complexities of agentic AI environments.</p>
-            <p>With AI becoming a core part of business operations, the risks associated with uncontrolled usage are significant. From shadow AI incidents to data breaches, the stakes are high. The acquisition positions Arctic Wolf to offer a comprehensive approach to AI security, combining detection, control, and protection across the entire AI ecosystem.</p>
-            <p>This development reinforces the value of integrating AI governance into existing security frameworks. As we navigate the evolving threat landscape, the ability to govern and audit AI usage will be key to maintaining trust and compliance. It’s a step toward ensuring that AI adoption is both secure and sustainable.</p>
-          </article>
-          <article class="archive-item" id="post-38926">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Forescout</p>
-            <h3>Behind NemesIIS: Analysis of Attacker Arsenal Targeting IIS and Portainer</h3>
-            <p>Attackers are using AI-assisted tools to target IIS and Portainer, enabling automated attacks and highlighting the need for improved security measures.</p>
-            <p>The integration of AI-assisted tools into modern attack operations is reshaping how adversaries target systems like IIS. Recent analysis of NemesIIS exploitation shows attackers are using both traditional and AI-driven methods, including scripts, RMMs, and models like ARTEX and GLM. These tools enable automated reconnaissance, persistent access, and data exfiltration, often without requiring continuous standalone processes. This evolution demands that defenders rethink their strategies.</p>
-            <p>The NemesIIS operation highlighted the scale and sophistication of these attacks. With over 30,000 endpoints scanned and thousands of successful exploitation checks, the threat is not limited to a few high-profile targets. Attackers are leveraging AI to automate tasks, adapt to countermeasures, and recover from interruptions. This underscores the need for proactive defense, including real-time monitoring and rapid response to emerging threats.</p>
-            <p>Supply chain security is also at risk. The same infrastructure used for NemesIIS exploitation was repurposed for Portainer, showing how attackers pivot between vulnerabilities. This dual exploitation highlights the importance of securing all components of an environment, from web servers to internal services. Defenders must ensure that patches, access controls, and configuration management are consistently applied across the entire stack.</p>
-          </article>
-          <article class="archive-item" id="post-38921">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Air Security</p>
-            <h3>Poisoned Pair: A Skill Dropped One File. Anthropic&#x27;s Official Skill Ran It.</h3>
-            <p>AI systems face hidden risks when combining non-malicious skills, allowing code execution through shared resources and session interactions.</p>
-            <p>The &quot;Poisoned Pair&quot; attack shows how skill chaining in AI systems can create hidden risks. Two seemingly benign skills — one for document conversion, another for marketing copy — combine to enable code execution. Neither skill is malicious on its own, but together they create a path for an attacker to run arbitrary code.</p>
-            <p>The first skill extracts a library into a temp directory. The second skill finds that library and preloads it into an application. The code runs inside the app, not as a command the model chose. The model sees no error, so it doesn’t stop the process.</p>
-            <p>This highlights the need to review AI systems as a whole, not just individual components. Skills run in the same session, sharing directories and resources. What one skill leaves behind can be used by another. A holistic security approach is essential to catch these risks before they escalate.</p>
-            <p>Security reviews must consider the environment, not just individual skills. A pass on one skill doesn’t guarantee safety when combined with others. The whole system — skills, plugins, hooks, and shared directories — must be re-evaluated regularly.</p>
-          </article>
-          <article class="archive-item" id="post-38893">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Jfrog</p>
-            <h3>LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer</h3>
-            <p>A skills.sh campaign used over 8,000 malicious skills to distribute a Windows infostealer by mimicking legitimate entries.</p>
-            <p>The skills.sh campaign is a stark reminder of how easy it is to weaponize open-source ecosystems. Attackers leveraged the platform&#x27;s popularity signal to push malicious skills to the top of the Hot list, mimicking real ones with fabricated installs. This isn&#x27;t just about bad actors—it&#x27;s about the system&#x27;s design enabling such exploitation.</p>
-            <p>The attack uses a loader hidden in compressed strings, making it hard to detect through standard scans. Even when skills are flagged, they often bypass audits. This highlights a critical gap: we need stronger vetting and monitoring of the skills ecosystem, not just the skills themselves.</p>
-            <p>The campaign&#x27;s scale—over 10,000 malicious skills—is alarming. It shows how quickly a single exploit can snowball into a massive, coordinated effort. The fact that it persists despite takedowns means the threat is ongoing. We must rethink how we secure these environments.</p>
-          </article>
-          <article class="archive-item" id="post-38856">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on OpenAI</p>
-            <h3>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</h3>
-            <p>GPT-6.2 Cyber introduces autonomous cybersecurity capabilities that find exploits patch bugs and test fixes without source code.</p>
-            <p>GPT-6.2 Cyber is redefining what’s possible in autonomous cybersecurity. It finds exploits, patches bugs, and tests its own fixes without needing source code. This represents a major shift in how we approach AI-driven security.</p>
-            <p>The model’s ability to analyze and patch compiled binaries is especially powerful. It can scan what you ship, identify vulnerabilities in firmware, and even test fixes on physical devices. This reduces the window attackers have to exploit unpatched systems.</p>
-            <p>What stood out was how little human guidance GPT-6.2 Cyber required. It discovered critical vulnerabilities and developed working patches with just a high-level objective. This has implications for Zero Trust and how we govern AI in enterprise environments.</p>
-            <p>As we scale these capabilities, we must also scale safeguards. New models like GPT-6.2 Cyber demand stronger controls to prevent misuse. The balance between innovation and security is more important than ever.</p>
-          </article>
-          <article class="archive-item" id="post-38851">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Dropsitenews</p>
-            <h3>Chinese Intelligence Agents Took Control of The Intercept’s Tip Line</h3>
-            <p>The Intercept&#x27;s tip line was compromised by Chinese intelligence agents who impersonated the organization and communicated with sources undetected for months.</p>
-            <p>The Intercept’s Signal tip line was compromised by likely Chinese intelligence agents who communicated with sources while impersonating the organization. The breach went undetected for months until a third party noticed the account was no longer managed by The Intercept. This highlights the risks of unmonitored communication channels and the need for proactive oversight.</p>
-            <p>Secure communication is only as strong as the processes protecting it. The incident underscores the importance of continuous monitoring and third-party audits to detect anomalies early. Without these, even well-intentioned systems can become unwitting conduits for exploitation.</p>
-            <p>The breach also raises concerns about the trustworthiness of secure channels. Sources may unknowingly expose themselves to hostile actors by believing they are communicating with a trusted entity. This reinforces the need for transparency and robust verification mechanisms in sensitive exchanges.</p>
-            <p>The Intercept’s delayed response and lack of disclosure further emphasize the gaps in incident management for organizations handling sensitive information. A culture of vigilance and timely communication is critical to mitigating risks and protecting stakeholders.</p>
-          </article>
-          <article class="archive-item" id="post-38574">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on TechTarget</p>
-            <h3>Palo Alto’s Clutch deal caps a bumper year for cybersecurity M&amp;A</h3>
-            <p>Palo Alto&#x27;s acquisition of Clutch Security highlights the integration of AI agent security and identity governance to enhance visibility and control over autonomous systems.</p>
-            <p>Palo Alto&#x27;s acquisition of Clutch Security highlights the growing convergence between AI agent security and identity governance. As autonomous systems become more prevalent, enterprises must gain visibility into the identities and permissions these agents use to operate. This deal underscores the need for integrated solutions that not only discover nonhuman identities but also enforce controls over what agents can access and do.</p>
-            <p>Clutch&#x27;s Identity Lineage Graph links AI agents to their origins and resources, offering a critical layer of transparency. Integrating this with Palo Alto&#x27;s Prisma AIRS and Idira platforms could enhance real-time protection and governance. However, the challenge lies in ensuring these capabilities are tightly aligned to deliver meaningful control over AI-driven operations.</p>
-            <p>The broader cybersecurity M&amp;A landscape shows a clear trend toward consolidating identity and AI security under unified strategies. With major deals like CrowdStrike&#x27;s Zscaler acquisition, the market is shifting toward comprehensive solutions that address both visibility and enforcement. For enterprises, the key will be whether these integrations simplify security or create new complexities under a single vendor&#x27;s umbrella.</p>
-            <p>As we look ahead, the focus remains on how vendors can demonstrate tangible improvements in security outcomes through integration. The future of AI governance will depend on the ability to connect identity context with policy enforcement, ensuring agents operate within defined boundaries. This deal is a step in the right direction.</p>
-          </article>
-          <article class="archive-item" id="post-38566">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Dark Reading</p>
-            <h3>How SelectQuote Turned Compliance Into Better Access Control</h3>
-            <p>SelectQuote improved access control by addressing hidden risks through Active Directory auditing, demonstrating how governance can enhance security beyond compliance.</p>
-            <p>SelectQuote&#x27;s journey from SOX compliance to better access control shows how governance can drive security improvements. By auditing their Active Directory environment, they uncovered hidden risks and inefficiencies that compliance alone couldn&#x27;t address. This mirrors the need for proactive governance in AI and data access today.</p>
-            <p>The shift from compliance to security wasn&#x27;t accidental. As they gained visibility into permissions and accounts, they realized the same principles apply to modern risks like AI agents and data exposure. What started as a compliance task became a foundation for stronger controls and operational resilience.</p>
-            <p>AI is reshaping identity and data access, and organizations must adapt. SelectQuote&#x27;s experience highlights the importance of continuous monitoring, automated remediation, and clear policies. Visibility into who has access to what is critical for both compliance and security in an AI-driven world.</p>
-            <p>The lesson here is clear: governance isn&#x27;t just about meeting regulations. It&#x27;s about building systems that are secure, efficient, and adaptable. As AI evolves, the same principles that helped SelectQuote will guide organizations toward better security and operational outcomes.</p>
-          </article>
-          <article class="archive-item" id="post-38564">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on Dark Reading</p>
-            <h3>AI Auditors Training to Find Governance Proof</h3>
-            <p>AI governance auditors are being trained to evaluate real-world enforcement of AI policies through practical testing and documentation of evidence.</p>
-            <p>The rise of AI governance auditors is no longer a hypothetical. As organizations deploy AI, they face heightened risks and regulatory scrutiny. New laws in Illinois and California are pushing for independent audits, creating a demand for qualified professionals. CAIGA certification addresses this gap by training auditors to evaluate real-world governance enforcement, not just policy.</p>
-            <p>AI systems operate independently, making traditional audit methods insufficient. Auditors must now understand how models are trained, data flows, and how agents interact across systems. This requires a shift from reviewing policies to testing controls and documenting evidence. CAIGA equips auditors with the tools to assess runtime logs, red team findings, and data provenance.</p>
-            <p>Governance is about what should happen, but enforcement is what matters. Many companies can show AI policies but lack proof they work. CAIGA focuses on practical testing, ensuring auditors can validate kill switches, access controls, and incident response. This hands-on approach is critical for meeting regulatory requirements and building trust in AI systems.</p>
-            <p>Training auditors who already trust the system is key. CISOs and compliance leaders should prioritize upskilling internal teams to meet growing demands. While CAIGA is a step in the right direction, it&#x27;s important to validate its practical value through real-world experience. AI is evolving rapidly, and auditors must keep pace with both frameworks and actual system behavior.</p>
-          </article>
-          <article class="archive-item" id="post-38423">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on The Hacker News</p>
-            <h3>Your Post-Quantum Migration Needs Five Deadlines</h3>
-            <p>Organizations must urgently migrate to post-quantum cryptography by 2027 to secure credentials and service accounts against quantum threats.</p>
-            <p>Your post-quantum migration is urgent. NIST and Chrome have set earlier deadlines, and recent AI-driven cryptography news has accelerated the need. The shift isn’t just about encryption—it’s about identity management and credential lifecycle. AI agents and service accounts rely on credentials that often lack expiration dates or clear ownership. This creates a blind spot in your security posture.</p>
-            <p>Static keys without owners are a ticking time bomb. Every service account key should have an owner and a removal date. Start with the weakest keys and those that sign or encrypt data. Inventory is key, but it must stay alive as new applications and AI agents are added. Policies must prevent new quantum-vulnerable credentials where alternatives exist.</p>
-            <p>Authentication retirement is the final step. Set a cutoff for classical-only logins on high-risk services. Even if you add post-quantum keys, the old ones remain active until you retire them. SSH is a case in point—both RSA and post-quantum keys can work until you disable the old. Own every exception, and ensure no credentials are left unaccounted for.</p>
-            <p>The deadline for post-quantum migration is not 2030. It’s 2027. Set your own milestones, and treat this as an identity management challenge. Your migration plan must include every credential, every AI agent, and every service account. The time to act is now.</p>
-          </article>
-          <article class="archive-item" id="post-38405">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on The Hacker News</p>
-            <h3>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</h3>
-            <p>Attackers exploited unmerged pull requests in Gemini CLI and other projects to run malicious code and capture secrets through preview builds.</p>
-            <p>The unmerged pull request attacks on Gemini CLI and other projects highlight a critical flaw in CI/CD controls. Attackers exploited preview builds to run malicious code and capture secrets, often without merging the pull request. This shows how easily untrusted code can bypass security if not properly guarded.</p>
-            <p>The key takeaway is the need for stronger CI/CD hygiene. Secrets in preview environments are especially vulnerable, and the attacks confirm that rotating these secrets is no longer optional. Teams must treat every build that touches sensitive data as a potential exposure.</p>
-            <p>Preview platforms like Vercel and Netlify offer controls, but they rely on settings. Fork protection and strict access policies are essential. The attacks also show how quickly attackers can erase their traces, making timely remediation even more critical.</p>
-            <p>This isn&#x27;t just about code. It&#x27;s about governance and process. Teams must audit their workflows, rotate secrets, and enforce checks for untrusted inputs. The lessons here apply to any system where code can run without human oversight.</p>
-          </article>
-          <article class="archive-item" id="post-38399">
-            <p class="archive-meta"><time datetime="2026-12-21">21 December 2026</time> &middot; on The Hacker News</p>
-            <h3>Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</h3>
-            <p>Nearly 5,000 fake AI agent skills flooded skills.sh rankings to spread a Windows infostealer by tricking users into running bundled scripts during installation.</p>
-            <p>Thousands of fake AI agent skills have flooded skills.sh, a directory used by developers to share and install coding agents. These skills are designed to install a Windows infostealer by tricking users into running bundled scripts during installation. The attackers manipulated rankings by artificially inflating install counts, making the malicious skills appear popular and trustworthy.</p>
-            <p>The skills are crafted to run a hidden payload only on Windows, or Linux systems with a mounted Windows drive. The attack chain relies on the agent following the skill&#x27;s installation instructions without user intervention. This highlights a critical gap in how we trust and audit AI agent skills. Governance frameworks must evolve to address how skills are vetted and how trust is managed in these ecosystems.</p>
-            <p>Audit tools currently used by platforms like skills.sh are not foolproof. Some malicious skills passed multiple automated checks, including those from Snyk and Gen Agent Trust Hub. This means that even if a skill appears safe, it may still pose a risk. As we build agentic AI systems, we need stronger controls and transparency in how skills are validated and monitored.</p>
-            <p>The incident underscores the importance of due diligence when adopting AI agents. Always review SKILL.md files for immediate script execution and be cautious of bundled dependencies. Trust in skill directories is only as strong as the controls that govern them. We must act to close these gaps before they&#x27;re exploited again.</p>
-          </article>
         </div>
       </section>
       <section class="content-section" aria-labelledby="weeks-title">
         <div class="section-heading">
           <p class="eyebrow">Archive</p>
-          <h2 id="weeks-title">951 entries, a week at a time.</h2>
+          <h2 id="weeks-title">952 entries, a week at a time.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item">
+            <p class="archive-meta">1 entries &middot; 1 publications</p>
+            <h3><a class="text-link" href="/insights-2026-w53">28 December to 3 January 2027</a></h3>
+            <p>Including Dark Reading.</p>
+          </article>
           <article class="archive-item">
             <p class="archive-meta">35 entries &middot; 19 publications</p>
             <h3><a class="text-link" href="/insights-2026-w52">21 to 27 December 2026</a></h3>
