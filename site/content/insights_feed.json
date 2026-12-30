@@ -1,5 +1,18 @@
 [
   {
+    "anchor": "post-39399",
+    "week": "2026-w53",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "publisher": "The Hacker News",
+    "date": "2026-12-29",
+    "paragraphs": [
+      "The shift from task-based to goal-oriented AI in cyber defense is reshaping how we protect systems. Traditional AI agents handle isolated tasks like writing a detection or hunting a hash. But when AI is given a goal, it takes ownership of the outcome, planning and executing across dependencies without waiting for human input. This changes the rhythm of operations, allowing work to move around the clock.",
+      "The key lies in setting clear terms: a finish line, an owner, and a standard of proof. A goal like “onboard the new identity provider tenant until its detections fire” tells the system exactly when the work is done. AI then takes on the plan, builds the necessary agents, and runs them in parallel. It schedules follow-ups, uses memory from past jobs, and acts autonomously when conditions change.",
+      "This approach keeps the engineer focused on high-level decisions and coordination. When AI carries the orchestration, engineers spend more time on strategic calls—what goals matter, what counts as done, and when to say yes. The result is faster response, reduced manual effort, and a more resilient defense posture.",
+      "The future of cyber defense lies in goal-driven AI that aligns with human intent. It’s not just about automation—it’s about empowering teams to set the direction and trust AI to carry the work forward. This is how we stay ahead of threats that operate at machine speed."
+    ]
+  },
+  {
     "anchor": "post-39106",
     "week": "2026-w52",
     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
