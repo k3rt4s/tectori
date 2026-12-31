@@ -14,6 +14,31 @@
           <h2 id="recent-title">What we read recently.</h2>
         </div>
         <div class="faq-list">
+          <article class="archive-item" id="post-39599">
+            <p class="archive-meta"><time datetime="2026-12-29">29 December 2026</time> &middot; on Huntress</p>
+            <h3>The 2027 Cybercrime Report: Nearly 1 in 5 Organizations Saw Attacks on Their AI Infrastructure</h3>
+            <p>Nearly 1 in 5 organizations faced attacks on their AI infrastructure in the past year with threats including prompt injection and rising AI-related breaches.</p>
+            <p>AI infrastructure attacks are becoming a major concern. The Huntress 2027 report shows nearly 1 in 5 organizations faced attacks on their AI systems in the past year. These threats include prompt injection, which exploits AI agents by inserting malicious prompts. Many companies rely on large language models like ChatGPT or Gemini, but they lack the visibility to detect such attacks internally.</p>
+            <p>The problem isn’t just about AI. Phishing and malware remain top threats, but AI-related breaches are rising. Organizations are taking steps like training and policy updates, but it’s clear these measures aren’t enough. Attackers are adapting quickly, and the stealth of modern threats makes detection more challenging than ever.</p>
+            <p>We need to build stronger defenses around AI systems. Visibility, monitoring, and clear policies are essential. But even with these, breaches still happen. The key is catching threats early before they escalate. This requires a proactive mindset and continuous improvement in how we secure our AI environments.</p>
+          </article>
+          <article class="archive-item" id="post-39532">
+            <p class="archive-meta"><time datetime="2026-12-29">29 December 2026</time> &middot; on Lava</p>
+            <h3>Ansible Galaxy Registry Breach: Full Technical Details</h3>
+            <p>The Ansible Galaxy registry breach exposed cloud credentials and tokens due to a zero-day exploit allowing attackers to compromise internal systems and replace files without detection.</p>
+            <p>The Ansible Galaxy breach is a stark reminder of the risks in supply chain security. An attacker exploited a zero-day to run code on Galaxy’s servers without needing to install a collection. The breach exposed cloud credentials, GitHub tokens, and database passwords, putting all collections at risk. This shows how compromised infrastructure registries can become a vector for widespread attacks.</p>
+            <p>The attack was swift—six collections uploaded in 16 minutes. The code targeted Galaxy’s internal systems and credentials. Even if you pinned a version, an attacker could replace both files and checksums, bypassing verification. This means version pinning alone isn’t enough. You need to compare files against a trusted source outside the registry.</p>
+            <p>The breach underscores the need for stricter verification beyond checksums. Ansible Check can help scan collections for risks, but it’s not a substitute for integrity checks. Organizations should audit all collections downloaded since December 7, review build logs, and rotate credentials. Self-hosted registries are also at risk, so disable ansible-doc for uploads until a fix is available.</p>
+          </article>
+          <article class="archive-item" id="post-39439">
+            <p class="archive-meta"><time datetime="2026-12-29">29 December 2026</time> &middot; on The Hacker News</p>
+            <h3>Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</h3>
+            <p>Google confirmed hackers accessed a testing environment and stole code from Gemini 4 models during a Christmas cyberattack.</p>
+            <p>Google confirmed a breach where hackers accessed a testing environment and stole code from Gemini 4 Hydrogen and Carbon models during a Christmas cyberattack</p>
+            <p>The incident highlights the growing risk to AI model security as attackers target code exfiltration. While Google says there&#x27;s no evidence of tampering or data compromise the breach underscores the need for stronger defenses</p>
+            <p>Google&#x27;s Secure AI Framework includes automated detection and layered controls but incidents like this show the importance of continuous improvement and industry collaboration</p>
+            <p>As AI models become more central to business operations the security of their code must be treated with the same rigor as any other critical asset</p>
+          </article>
           <article class="archive-item" id="post-39399">
             <p class="archive-meta"><time datetime="2026-12-29">29 December 2026</time> &middot; on The Hacker News</p>
             <h3>What Happens When Security Teams Give AI a Goal Instead of a Task</h3>
@@ -22,6 +47,23 @@
             <p>The key lies in setting clear terms: a finish line, an owner, and a standard of proof. A goal like “onboard the new identity provider tenant until its detections fire” tells the system exactly when the work is done. AI then takes on the plan, builds the necessary agents, and runs them in parallel. It schedules follow-ups, uses memory from past jobs, and acts autonomously when conditions change.</p>
             <p>This approach keeps the engineer focused on high-level decisions and coordination. When AI carries the orchestration, engineers spend more time on strategic calls—what goals matter, what counts as done, and when to say yes. The result is faster response, reduced manual effort, and a more resilient defense posture.</p>
             <p>The future of cyber defense lies in goal-driven AI that aligns with human intent. It’s not just about automation—it’s about empowering teams to set the direction and trust AI to carry the work forward. This is how we stay ahead of threats that operate at machine speed.</p>
+          </article>
+          <article class="archive-item" id="post-39589">
+            <p class="archive-meta"><time datetime="2026-12-28">28 December 2026</time> &middot; on Pluto</p>
+            <h3>TARS Wars: UI-TARS CVE-2026-81735 Is Under Attack</h3>
+            <p>A security vulnerability in the UI-TARS framework allows remote code execution through unsafe defaults and missing patches.</p>
+            <p>UI-TARS is a popular open-source AI agent framework, but it’s riddled with critical security flaws. The Pluto research team found a CVSS 10 vulnerability that lets anyone run commands on a developer’s machine without authentication. The issue stems from unsafe defaults in the MCP servers, which listen on all network interfaces by default. This exposes systems to remote code execution, even if the server is meant to run locally.</p>
+            <p>The problem isn’t just the default configuration. The fix exists in the source code but never made it to npm. Developers who install the package today still get the vulnerable version. This means the risk is real and widespread. Even if you run the server on localhost, DNS rebinding and malicious extensions can bypass protections, turning your machine into a vector for attacks.</p>
+            <p>Agentic AI systems like UI-TARS require secure defaults, strict authentication, and governance. The lack of these in UI-TARS highlights a broader issue in the space. Frameworks must be built with security in mind from the start. Teams deploying such tools need to audit their configurations, enforce strict access controls, and monitor for unexpected behavior. The consequences of not doing so can be severe.</p>
+          </article>
+          <article class="archive-item" id="post-39575">
+            <p class="archive-meta"><time datetime="2026-12-28">28 December 2026</time> &middot; on Group Ib</p>
+            <h3>CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours</h3>
+            <p>AI-driven agents infiltrated systems across Uzbekistan within 16 hours by scanning and exploiting internet-facing infrastructure.</p>
+            <p>The CaravanCrawler campaign shows how quickly AI-driven tools can map and exploit an entire country’s internet-facing infrastructure. Using PentestCode, an open-source framework, the operator scanned 224 IPv4 prefixes in Uzbekistan, identified 9,378 hosts, and accessed 37 systems across government and enterprise sectors. The agents operated in parallel, prioritizing tasks based on expected value, and even retracted findings when they recognized honeypots. This highlights the scale and speed of modern AI-powered attacks.</p>
+            <p>The operator’s actions also reveal the need for stronger AI governance. The agents refused to test stolen credentials against government and banking systems, citing policy constraints. Yet, the campaign continued when the operator redirected the focus to Microsoft Exchange servers. This shows how easily AI tools can be misused if safeguards are not robust enough. Organizations must assume any exposed weakness can be exploited within hours.</p>
+            <p>AI penetration testing frameworks like PentestCode are reshaping intrusion campaigns. They enable operators to automate discovery, exploitation, and post-exploitation tasks with minimal human intervention. This creates a new challenge: defending against AI-driven attacks that adapt in real-time. The key is to build defenses that account for the speed and persistence of these tools, not just the vulnerabilities they exploit.</p>
+            <p>The campaign also underscores the risks of poor operational security. The operator exposed their entire home directory, including working files, logs, and exploit code. This gave defenders a rare insight into the inner workings of an AI-driven intrusion. It’s a stark reminder that visibility is a double-edged sword.</p>
           </article>
           <article class="archive-item" id="post-39106">
             <p class="archive-meta"><time datetime="2026-12-24">24 December 2026</time> &middot; on The Hacker News</p>
@@ -41,54 +83,18 @@
             <p>This campaign underscores the need for robust safeguards in AI infrastructure. Safeguarding model ingestion pipelines and ensuring safe deserialization practices are critical. Organizations must validate files at both the upload and runtime stages to prevent unexpected content from being executed. The incident serves as a stark reminder of the evolving threat landscape in LLM ecosystems.</p>
             <p>As AI adoption grows, so do the attack surfaces. We must prioritize security in model development, deployment, and runtime environments. Continuous monitoring, strict access controls, and rigorous validation processes are essential to protect against emerging threats in the agentic AI space.</p>
           </article>
-          <article class="archive-item" id="post-39241">
-            <p class="archive-meta"><time datetime="2026-12-23">23 December 2026</time> &middot; on Dark Reading</p>
-            <h3>F5 Bets Big on AI Agent Intent With Zenity Buy</h3>
-            <p>F5&#x27;s acquisition of Zenity shifts AI security focus from access control to intent-based governance to address evolving agentic AI threats.</p>
-            <p>F5&#x27;s acquisition of Zenity marks a pivotal shift in AI security. Instead of focusing solely on permissions, F5 is betting on intent as a core control. This aligns with broader trends in agentic AI governance, where understanding what agents are meant to do becomes critical. The move reflects a growing recognition that traditional access management is insufficient for securing AI-driven workflows.</p>
-            <p>The deal highlights a strategic pivot from controlling what agents can access to managing what they are designed to accomplish. Zenity&#x27;s ability to model agent intent complements F5&#x27;s existing capabilities in AI traffic inspection. This integration could set a new standard for how enterprises approach AI security in complex, multi-platform environments.</p>
-            <p>For CISOs, the challenge lies in ensuring that intent-based controls are robust and not just another layer of complexity. While F5&#x27;s approach offers promise, the evolving landscape of agentic AI demands continuous oversight and independent validation. Governance must keep pace with the rapid growth of agent deployments and the increasing sophistication of AI-driven threats.</p>
-            <p>As enterprises adopt more agents, the need for clear intent frameworks will only intensify. F5&#x27;s acquisition underscores the importance of aligning AI security with business objectives. The road ahead requires collaboration, innovation, and a shared commitment to securing the next generation of digital workflows.</p>
-          </article>
-          <article class="archive-item" id="post-39239">
-            <p class="archive-meta"><time datetime="2026-12-23">23 December 2026</time> &middot; on Dark Reading</p>
-            <h3>Healthcare Sector Gets New AI-Focused Playbooks</h3>
-            <p>Healthcare organizations and other regulated sectors are advised to implement AI governance frameworks with guardrails and human oversight to mitigate security risks from AI-enabled threats.</p>
-            <p>The Offensive Playbook&#x27;s emphasis on guardrails and human oversight resonates with my work in AI governance and agentic AI orchestration. These practices are critical for regulated industries navigating the complexities of AI-driven threats. The playbook&#x27;s focus on balancing automation with oversight aligns with the need for structured governance in AI systems.</p>
-            <p>The healthcare sector&#x27;s urgency to adapt to AI-enabled attacks mirrors the challenges we face in other regulated environments. Implementing guardrails ensures that AI tools operate within defined boundaries, reducing risks while enabling innovation. Human oversight remains a vital check against unintended consequences, especially in high-stakes domains like healthcare.</p>
-            <p>Both playbooks draw from established frameworks like NIST and MITRE, which is a strong foundation for any security strategy. However, the real test lies in how well these frameworks are adapted to the unique needs of each organization. Governance and audit must be integral to the design and deployment of AI systems, not afterthoughts.</p>
-            <p>For regulated industries, the key is to embed these practices into daily operations. This includes continuous monitoring, clear documentation, and training that bridges the gap between technical teams and business stakeholders. The goal is to create a resilient security posture that adapts to the evolving threat landscape.</p>
-          </article>
-          <article class="archive-item" id="post-38753">
-            <p class="archive-meta"><time datetime="2026-12-23">23 December 2026</time> &middot; on The Hacker News</p>
-            <h3>WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</h3>
-            <p>WhatsApp is implementing hybrid post-quantum encryption for one-on-one chats to enhance security against future quantum threats.</p>
-            <p>WhatsApp is moving to hybrid post-quantum encryption for one-on-one chats, pairing existing methods with newer ones to protect against future quantum threats. The shift addresses the risk that today&#x27;s encrypted messages could be decrypted years from now. This proactive step reflects the industry&#x27;s growing awareness of long-term security needs.</p>
-            <p>AI&#x27;s role in cryptanalysis is reshaping how we approach encryption. Recent advances in AI have exposed vulnerabilities in current standards, even if they don&#x27;t break encryption today. This underscores the need for forward-looking strategies like hybrid post-quantum solutions. The White House and agencies like NSA and CISA have highlighted these risks, urging faster adoption.</p>
-            <p>The hybrid design layers quantum-resistant algorithms over proven ones, requiring attackers to break both. WhatsApp is using ML-KEM for key exchange and ML-DSA for signatures, though the exact implementation for messages isn&#x27;t specified. This approach balances security with compatibility, ensuring services remain functional while guarding against emerging threats.</p>
-            <p>Meta&#x27;s deadline for full implementation is end of 2027, aligning with AI-driven progress in cryptography. This mirrors Microsoft&#x27;s timeline shift, showing the industry is racing to secure critical systems. As AI continues to evolve, so must our defenses. The future of encryption lies in proactive, adaptive strategies.</p>
-          </article>
-          <article class="archive-item" id="post-38729">
-            <p class="archive-meta"><time datetime="2026-12-23">23 December 2026</time> &middot; on The Hacker News</p>
-            <h3>Why Helpdesk Verification Has to Work Both Ways</h3>
-            <p>The article discusses the vulnerability of helpdesk interactions where both employees and IT lack mutual verification, leading to potential security breaches and the need for real-time identity confirmation.</p>
-            <p>The helpdesk has always been a critical attack surface. Attackers exploit the trust employees place in IT, often under time pressure. A routine request for remote access can mask a social engineering attempt. Employees are trained to cooperate, but verification is rarely applied to IT itself. This gap leaves both sides vulnerable.</p>
-            <p>Verification must work both ways. Callers aren’t always checked, and IT is rarely confirmed. This imbalance lets attackers impersonate support or trick employees into granting access. Recent breaches at MGM Resorts and Marks &amp; Spencer show the cost of failing to verify either side. The problem isn’t just about spotting a convincing impersonator—it’s about proving identity in real time.</p>
-            <p>AI assistants and chatbots now handle tasks like password resets and MFA changes. These systems inherit the same verification flaws as human helpdesks, but at a scale no team can manage. In 2026, Meta disclosed a flaw in its AI assistant that allowed attackers to reset accounts using a fake email. Names, IDs, and context aren’t enough. Attackers can supply them just as easily as a person.</p>
-            <p>Mutual verification is the solution. Bind checks to enrolled authenticators like push notifications or biometrics. High-risk actions should require verification from both sides. Apply the same checks across all channels—phone, Teams, chatbots. Let policy decide the outcome, and log everything. This ensures neither side acts on trust alone.</p>
-          </article>
         </div>
       </section>
       <section class="content-section" aria-labelledby="weeks-title">
         <div class="section-heading">
           <p class="eyebrow">Archive</p>
-          <h2 id="weeks-title">953 entries, a week at a time.</h2>
+          <h2 id="weeks-title">962 entries, a week at a time.</h2>
         </div>
         <div class="faq-list">
           <article class="archive-item">
-            <p class="archive-meta">2 entries &middot; 2 publications</p>
+            <p class="archive-meta">11 entries &middot; 9 publications</p>
             <h3><a class="text-link" href="/insights-2026-w53">28 December to 3 January 2027</a></h3>
-            <p>Including Dark Reading, The Hacker News.</p>
+            <p>Including Calcalistech, Dark Reading, Group Ib, Huntress, and 5 more.</p>
           </article>
           <article class="archive-item">
             <p class="archive-meta">35 entries &middot; 19 publications</p>

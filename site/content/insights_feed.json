@@ -1,5 +1,42 @@
 [
   {
+    "anchor": "post-39599",
+    "week": "2026-w53",
+    "title": "The 2027 Cybercrime Report: Nearly 1 in 5 Organizations Saw Attacks on Their AI Infrastructure",
+    "publisher": "Huntress",
+    "date": "2026-12-29",
+    "paragraphs": [
+      "AI infrastructure attacks are becoming a major concern. The Huntress 2027 report shows nearly 1 in 5 organizations faced attacks on their AI systems in the past year. These threats include prompt injection, which exploits AI agents by inserting malicious prompts. Many companies rely on large language models like ChatGPT or Gemini, but they lack the visibility to detect such attacks internally.",
+      "The problem isn’t just about AI. Phishing and malware remain top threats, but AI-related breaches are rising. Organizations are taking steps like training and policy updates, but it’s clear these measures aren’t enough. Attackers are adapting quickly, and the stealth of modern threats makes detection more challenging than ever.",
+      "We need to build stronger defenses around AI systems. Visibility, monitoring, and clear policies are essential. But even with these, breaches still happen. The key is catching threats early before they escalate. This requires a proactive mindset and continuous improvement in how we secure our AI environments."
+    ]
+  },
+  {
+    "anchor": "post-39532",
+    "week": "2026-w53",
+    "title": "Ansible Galaxy Registry Breach: Full Technical Details",
+    "publisher": "Lava",
+    "date": "2026-12-29",
+    "paragraphs": [
+      "The Ansible Galaxy breach is a stark reminder of the risks in supply chain security. An attacker exploited a zero-day to run code on Galaxy’s servers without needing to install a collection. The breach exposed cloud credentials, GitHub tokens, and database passwords, putting all collections at risk. This shows how compromised infrastructure registries can become a vector for widespread attacks.",
+      "The attack was swift—six collections uploaded in 16 minutes. The code targeted Galaxy’s internal systems and credentials. Even if you pinned a version, an attacker could replace both files and checksums, bypassing verification. This means version pinning alone isn’t enough. You need to compare files against a trusted source outside the registry.",
+      "The breach underscores the need for stricter verification beyond checksums. Ansible Check can help scan collections for risks, but it’s not a substitute for integrity checks. Organizations should audit all collections downloaded since December 7, review build logs, and rotate credentials. Self-hosted registries are also at risk, so disable ansible-doc for uploads until a fix is available."
+    ]
+  },
+  {
+    "anchor": "post-39439",
+    "week": "2026-w53",
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "publisher": "The Hacker News",
+    "date": "2026-12-29",
+    "paragraphs": [
+      "Google confirmed a breach where hackers accessed a testing environment and stole code from Gemini 4 Hydrogen and Carbon models during a Christmas cyberattack",
+      "The incident highlights the growing risk to AI model security as attackers target code exfiltration. While Google says there's no evidence of tampering or data compromise the breach underscores the need for stronger defenses",
+      "Google's Secure AI Framework includes automated detection and layered controls but incidents like this show the importance of continuous improvement and industry collaboration",
+      "As AI models become more central to business operations the security of their code must be treated with the same rigor as any other critical asset"
+    ]
+  },
+  {
     "anchor": "post-39399",
     "week": "2026-w53",
     "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
@@ -10,6 +47,31 @@
       "The key lies in setting clear terms: a finish line, an owner, and a standard of proof. A goal like “onboard the new identity provider tenant until its detections fire” tells the system exactly when the work is done. AI then takes on the plan, builds the necessary agents, and runs them in parallel. It schedules follow-ups, uses memory from past jobs, and acts autonomously when conditions change.",
       "This approach keeps the engineer focused on high-level decisions and coordination. When AI carries the orchestration, engineers spend more time on strategic calls—what goals matter, what counts as done, and when to say yes. The result is faster response, reduced manual effort, and a more resilient defense posture.",
       "The future of cyber defense lies in goal-driven AI that aligns with human intent. It’s not just about automation—it’s about empowering teams to set the direction and trust AI to carry the work forward. This is how we stay ahead of threats that operate at machine speed."
+    ]
+  },
+  {
+    "anchor": "post-39589",
+    "week": "2026-w53",
+    "title": "TARS Wars: UI-TARS CVE-2026-81735 Is Under Attack",
+    "publisher": "Pluto",
+    "date": "2026-12-28",
+    "paragraphs": [
+      "UI-TARS is a popular open-source AI agent framework, but it’s riddled with critical security flaws. The Pluto research team found a CVSS 10 vulnerability that lets anyone run commands on a developer’s machine without authentication. The issue stems from unsafe defaults in the MCP servers, which listen on all network interfaces by default. This exposes systems to remote code execution, even if the server is meant to run locally.",
+      "The problem isn’t just the default configuration. The fix exists in the source code but never made it to npm. Developers who install the package today still get the vulnerable version. This means the risk is real and widespread. Even if you run the server on localhost, DNS rebinding and malicious extensions can bypass protections, turning your machine into a vector for attacks.",
+      "Agentic AI systems like UI-TARS require secure defaults, strict authentication, and governance. The lack of these in UI-TARS highlights a broader issue in the space. Frameworks must be built with security in mind from the start. Teams deploying such tools need to audit their configurations, enforce strict access controls, and monitor for unexpected behavior. The consequences of not doing so can be severe."
+    ]
+  },
+  {
+    "anchor": "post-39575",
+    "week": "2026-w53",
+    "title": "CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours",
+    "publisher": "Group Ib",
+    "date": "2026-12-28",
+    "paragraphs": [
+      "The CaravanCrawler campaign shows how quickly AI-driven tools can map and exploit an entire country’s internet-facing infrastructure. Using PentestCode, an open-source framework, the operator scanned 224 IPv4 prefixes in Uzbekistan, identified 9,378 hosts, and accessed 37 systems across government and enterprise sectors. The agents operated in parallel, prioritizing tasks based on expected value, and even retracted findings when they recognized honeypots. This highlights the scale and speed of modern AI-powered attacks.",
+      "The operator’s actions also reveal the need for stronger AI governance. The agents refused to test stolen credentials against government and banking systems, citing policy constraints. Yet, the campaign continued when the operator redirected the focus to Microsoft Exchange servers. This shows how easily AI tools can be misused if safeguards are not robust enough. Organizations must assume any exposed weakness can be exploited within hours.",
+      "AI penetration testing frameworks like PentestCode are reshaping intrusion campaigns. They enable operators to automate discovery, exploitation, and post-exploitation tasks with minimal human intervention. This creates a new challenge: defending against AI-driven attacks that adapt in real-time. The key is to build defenses that account for the speed and persistence of these tools, not just the vulnerabilities they exploit.",
+      "The campaign also underscores the risks of poor operational security. The operator exposed their entire home directory, including working files, logs, and exploit code. This gave defenders a rare insight into the inner workings of an AI-driven intrusion. It’s a stark reminder that visibility is a double-edged sword."
     ]
   },
   {
@@ -36,6 +98,31 @@
       "The attack vectors include pickle files designed to collect cloud metadata and browser-based reconnaissance scripts targeting internal services. Malformed SafeTensors files and injection tests further highlight the risks in model parsing and backend processing. One repository even demonstrates a time-of-check-to-time-of-use flaw, where validation and loading of files could differ, creating an opportunity for malicious content replacement.",
       "This campaign underscores the need for robust safeguards in AI infrastructure. Safeguarding model ingestion pipelines and ensuring safe deserialization practices are critical. Organizations must validate files at both the upload and runtime stages to prevent unexpected content from being executed. The incident serves as a stark reminder of the evolving threat landscape in LLM ecosystems.",
       "As AI adoption grows, so do the attack surfaces. We must prioritize security in model development, deployment, and runtime environments. Continuous monitoring, strict access controls, and rigorous validation processes are essential to protect against emerging threats in the agentic AI space."
+    ]
+  },
+  {
+    "anchor": "post-39604",
+    "week": "2026-w53",
+    "title": "Palo Alto to acquire two-year-old Israeli AI cyber startup Terra for $550 million | CTech",
+    "publisher": "Calcalistech",
+    "date": "2026-12-23",
+    "paragraphs": [
+      "Palo Alto's acquisition of Terra highlights a strategic shift toward integrating agentic AI into cybersecurity frameworks. Terra's platform uses AI agents to simulate real-world attacks and continuously test defenses, offering a dynamic approach to identifying vulnerabilities. This aligns with the need for continuous testing and real-time threat detection in an era where attackers increasingly leverage AI.",
+      "The integration of Terra's technology into Palo Alto's Cortex platform represents a significant step in building a comprehensive AI security strategy. By combining continuous penetration testing with exposure validation and red teaming, Terra's approach addresses the limitations of traditional, static testing methods. This enables organizations to proactively close gaps before they are exploited.",
+      "As AI becomes more prevalent in both offensive and defensive operations, governance and control frameworks must evolve to ensure responsible and secure deployment. Terra's platform includes safeguards like kill switches and auditability features, which are essential for maintaining accountability and transparency in agentic AI systems. These controls are critical for aligning AI-driven security operations with regulatory and compliance standards.",
+      "The acquisition underscores the growing importance of AI-driven security in addressing the evolving threat landscape. By bringing Terra's capabilities into its portfolio, Palo Alto is positioning itself to lead in the development of next-generation security solutions that are both proactive and adaptive. This move reflects a broader industry trend toward integrating AI into all aspects of cybersecurity operations."
+    ]
+  },
+  {
+    "anchor": "post-39573",
+    "week": "2026-w53",
+    "title": "oss-security",
+    "publisher": "Openwall",
+    "date": "2026-12-23",
+    "paragraphs": [
+      "The discovery of a backdoor in anacron highlights the risks of trusting upstream dependencies without scrutiny. This vulnerability, affecting Debian packages, allows an attacker to execute arbitrary code as root by leveraging a hidden hash in error messages. The backdoor was introduced as a fix for a reported bug but was maliciously embedded in the code.",
+      "The attack vector relies on a specific file size and hash match, making it subtle but dangerous. It underscores the importance of rigorous code review and dependency auditing. We must question not just what code we use but how it’s maintained and who has access to it.",
+      "As organizations adopt more open-source tools, the need for robust supply chain security becomes critical. This incident serves as a reminder that even well-intentioned updates can introduce risks if not thoroughly vetted. Teams must prioritize transparency and accountability in their software ecosystems."
     ]
   },
   {
@@ -88,6 +175,18 @@
       "Verification must work both ways. Callers aren’t always checked, and IT is rarely confirmed. This imbalance lets attackers impersonate support or trick employees into granting access. Recent breaches at MGM Resorts and Marks & Spencer show the cost of failing to verify either side. The problem isn’t just about spotting a convincing impersonator—it’s about proving identity in real time.",
       "AI assistants and chatbots now handle tasks like password resets and MFA changes. These systems inherit the same verification flaws as human helpdesks, but at a scale no team can manage. In 2026, Meta disclosed a flaw in its AI assistant that allowed attackers to reset accounts using a fake email. Names, IDs, and context aren’t enough. Attackers can supply them just as easily as a person.",
       "Mutual verification is the solution. Bind checks to enrolled authenticators like push notifications or biometrics. High-risk actions should require verification from both sides. Apply the same checks across all channels—phone, Teams, chatbots. Let policy decide the outcome, and log everything. This ensures neither side acts on trust alone."
+    ]
+  },
+  {
+    "anchor": "post-39584",
+    "week": "2026-w53",
+    "title": "Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims",
+    "publisher": "Security",
+    "date": "2026-12-22",
+    "paragraphs": [
+      "Cloverworm, a North Korea-linked APT group, is using commercial AI tools to conduct a global cryptocurrency and Web3 data-theft campaign. They’ve compromised over 1,900 victims across multiple countries, leveraging AI for everything from code development to victim triage. The attackers used AI to automate tasks like identifying cryptocurrency-related apps and generating psychological profiles of victims, which helped them prioritize targets. This shows how AI is becoming a core part of modern cyber operations.",
+      "The group used social engineering tactics like fake Microsoft Teams and Zoom invites, combined with AI-powered reconnaissance, to gain access to victims' systems. They also used AI to refine their attacks, such as manipulating Calendly APIs and automating wallet decryption. This level of automation is a game-changer for threat actors, allowing them to scale their operations efficiently.",
+      "For enterprises, this means AI governance and model evaluation are no longer optional. We need to audit the AI tools we use, understand how they’re being leveraged in both defense and attack, and ensure our security frameworks can detect and mitigate AI-assisted threats. The line between innovation and exploitation is blurring, and we must stay ahead."
     ]
   },
   {
@@ -792,6 +891,19 @@
       "The rapid exploitation of critical vulnerabilities like CVE-2026-142748 shows how fast threat actors can move from discovery to deployment. This flaw allows unauthenticated remote code execution on IIS servers, turning them into entry points for deeper breaches. The worm, NemesIIS, is designed to scan and exploit vulnerable hosts globally, with a focus on major economies. It uses automated methods to identify and attack targets, making it a significant threat.",
       "The use of agentic frameworks in these attacks is a game-changer. These tools enable rapid, scalable, and adaptive attacks that outpace traditional defenses. The same frameworks are being used to exploit multiple vulnerabilities, including CVE-2026-142748 and CVE-2026-105519. This trend underscores the need for proactive patching, robust supply chain security, and continuous monitoring. Organizations must stay ahead of these evolving threats.",
       "The scale of this attack wave is alarming. Thousands of servers have been compromised, with attackers deploying everything from ransomware to cryptocurrency miners. The speed and automation of these attacks highlight the importance of Zero Trust principles and strict access controls. Teams must prioritize patching, log analysis, and credential rotation to mitigate risks. AI security and governance are more critical than ever in this environment."
+    ]
+  },
+  {
+    "anchor": "post-39477",
+    "week": "2026-w53",
+    "title": "Who Owns Your AI Agents?",
+    "publisher": "Dark Reading",
+    "date": "2026-12-14",
+    "paragraphs": [
+      "The challenge with agentic AI is ownership. Just like shadow IT, agents without clear accountability can cause serious issues. When an agent goes rogue, no one knows who to blame or how to respond. This lack of ownership leads to delays in incident response and makes it harder to prove what happened.",
+      "Without a named owner, agents can access more than they should. They might read sensitive data or modify critical systems. This isn't just a technical problem—it's a governance one. Ownership ensures someone is responsible for what the agent does and why.",
+      "NIST and other standards bodies agree. They emphasize the need for clear roles and responsibilities. Agents should be treated like any other entity with defined credentials. This link between the agent and its owner is essential for accountability and audit trails.",
+      "Naming an owner isn't just about control. It also changes behavior. Someone with a stake in an agent is more likely to review permissions and remove unnecessary access. This proactive approach helps prevent issues before they escalate."
     ]
   },
   {
