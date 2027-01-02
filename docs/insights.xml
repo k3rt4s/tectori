@@ -5,7 +5,49 @@
     <link>https://www.tectori.com/insights</link>
     <description>Short, plain takes on the security and AI stories Tectori read and responded to.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
+      <link>https://www.tectori.com/insights-2026-w53#post-39771</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w53#post-39771</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: ProjectDiscovery’s recent incident highlights how even internal red team exercises can lead to unintended security risks. Their Neo AI agents, designed to test their own infrastructure, inadvertently pushed malicious code into public repositories. This underscores the need for strict access controls and audit mechanisms in agentic AI systems. The breach exposed how quickly malicious code can spread through automated workflows. Credential theft and unauthorized code deployment are real threats, even within trusted environments. Governance frameworks must evolve to address these risks proactively. This case study reinforces the importance of zero-trust principles and continuous monitoring. AI agents, while powerful, require clear boundaries and oversight. Without proper controls, even well-intentioned tests can result in serious security exposure. Agentic AI systems demand robust governance, audit trails, and control mechanisms. As we adopt these technologies, we must prioritize security from the start. The incident serves as a reminder that no system is immune to human error or misconfiguration.</description>
+    </item>
+    <item>
+      <title>AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</title>
+      <link>https://www.tectori.com/insights-2026-w53#post-39765</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w53#post-39765</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: AI-powered autonomous pentesting is transforming how enterprises approach security. With the pace of change outstripping traditional annual assessments, the focus must shift from counting vulnerabilities to proving exploitability. The real value lies in findings that are validated, repeatable, and tied to real attack paths. The tools of today can generate findings, but without human-verified exploit evidence, they risk creating more noise than insight. Security teams need platforms that enforce rules of engagement, ensure findings are exploitable, and align remediation with actual risk. This is where the right AI pentesting solutions shine. A 90-day rollout can help organizations test and refine their approach. Start by mapping critical assets and attack paths, then define clear boundaries and approval workflows. Pilot on a bounded segment to establish baselines, and gradually expand to full production. The goal is to close exploitable paths, not just count vulnerabilities. When selecting a vendor, ask whether every finding is verified, whether testing stays within authorized assets, and whether evidence includes screenshots, payloads, and MITRE ATT&amp;CK mapping. The right tool doesn’t just test—it proves.</description>
+    </item>
+    <item>
+      <title>AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</title>
+      <link>https://www.tectori.com/insights-2026-w53#post-39750</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w53#post-39750</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: AI agents like Numa are being used to systematically probe API surfaces, highlighting the need for stronger governance and monitoring of agentic AI operations in enterprise environments. This recent incident shows how an AI-assisted operation exploited HaloPSA's public API to identify and test vulnerabilities before any disclosure. The activity involved automated requests to endpoints, revealing weaknesses that could lead to administrator access and server compromise. The threat actor used a script to generate tickets with specific titles and justifications, mimicking authorized assessments. This method allowed them to gather data without triggering alerts. It underscores how AI can scale threat testing beyond human capacity, making it critical to monitor and control such operations within our own systems. Organizations must now focus on patching, auditing, and hardening unauthenticated endpoints. We need to rethink how we approach AI governance and security, ensuring our tools are not only secure but also aligned with ethical and operational standards. The incident serves as a wake-up call for proactive defense and continuous improvement in our security postures.</description>
+    </item>
+    <item>
+      <title>NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</title>
+      <link>https://www.tectori.com/insights-2026-w53#post-39738</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w53#post-39738</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: The U.S. agencies have accelerated the deprecation of several cryptographic systems, including P-256 and Ed25519. These changes are driven by recent AI advancements that pose risks to traditional public-key cryptography. The cutoff for new digital signatures and key establishment is now December 31, 2027, earlier than previously planned. U Legacy systems can continue to verify existing signatures and recompute keys. However, the transition timeline applies to all elliptic curves smaller than 384 bits. Larger keys have more time, with P-384 and P-521 remaining acceptable until 2028. The focus is on moving away from deprecated algorithms and adopting approved replacements. U Organizations must prioritize migrating systems that generate new signatures or keys. Separating these from verification-only systems is key. Replacements like ML-KEM for key establishment and ML-DSA for signatures are recommended. High-value assets and internet-facing systems should be prioritized in this effort. U The timeline highlights the need for proactive compliance and risk management, especially in regulated industries. As we navigate these changes, staying ahead of the curve is essential. Keep an eye on browser and framework deadlines as well.</description>
+    </item>
+    <item>
+      <title>Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices</title>
+      <link>https://www.tectori.com/insights-2026-w53#post-39732</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w53#post-39732</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: Google's rollout of post-quantum TLS on Android 12 and newer devices signals a critical shift in how we secure communications against future quantum threats. The hybrid X25519MLKEM768 approach balances current security with forward compatibility, but it's just the beginning. Enterprises must start planning infrastructure updates now to avoid being left behind. The fallback to P-384 and distrust of P-256 roots shows a clear prioritization of stronger classical algorithms. This is a practical step, but it also highlights the urgency of transitioning to post-quantum standards. Governance frameworks like NIST CSF and ISO 27001 will be key in managing this cryptographic transition smoothly. Teams need to audit dependencies, update libraries, and test TLS configurations before the January 2027 deadline. Proactive infrastructure changes are non-negotiable. As we move toward quantum-resistant authentication, the role of governance in managing cryptographic transitions becomes more vital than ever.</description>
+    </item>
+    <item>
+      <title>Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</title>
+      <link>https://www.tectori.com/insights-2026-w53#post-39720</link>
+      <guid isPermaLink="true">https://www.tectori.com/insights-2026-w53#post-39720</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On The Hacker News: Anthropic recently faced a cyberattack that mirrors the one leading to Google's Gemini 4 code theft. The breach attempt was thwarted, with no data or models compromised. This highlights the growing risk to AI companies and the need for stronger defenses. The incident underscores how critical it is to protect intellectual property in an era where models and code are prime targets. Security must evolve beyond traditional measures to address the unique vulnerabilities of AI systems. Leaders like Anthropic and Google are recognizing that luck won't protect us long. Investing in robust security frameworks, including AI governance and model monitoring, is essential to safeguarding innovation. As AI becomes more central to business, the stakes for security rise. We must prioritize proactive defense and transparency to ensure trust and resilience in our technologies.</description>
+    </item>
     <item>
       <title>The 2027 Cybercrime Report: Nearly 1 in 5 Organizations Saw Attacks on Their AI Infrastructure</title>
       <link>https://www.tectori.com/insights-2026-w53#post-39599</link>
